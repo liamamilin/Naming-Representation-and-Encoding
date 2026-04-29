@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>19&nbsp; The Representation Pack – Naming, Representation, and Encoding</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../summary.html" rel="next">
+<link href="../../chapters/part6_quality/chapter17.html" rel="prev">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part6_quality/chapter16.html">Part VI — Representation Quality</a></li><li class="breadcrumb-item"><a href="../../chapters/part6_quality/chapter18.html"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../../">Naming, Representation, and Encoding</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../tablecontent.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Volume III — Naming, Representation, and Encoding</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I — Naming and Definition</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chapter 1: Naming as Stabilization</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 2: Definition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 3: Term Systems</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II — Representation Forms</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Chapter 4: Outline</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Chapter 5: Diagram and Map</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Chapter 6: Table and Matrix</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III — Encoding for Memory</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Memory Anchors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Hierarchical Memory</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part IV — Encoding for Writing and Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12 — Style and Format Consistency</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part V — Encoding for Systems and Machines</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Chapter 13: Structured Fields and Formats</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Chapter 14: Prompt and Workflow Encoding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Chapter 15: Dataset and Machine-Readable Architecture</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part VI — Representation Quality</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter18.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conclusion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#a-synthesis-of-structure-form-and-use" id="toc-a-synthesis-of-structure-form-and-use" class="nav-link active" data-scroll-target="#a-synthesis-of-structure-form-and-use"><span class="header-section-number">19.1</span> A Synthesis of Structure, Form, and Use</a></li>
+  <li><a href="#what-is-a-representation-pack" id="toc-what-is-a-representation-pack" class="nav-link" data-scroll-target="#what-is-a-representation-pack"><span class="header-section-number">19.2</span> What Is a Representation Pack?</a></li>
+  <li><a href="#what-a-complete-pack-contains" id="toc-what-a-complete-pack-contains" class="nav-link" data-scroll-target="#what-a-complete-pack-contains"><span class="header-section-number">19.3</span> What a Complete Pack Contains</a>
+  <ul class="collapse">
+  <li><a href="#term-system-and-definitions" id="toc-term-system-and-definitions" class="nav-link" data-scroll-target="#term-system-and-definitions"><span class="header-section-number">19.3.1</span> Term System and Definitions</a></li>
+  <li><a href="#diagram-or-map-of-the-domain" id="toc-diagram-or-map-of-the-domain" class="nav-link" data-scroll-target="#diagram-or-map-of-the-domain"><span class="header-section-number">19.3.2</span> Diagram or Map of the Domain</a></li>
+  <li><a href="#outline-or-table-of-contents" id="toc-outline-or-table-of-contents" class="nav-link" data-scroll-target="#outline-or-table-of-contents"><span class="header-section-number">19.3.3</span> Outline or Table of Contents</a></li>
+  <li><a href="#tables-and-matrices-for-comparison" id="toc-tables-and-matrices-for-comparison" class="nav-link" data-scroll-target="#tables-and-matrices-for-comparison"><span class="header-section-number">19.3.4</span> Tables and Matrices for Comparison</a></li>
+  <li><a href="#templates-for-consistent-use" id="toc-templates-for-consistent-use" class="nav-link" data-scroll-target="#templates-for-consistent-use"><span class="header-section-number">19.3.5</span> Templates for Consistent Use</a></li>
+  <li><a href="#schemas-for-system-encoding" id="toc-schemas-for-system-encoding" class="nav-link" data-scroll-target="#schemas-for-system-encoding"><span class="header-section-number">19.3.6</span> Schemas for System Encoding</a></li>
+  <li><a href="#memory-aids" id="toc-memory-aids" class="nav-link" data-scroll-target="#memory-aids"><span class="header-section-number">19.3.7</span> Memory Aids</a></li>
+  <li><a href="#prompts-and-workflow-instructions" id="toc-prompts-and-workflow-instructions" class="nav-link" data-scroll-target="#prompts-and-workflow-instructions"><span class="header-section-number">19.3.8</span> Prompts and Workflow Instructions</a></li>
+  </ul></li>
+  <li><a href="#how-the-elements-support-each-other" id="toc-how-the-elements-support-each-other" class="nav-link" data-scroll-target="#how-the-elements-support-each-other"><span class="header-section-number">19.4</span> How the Elements Support Each Other</a></li>
+  <li><a href="#the-production-workflow" id="toc-the-production-workflow" class="nav-link" data-scroll-target="#the-production-workflow"><span class="header-section-number">19.5</span> The Production Workflow</a>
+  <ul class="collapse">
+  <li><a href="#phase-1-domain-analysis" id="toc-phase-1-domain-analysis" class="nav-link" data-scroll-target="#phase-1-domain-analysis"><span class="header-section-number">19.5.1</span> Phase 1: Domain Analysis</a></li>
+  <li><a href="#phase-2-term-system-design" id="toc-phase-2-term-system-design" class="nav-link" data-scroll-target="#phase-2-term-system-design"><span class="header-section-number">19.5.2</span> Phase 2: Term System Design</a></li>
+  <li><a href="#phase-3-diagram-design" id="toc-phase-3-diagram-design" class="nav-link" data-scroll-target="#phase-3-diagram-design"><span class="header-section-number">19.5.3</span> Phase 3: Diagram Design</a></li>
+  <li><a href="#phase-4-outline-and-table-design" id="toc-phase-4-outline-and-table-design" class="nav-link" data-scroll-target="#phase-4-outline-and-table-design"><span class="header-section-number">19.5.4</span> Phase 4: Outline and Table Design</a></li>
+  <li><a href="#phase-5-template-and-schema-design" id="toc-phase-5-template-and-schema-design" class="nav-link" data-scroll-target="#phase-5-template-and-schema-design"><span class="header-section-number">19.5.5</span> Phase 5: Template and Schema Design</a></li>
+  <li><a href="#phase-6-memory-aid-design" id="toc-phase-6-memory-aid-design" class="nav-link" data-scroll-target="#phase-6-memory-aid-design"><span class="header-section-number">19.5.6</span> Phase 6: Memory Aid Design</a></li>
+  <li><a href="#phase-7-workflow-design" id="toc-phase-7-workflow-design" class="nav-link" data-scroll-target="#phase-7-workflow-design"><span class="header-section-number">19.5.7</span> Phase 7: Workflow Design</a></li>
+  <li><a href="#phase-8-integration-and-review" id="toc-phase-8-integration-and-review" class="nav-link" data-scroll-target="#phase-8-integration-and-review"><span class="header-section-number">19.5.8</span> Phase 8: Integration and Review</a></li>
+  </ul></li>
+  <li><a href="#quality-assurance-for-representation-packs" id="toc-quality-assurance-for-representation-packs" class="nav-link" data-scroll-target="#quality-assurance-for-representation-packs"><span class="header-section-number">19.6</span> Quality Assurance for Representation Packs</a></li>
+  <li><a href="#examples-of-good-representation-packs" id="toc-examples-of-good-representation-packs" class="nav-link" data-scroll-target="#examples-of-good-representation-packs"><span class="header-section-number">19.7</span> Examples of Good Representation Packs</a>
+  <ul class="collapse">
+  <li><a href="#the-periodic-table-and-its-supporting-representations" id="toc-the-periodic-table-and-its-supporting-representations" class="nav-link" data-scroll-target="#the-periodic-table-and-its-supporting-representations"><span class="header-section-number">19.7.1</span> The Periodic Table and Its Supporting Representations</a></li>
+  <li><a href="#the-unified-modeling-language-uml" id="toc-the-unified-modeling-language-uml" class="nav-link" data-scroll-target="#the-unified-modeling-language-uml"><span class="header-section-number">19.7.2</span> The Unified Modeling Language (UML)</a></li>
+  <li><a href="#a-well-designed-style-guide" id="toc-a-well-designed-style-guide" class="nav-link" data-scroll-target="#a-well-designed-style-guide"><span class="header-section-number">19.7.3</span> A Well-Designed Style Guide</a></li>
+  </ul></li>
+  <li><a href="#tailoring-the-pack-to-its-audience" id="toc-tailoring-the-pack-to-its-audience" class="nav-link" data-scroll-target="#tailoring-the-pack-to-its-audience"><span class="header-section-number">19.8</span> Tailoring the Pack to Its Audience</a>
+  <ul class="collapse">
+  <li><a href="#researchers" id="toc-researchers" class="nav-link" data-scroll-target="#researchers"><span class="header-section-number">19.8.1</span> Researchers</a></li>
+  <li><a href="#practitioners" id="toc-practitioners" class="nav-link" data-scroll-target="#practitioners"><span class="header-section-number">19.8.2</span> Practitioners</a></li>
+  <li><a href="#students" id="toc-students" class="nav-link" data-scroll-target="#students"><span class="header-section-number">19.8.3</span> Students</a></li>
+  <li><a href="#machines" id="toc-machines" class="nav-link" data-scroll-target="#machines"><span class="header-section-number">19.8.4</span> Machines</a></li>
+  </ul></li>
+  <li><a href="#maintaining-and-evolving-a-representation-pack" id="toc-maintaining-and-evolving-a-representation-pack" class="nav-link" data-scroll-target="#maintaining-and-evolving-a-representation-pack"><span class="header-section-number">19.9</span> Maintaining and Evolving a Representation Pack</a></li>
+  <li><a href="#the-representation-pack-as-the-books-conclusion" id="toc-the-representation-pack-as-the-books-conclusion" class="nav-link" data-scroll-target="#the-representation-pack-as-the-books-conclusion"><span class="header-section-number">19.10</span> The Representation Pack as the Book’s Conclusion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">19.11</span> References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part6_quality/chapter16.html">Part VI — Representation Quality</a></li><li class="breadcrumb-item"><a href="../../chapters/part6_quality/chapter18.html"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="a-synthesis-of-structure-form-and-use" class="level2" data-number="19.1">
+<h2 data-number="19.1" class="anchored" data-anchor-id="a-synthesis-of-structure-form-and-use"><span class="header-section-number">19.1</span> A Synthesis of Structure, Form, and Use</h2>
+<p>We began this volume with a question: How does an internal structure become a stable external form that can be spoken, seen, remembered, shared, and used? We have traveled through six parts—from naming and definition, through representation forms and memory systems, through writing and documentation, through machine encoding, and finally through quality evaluation. Along the way, we have examined the many ways that human beings have invented to make structure travel.</p>
+<p>This final chapter brings the journey to a close by introducing the concept of the <strong>representation pack</strong>: a coordinated set of representational artifacts that collectively capture the structure of a domain for a specific audience and purpose. A representation pack is not merely a collection of diagrams and definitions; it is an integrated system in which each element supports and amplifies the others. It is the practical answer to the book’s core question.</p>
+</section>
+<section id="what-is-a-representation-pack" class="level2" data-number="19.2">
+<h2 data-number="19.2" class="anchored" data-anchor-id="what-is-a-representation-pack"><span class="header-section-number">19.2</span> What Is a Representation Pack?</h2>
+<p>A representation pack is a deliberately designed set of representations that together make a domain speakable, visible, memorable, and computable. It is the application of the four-criteria framework from Chapter 16 to the practical problem of capturing and communicating structure. It is also the antidote to the failures catalogued in Chapter 17: a well-designed pack prevents ambiguity, inconsistency, incompleteness, and cognitive overload by ensuring that every aspect of the domain is represented in at least one form—and ideally in several mutually reinforcing forms.</p>
+<p>The concept builds on a rich tradition of information design and knowledge organization. <span class="citation" data-cites="wurman1997information">Wurman (<a href="#ref-wurman1997information" role="doc-biblioref">1997</a>)</span>, who coined the term “information architect,” argued that the fundamental task of organizing information is to make the complex clear. <span class="citation" data-cites="sowa1999knowledge">Sowa (<a href="#ref-sowa1999knowledge" role="doc-biblioref">1999</a>)</span> showed how different knowledge representation schemes—from semantic networks to conceptual graphs to formal ontologies—could be combined to capture different aspects of a domain. <span class="citation" data-cites="zins2007knowledge">Zins (<a href="#ref-zins2007knowledge" role="doc-biblioref">2007</a>)</span> further demonstrated that knowledge organization systems must be tailored to their epistemological context.</p>
+<p>A representation pack goes beyond these prior approaches by insisting on <strong>coordination</strong>: the elements of a pack are not just a collection of independently designed artifacts, but a system where each element is designed with explicit awareness of the others.</p>
+</section>
+<section id="what-a-complete-pack-contains" class="level2" data-number="19.3">
+<h2 data-number="19.3" class="anchored" data-anchor-id="what-a-complete-pack-contains"><span class="header-section-number">19.3</span> What a Complete Pack Contains</h2>
+<p>A complete representation pack for a domain typically includes the following elements:</p>
+<section id="term-system-and-definitions" class="level3" data-number="19.3.1">
+<h3 data-number="19.3.1" class="anchored" data-anchor-id="term-system-and-definitions"><span class="header-section-number">19.3.1</span> Term System and Definitions</h3>
+<p>The foundation of any pack is a controlled vocabulary of terms with clear, non-circular definitions. This is the speakability layer: it ensures that every element of the domain can be named and described.</p>
+<p>A good term system includes: - A <strong>lexicon</strong> of all significant terms in the domain - <strong>Definitions</strong> that are precise, non-circular, and appropriately scoped - <strong>Relationships</strong> between terms (synonymy, hyponymy, meronymy, etc.) - <strong>Naming conventions</strong> that ensure consistency across the pack</p>
+</section>
+<section id="diagram-or-map-of-the-domain" class="level3" data-number="19.3.2">
+<h3 data-number="19.3.2" class="anchored" data-anchor-id="diagram-or-map-of-the-domain"><span class="header-section-number">19.3.2</span> Diagram or Map of the Domain</h3>
+<p>The visual layer makes the domain’s structure visible. A diagram or map provides an at-a-glance overview that reveals the overall organization, the major components, and their relationships.</p>
+<p>The form of the diagram depends on the nature of the domain: - A <strong>tree diagram</strong> for hierarchical domains - A <strong>network diagram</strong> for domains with complex interconnections - A <strong>flow diagram</strong> for domains involving processes or sequences - A <strong>map</strong> for domains with spatial or proximity-based structure</p>
+</section>
+<section id="outline-or-table-of-contents" class="level3" data-number="19.3.3">
+<h3 data-number="19.3.3" class="anchored" data-anchor-id="outline-or-table-of-contents"><span class="header-section-number">19.3.3</span> Outline or Table of Contents</h3>
+<p>An outline provides a linear, hierarchical representation of the domain. It serves as a navigation aid and as a memory scaffold. Unlike the diagram, which shows spatial relationships, the outline shows the ordered structure—which elements contain which, and in what sequence they should be encountered.</p>
+<p>The outline connects the visual and the textual. It is both a guide to the diagram (showing what to look at in what order) and a guide to the documentation (showing what to read in what sequence).</p>
+</section>
+<section id="tables-and-matrices-for-comparison" class="level3" data-number="19.3.4">
+<h3 data-number="19.3.4" class="anchored" data-anchor-id="tables-and-matrices-for-comparison"><span class="header-section-number">19.3.4</span> Tables and Matrices for Comparison</h3>
+<p>Tables provide structured comparison across multiple dimensions. While the diagram shows the whole domain at once, tables allow focused comparison of specific attributes.</p>
+<p>A good table design: - Has <strong>well-defined columns</strong> that correspond to distinct attributes - Uses <strong>consistent formatting</strong> across rows - Is <strong>sortable or filterable</strong> for large datasets - <strong>Highlights patterns</strong> through visual arrangement</p>
+</section>
+<section id="templates-for-consistent-use" class="level3" data-number="19.3.5">
+<h3 data-number="19.3.5" class="anchored" data-anchor-id="templates-for-consistent-use"><span class="header-section-number">19.3.5</span> Templates for Consistent Use</h3>
+<p>Templates operationalize the representation pack. They provide pre-defined structures for capturing new instances of the domain’s elements. A template ensures that every new instance conforms to the same schema, making it easy to compare, aggregate, and process.</p>
+<p>Templates are where the pack meets practice. They are the bridge between the abstract structure of the domain and the concrete work of creating, maintaining, and using representations.</p>
+</section>
+<section id="schemas-for-system-encoding" class="level3" data-number="19.3.6">
+<h3 data-number="19.3.6" class="anchored" data-anchor-id="schemas-for-system-encoding"><span class="header-section-number">19.3.6</span> Schemas for System Encoding</h3>
+<p>For domains that will be processed by machines, schemas provide the formal specification. A schema defines:</p>
+<ul>
+<li>The <strong>syntax</strong> of the representation (what counts as valid)</li>
+<li>The <strong>data types</strong> of elements (what kinds of values are allowed)</li>
+<li>The <strong>constraints</strong> on relationships (what configurations are permitted)</li>
+<li>The <strong>validation rules</strong> (how conformance is checked)</li>
+</ul>
+<p>Schemas make the domain computable. They enable automated processing, transformation, and querying. They are the bridge between the human-oriented representations (diagrams, outlines, templates) and machine processing.</p>
+</section>
+<section id="memory-aids" class="level3" data-number="19.3.7">
+<h3 data-number="19.3.7" class="anchored" data-anchor-id="memory-aids"><span class="header-section-number">19.3.7</span> Memory Aids</h3>
+<p>The memorability of the domain is supported by memory aids. These include:</p>
+<ul>
+<li><strong>Mnemonics</strong> that make key structures easy to recall</li>
+<li><strong>Anchoring examples</strong> that connect abstract structures to concrete cases</li>
+<li><strong>Narratives</strong> that embed the domain’s structure in a memorable story</li>
+<li><strong>Chunking schemes</strong> that organize large numbers of elements into manageable groups</li>
+</ul>
+<p>Memory aids are often the most overlooked element of a representation pack, but they are essential for moving the structure from the page into the mind.</p>
+</section>
+<section id="prompts-and-workflow-instructions" class="level3" data-number="19.3.8">
+<h3 data-number="19.3.8" class="anchored" data-anchor-id="prompts-and-workflow-instructions"><span class="header-section-number">19.3.8</span> Prompts and Workflow Instructions</h3>
+<p>Finally, a representation pack should include guidance on how to use it. What questions should you ask when encountering a new element? What steps should you follow to create a new representation? How do you navigate from one element of the pack to another?</p>
+<p>Prompts and workflow instructions make the pack <strong>actionable</strong>. They transform it from a static reference into a dynamic tool for thinking and working.</p>
+</section>
+</section>
+<section id="how-the-elements-support-each-other" class="level2" data-number="19.4">
+<h2 data-number="19.4" class="anchored" data-anchor-id="how-the-elements-support-each-other"><span class="header-section-number">19.4</span> How the Elements Support Each Other</h2>
+<p>The power of the representation pack lies in the interconnections between its elements. Each element reinforces and is reinforced by the others:</p>
+<ul>
+<li>The <strong>term system</strong> provides the vocabulary used in the <strong>diagram</strong>, the <strong>outline</strong>, the <strong>tables</strong>, and the <strong>templates</strong></li>
+<li>The <strong>diagram</strong> shows the spatial relationships implied by the <strong>term system</strong>’s relational definitions</li>
+<li>The <strong>outline</strong> provides a reading order for the <strong>diagram</strong> and a navigation structure for the <strong>templates</strong></li>
+<li>The <strong>tables</strong> provide detailed comparison that complements the <strong>diagram</strong>’s overview</li>
+<li>The <strong>templates</strong> instantiate the <strong>schema</strong> in a human-friendly form</li>
+<li>The <strong>schema</strong> formalizes the <strong>templates</strong> for machine processing</li>
+<li>The <strong>memory aids</strong> make the <strong>term system</strong> and <strong>diagram</strong> easier to retain</li>
+<li>The <strong>prompts and workflows</strong> guide the user through all of the above</li>
+</ul>
+<p>This mutual reinforcement creates a <strong>representational ecosystem</strong> in which each element strengthens the others. A user who encounters the domain through the diagram can deepen their understanding through the tables, validate it against the definitions, and apply it through the templates. The structure is not just captured in one form but is accessible through multiple entry points.</p>
+</section>
+<section id="the-production-workflow" class="level2" data-number="19.5">
+<h2 data-number="19.5" class="anchored" data-anchor-id="the-production-workflow"><span class="header-section-number">19.5</span> The Production Workflow</h2>
+<p>Creating a representation pack is a structured process. The following workflow, adapted from the information development methodologies described by <span class="citation" data-cites="hackos2004information">Hackos (<a href="#ref-hackos2004information" role="doc-biblioref">2004</a>)</span> and <span class="citation" data-cites="robertson2012information">Robertson et al. (<a href="#ref-robertson2012information" role="doc-biblioref">2012</a>)</span>, provides a systematic approach:</p>
+<section id="phase-1-domain-analysis" class="level3" data-number="19.5.1">
+<h3 data-number="19.5.1" class="anchored" data-anchor-id="phase-1-domain-analysis"><span class="header-section-number">19.5.1</span> Phase 1: Domain Analysis</h3>
+<p>Before any representation can be created, the domain itself must be understood. This involves:</p>
+<ul>
+<li><strong>Identifying the domain’s scope and boundaries</strong> (what is included, what is excluded)</li>
+<li><strong>Identifying the stakeholders and their needs</strong> (who will use the representations, for what purposes)</li>
+<li><strong>Collecting existing representations</strong> (documents, databases, mental models, informal notes)</li>
+<li><strong>Analyzing the domain’s structure</strong> (identifying the key elements, relationships, and patterns)</li>
+</ul>
+</section>
+<section id="phase-2-term-system-design" class="level3" data-number="19.5.2">
+<h3 data-number="19.5.2" class="anchored" data-anchor-id="phase-2-term-system-design"><span class="header-section-number">19.5.2</span> Phase 2: Term System Design</h3>
+<p>The term system is the foundation of everything else. This phase involves:</p>
+<ul>
+<li><strong>Extracting candidate terms</strong> from the domain analysis</li>
+<li><strong>Defining each term</strong> with precision, avoiding circularity</li>
+<li><strong>Establishing relationships</strong> between terms (hierarchical, associative, partitive)</li>
+<li><strong>Reviewing and validating</strong> the term system with domain experts</li>
+</ul>
+</section>
+<section id="phase-3-diagram-design" class="level3" data-number="19.5.3">
+<h3 data-number="19.5.3" class="anchored" data-anchor-id="phase-3-diagram-design"><span class="header-section-number">19.5.3</span> Phase 3: Diagram Design</h3>
+<p>With the term system in place, the visual structure can be designed:</p>
+<ul>
+<li><strong>Choosing the appropriate diagram type</strong> based on the domain’s structure</li>
+<li><strong>Creating an initial diagram</strong> that shows the major elements and relationships</li>
+<li><strong>Iterating</strong> based on feedback from stakeholders</li>
+<li><strong>Integrating the diagram</strong> with the term system (labels, legends, cross-references)</li>
+</ul>
+</section>
+<section id="phase-4-outline-and-table-design" class="level3" data-number="19.5.4">
+<h3 data-number="19.5.4" class="anchored" data-anchor-id="phase-4-outline-and-table-design"><span class="header-section-number">19.5.4</span> Phase 4: Outline and Table Design</h3>
+<p>The linear and tabular forms are designed next:</p>
+<ul>
+<li><strong>Creating the outline</strong> from the hierarchical relationships in the term system</li>
+<li><strong>Designing tables</strong> for cross-cutting comparisons</li>
+<li><strong>Ensuring consistency</strong> between the outline, tables, and diagram</li>
+</ul>
+</section>
+<section id="phase-5-template-and-schema-design" class="level3" data-number="19.5.5">
+<h3 data-number="19.5.5" class="anchored" data-anchor-id="phase-5-template-and-schema-design"><span class="header-section-number">19.5.5</span> Phase 5: Template and Schema Design</h3>
+<p>The operational forms are created:</p>
+<ul>
+<li><strong>Designing templates</strong> for each type of element that needs to be captured</li>
+<li><strong>Defining schemas</strong> for machine processing</li>
+<li><strong>Validating</strong> templates and schemas against real examples</li>
+</ul>
+</section>
+<section id="phase-6-memory-aid-design" class="level3" data-number="19.5.6">
+<h3 data-number="19.5.6" class="anchored" data-anchor-id="phase-6-memory-aid-design"><span class="header-section-number">19.5.6</span> Phase 6: Memory Aid Design</h3>
+<p>The cognitive support layer is added:</p>
+<ul>
+<li><strong>Identifying the most critical structures</strong> that need to be remembered</li>
+<li><strong>Designing mnemonics</strong> that are vivid and intuitive</li>
+<li><strong>Creating examples and narratives</strong> that anchor the structure</li>
+</ul>
+</section>
+<section id="phase-7-workflow-design" class="level3" data-number="19.5.7">
+<h3 data-number="19.5.7" class="anchored" data-anchor-id="phase-7-workflow-design"><span class="header-section-number">19.5.7</span> Phase 7: Workflow Design</h3>
+<p>Finally, the usage guidance is created:</p>
+<ul>
+<li><strong>Documenting the workflow</strong> for using the pack</li>
+<li><strong>Creating prompts</strong> that guide the user through common tasks</li>
+<li><strong>Designing navigation aids</strong> that help users move between pack elements</li>
+</ul>
+</section>
+<section id="phase-8-integration-and-review" class="level3" data-number="19.5.8">
+<h3 data-number="19.5.8" class="anchored" data-anchor-id="phase-8-integration-and-review"><span class="header-section-number">19.5.8</span> Phase 8: Integration and Review</h3>
+<p>The entire pack is reviewed as a whole:</p>
+<ul>
+<li><strong>Checking consistency</strong> across all elements</li>
+<li><strong>Testing</strong> the pack with representative users</li>
+<li><strong>Revising</strong> based on feedback</li>
+<li><strong>Publishing and maintaining</strong> the pack</li>
+</ul>
+</section>
+</section>
+<section id="quality-assurance-for-representation-packs" class="level2" data-number="19.6">
+<h2 data-number="19.6" class="anchored" data-anchor-id="quality-assurance-for-representation-packs"><span class="header-section-number">19.6</span> Quality Assurance for Representation Packs</h2>
+<p>The four criteria of Chapter 16 provide a quality framework for the pack as a whole:</p>
+<ul>
+<li><strong>Speakability</strong>: Can every element and relationship in the pack be described in natural language? The term system ensures this.</li>
+<li><strong>Visibility</strong>: Can the overall structure of the domain be seen at a glance? The diagram ensures this.</li>
+<li><strong>Memorability</strong>: Can the essential structure be retained in memory? The memory aids and outline ensure this.</li>
+<li><strong>Computability</strong>: Can the structure be processed by machines? The schema ensures this.</li>
+</ul>
+<p>In addition to these criteria, the pack should be evaluated as a system:</p>
+<ul>
+<li><strong>Completeness</strong>: Are all significant elements of the domain represented?</li>
+<li><strong>Consistency</strong>: Do the elements of the pack use the same terms, concepts, and relationships?</li>
+<li><strong>Coherence</strong>: Do the elements of the pack tell the same story about the domain?</li>
+<li><strong>Usability</strong>: Can the intended audience actually use the pack to accomplish their goals?</li>
+</ul>
+</section>
+<section id="examples-of-good-representation-packs" class="level2" data-number="19.7">
+<h2 data-number="19.7" class="anchored" data-anchor-id="examples-of-good-representation-packs"><span class="header-section-number">19.7</span> Examples of Good Representation Packs</h2>
+<p>Representation packs exist in many fields, though they are rarely named as such. Recognizing them helps clarify what a good pack looks like.</p>
+<section id="the-periodic-table-and-its-supporting-representations" class="level3" data-number="19.7.1">
+<h3 data-number="19.7.1" class="anchored" data-anchor-id="the-periodic-table-and-its-supporting-representations"><span class="header-section-number">19.7.1</span> The Periodic Table and Its Supporting Representations</h3>
+<p>The periodic table of elements is perhaps the most famous representation in science. But the periodic table itself is only one element of a larger representation pack. The pack also includes:</p>
+<ul>
+<li>A <strong>term system</strong> (the names and symbols of elements)</li>
+<li><strong>Definitions</strong> (atomic number, atomic weight, electron configuration)</li>
+<li>A <strong>diagram</strong> (the periodic table itself, organized by groups and periods)</li>
+<li><strong>Tables</strong> (lists of elements by properties such as melting point, density, or reactivity)</li>
+<li><strong>Templates</strong> (standard formats for reporting element properties)</li>
+<li><strong>Schemas</strong> (the systematic numbering system for groups and periods)</li>
+<li><strong>Memory aids</strong> (the famous “periodic table song” and mnemonic devices for the order of elements)</li>
+</ul>
+<p>This pack has been remarkably successful precisely because its elements reinforce each other. The diagram shows the structure, the definitions explain it, the tables support detailed comparison, and the memory aids make it learnable.</p>
+</section>
+<section id="the-unified-modeling-language-uml" class="level3" data-number="19.7.2">
+<h3 data-number="19.7.2" class="anchored" data-anchor-id="the-unified-modeling-language-uml"><span class="header-section-number">19.7.2</span> The Unified Modeling Language (UML)</h3>
+<p>UML is a representation pack for software architecture. It includes:</p>
+<ul>
+<li>A <strong>term system</strong> (class, object, interface, association, inheritance, dependency, etc.)</li>
+<li>A set of <strong>diagrams</strong> (class diagrams, sequence diagrams, state machine diagrams, etc.)</li>
+<li>A <strong>schema</strong> (the UML metamodel that defines valid model structures)</li>
+<li><strong>Templates</strong> (standard formats for documenting each type of diagram)</li>
+<li><strong>Memory aids</strong> (the standard notation conventions that make diagrams self-explanatory to trained practitioners)</li>
+</ul>
+<p>UML’s weakness as a pack lies in its complexity: the large number of diagram types can overwhelm users, and the relationships between diagram types are not always clear. This illustrates the importance of the coherence criterion: a pack can have all the right elements and still fail if they do not work together smoothly.</p>
+</section>
+<section id="a-well-designed-style-guide" class="level3" data-number="19.7.3">
+<h3 data-number="19.7.3" class="anchored" data-anchor-id="a-well-designed-style-guide"><span class="header-section-number">19.7.3</span> A Well-Designed Style Guide</h3>
+<p>A style guide for technical documentation is a representation pack for the domain of writing. It includes:</p>
+<ul>
+<li>A <strong>term system</strong> (definitions of stylistic terms: active voice, passive voice, heading level, etc.)</li>
+<li><strong>Templates</strong> (document templates that embody the style rules)</li>
+<li><strong>Tables</strong> (comparison tables showing correct and incorrect usage)</li>
+<li><strong>Memory aids</strong> (rules of thumb, checklists, common pitfalls)</li>
+<li><strong>Workflow instructions</strong> (how to use the style guide, how to handle exceptions)</li>
+</ul>
+</section>
+</section>
+<section id="tailoring-the-pack-to-its-audience" class="level2" data-number="19.8">
+<h2 data-number="19.8" class="anchored" data-anchor-id="tailoring-the-pack-to-its-audience"><span class="header-section-number">19.8</span> Tailoring the Pack to Its Audience</h2>
+<p>A representation pack is not a one-size-fits-all artifact. Its design must account for the audience who will use it and the context in which it will be used.</p>
+<section id="researchers" class="level3" data-number="19.8.1">
+<h3 data-number="19.8.1" class="anchored" data-anchor-id="researchers"><span class="header-section-number">19.8.1</span> Researchers</h3>
+<p>For researchers, the pack should emphasize precision, completeness, and explicit relationships. The term system should be rigorous, the definitions should be detailed, and the schemas should be formal. Memorability is less critical (researchers can consult the pack as needed), but computability may be important for data analysis and sharing.</p>
+</section>
+<section id="practitioners" class="level3" data-number="19.8.2">
+<h3 data-number="19.8.2" class="anchored" data-anchor-id="practitioners"><span class="header-section-number">19.8.2</span> Practitioners</h3>
+<p>For practitioners, the pack should emphasize usability, efficiency, and actionability. Templates, checklists, and workflow instructions are more important than formal definitions. The diagram should be intuitive rather than exhaustive. Memorability is important because practitioners need to internalize the structure for daily use.</p>
+</section>
+<section id="students" class="level3" data-number="19.8.3">
+<h3 data-number="19.8.3" class="anchored" data-anchor-id="students"><span class="header-section-number">19.8.3</span> Students</h3>
+<p>For students, the pack should emphasize learnability, memorability, and progressive disclosure. Memory aids, narratives, and anchoring examples are essential. The diagram should be simple enough to grasp at first encounter, with detail layers that can be revealed as understanding deepens.</p>
+</section>
+<section id="machines" class="level3" data-number="19.8.4">
+<h3 data-number="19.8.4" class="anchored" data-anchor-id="machines"><span class="header-section-number">19.8.4</span> Machines</h3>
+<p>For machine processing, the pack should emphasize formalization, unambiguity, and validation. Schemas, data types, and constraints are paramount. The human-oriented elements (diagrams, memory aids, narratives) may be irrelevant for the machine but important for the humans who design and maintain the machine’s processing rules.</p>
+</section>
+</section>
+<section id="maintaining-and-evolving-a-representation-pack" class="level2" data-number="19.9">
+<h2 data-number="19.9" class="anchored" data-anchor-id="maintaining-and-evolving-a-representation-pack"><span class="header-section-number">19.9</span> Maintaining and Evolving a Representation Pack</h2>
+<p>A representation pack is not a static artifact. Domains evolve, audiences change, and new representational technologies emerge. A pack must be maintained and updated over time.</p>
+<ul>
+<li><strong>Versioning</strong>: Track changes to the pack explicitly, with clear documentation of what changed and why</li>
+<li><strong>Feedback loops</strong>: Collect feedback from users about what works and what does not</li>
+<li><strong>Periodic review</strong>: Review the pack at regular intervals to ensure it still serves its purpose</li>
+<li><strong>Adaptation</strong>: Modify the pack in response to changes in the domain or the audience</li>
+<li><strong>Retirement</strong>: When a pack is no longer useful, retire it explicitly rather than letting it persist as an obsolete artifact</li>
+</ul>
+</section>
+<section id="the-representation-pack-as-the-books-conclusion" class="level2" data-number="19.10">
+<h2 data-number="19.10" class="anchored" data-anchor-id="the-representation-pack-as-the-books-conclusion"><span class="header-section-number">19.10</span> The Representation Pack as the Book’s Conclusion</h2>
+<p>This volume has argued that structure becomes externally usable through a process of representation: naming makes structure speakable, diagrams make it visible, memory systems make it memorable, writing makes it transmittable, and formalization makes it computable. The representation pack is the practical embodiment of this argument.</p>
+<p>A complete representation pack answers the book’s core question—<em>How does an internal structure become a stable external form that can be spoken, seen, remembered, shared, and used?</em> — by providing a concrete, integrated system that does all of these things for a given domain. It is the final integration of all the themes we have explored:</p>
+<p>From <strong>Part I</strong> (Naming and Definition), the pack draws the foundational principle that every element must be nameable and definable. The term system is the bedrock of the pack.</p>
+<p>From <strong>Part II</strong> (Representation Forms), the pack draws the insight that different structures call for different visual forms. The diagram, the outline, and the table are chosen to match the domain’s structure.</p>
+<p>From <strong>Part III</strong> (Encoding for Memory), the pack draws the recognition that structures must be retained in human memory to be truly useful. Memory aids and anchoring examples make the pack learnable.</p>
+<p>From <strong>Part IV</strong> (Encoding for Writing and Documentation), the pack draws the understanding that representations must be consistently produced and communicated. Templates and style guides ensure uniformity across instances.</p>
+<p>From <strong>Part V</strong> (Encoding for Systems and Machines), the pack draws the requirement that structures must be processable by machines. Schemas and formal grammars enable computation.</p>
+<p>From <strong>Part VI</strong> (Representation Quality), the pack draws the evaluative framework that ensures it is speakable, visible, memorable, and computable. The quality criteria provide both a target and a test.</p>
+<p>In this way, the representation pack is not just another topic in the book—it is the book’s argument made concrete. It is the answer to the question that motivated the entire volume: how to make structure travel from the internal space of the mind to the external world of language, image, memory, document, and machine.</p>
+<hr>
+</section>
+<section id="references" class="level2" data-number="19.11">
+<h2 data-number="19.11" class="anchored" data-anchor-id="references"><span class="header-section-number">19.11</span> References</h2>
+<p><span class="citation" data-cites="hackos2004information">(<a href="#ref-hackos2004information" role="doc-biblioref">Hackos 2004</a>)</span> JoAnn T. Hackos and Dawn M. Stevens. <em>Information Development: Managing Your Documentation Projects, Portfolio, and People</em>. Wiley, 2004.</p>
+<p><span class="citation" data-cites="robertson2012information">(<a href="#ref-robertson2012information" role="doc-biblioref">Robertson et al. 2012</a>)</span> James Robertson and Suzanne Robertson. <em>Information Design: The Architect’s Toolkit</em>. Morgan Kaufmann, 2012.</p>
+<p><span class="citation" data-cites="sowa1999knowledge">(<a href="#ref-sowa1999knowledge" role="doc-biblioref">Sowa 1999</a>)</span> John F. Sowa. <em>Knowledge Representation: Logical, Philosophical, and Computational Foundations</em>. Brooks/Cole, 1999.</p>
+<p><span class="citation" data-cites="wurman1997information">(<a href="#ref-wurman1997information" role="doc-biblioref">Wurman 1997</a>)</span> Richard Saul Wurman. <em>Information Architects</em>. Graphis Press, 1997.</p>
+<p><span class="citation" data-cites="zins2007knowledge">(<a href="#ref-zins2007knowledge" role="doc-biblioref">Zins 2007</a>)</span> Chaim Zins. “Knowledge Mapping: An Epistemological Perspective.” <em>Knowledge Organization</em> 34(3): 135–155, 2007.</p>
+<p><span class="citation" data-cites="hutchins1995cognition">(<a href="#ref-hutchins1995cognition" role="doc-biblioref">Hutchins 1995</a>)</span> Edwin Hutchins. <em>Cognition in the Wild</em>. MIT Press, 1995.</p>
+<p><span class="citation" data-cites="norman1988design">(<a href="#ref-norman1988design" role="doc-biblioref">Norman 1988</a>)</span> Donald A. Norman. <em>The Design of Everyday Things</em>. Basic Books, 1988.</p>
+<p><span class="citation" data-cites="winograd1986understanding">(<a href="#ref-winograd1986understanding" role="doc-biblioref">Winograd and Flores 1986</a>)</span> Terry Winograd and Fernando Flores. <em>Understanding Computers and Cognition: A New Foundation for Design</em>. Ablex Publishing, 1986.</p>
+<p><span class="citation" data-cites="zachman1987framework">(<a href="#ref-zachman1987framework" role="doc-biblioref">Zachman 1987</a>)</span> John A. Zachman. “A Framework for Information Systems Architecture.” <em>IBM Systems Journal</em> 26(3): 276–292, 1987.</p>
+<p><span class="citation" data-cites="tufte1983visual">(<a href="#ref-tufte1983visual" role="doc-biblioref">Tufte 1983</a>)</span> Edward R. Tufte. <em>The Visual Display of Quantitative Information</em>. Graphics Press, 1983.</p>
+<p><span class="citation" data-cites="ware2012information">(<a href="#ref-ware2012information" role="doc-biblioref">Ware 2012</a>)</span> Colin Ware. <em>Information Visualization: Perception for Design</em> (3rd ed.). Morgan Kaufmann, 2012.</p>
+<p><span class="citation" data-cites="yates1966art">(<a href="#ref-yates1966art" role="doc-biblioref">Yates 1966</a>)</span> Frances A. Yates. <em>The Art of Memory</em>. University of Chicago Press, 1966.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-hackos2004information" class="csl-entry" role="listitem">
+Hackos, JoAnn T. 2004. <em>Information Development: Managing Your Documentation Projects, Portfolio, and People</em>. Wiley.
+</div>
+<div id="ref-hutchins1995cognition" class="csl-entry" role="listitem">
+Hutchins, Edwin. 1995. <em>Cognition in the Wild</em>. MIT Press.
+</div>
+<div id="ref-norman1988design" class="csl-entry" role="listitem">
+Norman, Donald A. 1988. <em>The Design of Everyday Things</em>. Basic Books.
+</div>
+<div id="ref-robertson2012information" class="csl-entry" role="listitem">
+Robertson, A., Peter Morville, and Louis Rosenfeld. 2012. <em>Information Architecture for the World Wide Web</em>. 3rd ed. O’Reilly Media.
+</div>
+<div id="ref-sowa1999knowledge" class="csl-entry" role="listitem">
+Sowa, John F. 1999. <em>Knowledge Representation: Logical, Philosophical, and Computational Foundations</em>. Brooks/Cole.
+</div>
+<div id="ref-tufte1983visual" class="csl-entry" role="listitem">
+Tufte, Edward R. 1983. <em>The Visual Display of Quantitative Information</em>. Graphics Press.
+</div>
+<div id="ref-ware2012information" class="csl-entry" role="listitem">
+Ware, Colin. 2012. <em>Information Visualization: Perception for Design</em>. 3rd ed. Morgan Kaufmann.
+</div>
+<div id="ref-winograd1986understanding" class="csl-entry" role="listitem">
+Winograd, Terry, and Fernando Flores. 1986. <em>Understanding Computers and Cognition: A New Foundation for Design</em>. Ablex Publishing.
+</div>
+<div id="ref-wurman1997information" class="csl-entry" role="listitem">
+Wurman, Richard Saul. 1997. <em>Information Architects</em>. Graphis Press.
+</div>
+<div id="ref-yates1966art" class="csl-entry" role="listitem">
+Yates, Frances A. 1966. <em>The Art of Memory</em>. University of Chicago Press.
+</div>
+<div id="ref-zachman1987framework" class="csl-entry" role="listitem">
+Zachman, John A. 1987. <span>“A Framework for Information Systems Architecture.”</span> <em>IBM Systems Journal</em> 26 (3): 276–92.
+</div>
+<div id="ref-zins2007knowledge" class="csl-entry" role="listitem">
+Zins, Chaim. 2007. <span>“Knowledge Organization: An Overview.”</span> <em>Knowledge Organization</em> 34 (1): 6–28.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../../chapters/part6_quality/chapter17.html" class="pagination-link" aria-label="Representation Failure">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../summary.html" class="pagination-link" aria-label="Conclusion">
+        <span class="nav-page-text">Conclusion</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>12&nbsp; Chapter 11 — Documentation Structure – Naming, Representation, and Encoding</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../chapters/part4_encoding_writing/chapter12.html" rel="next">
+<link href="../../chapters/part4_encoding_writing/chapter10.html" rel="prev">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part4_encoding_writing/chapter10.html">Part IV — Encoding for Writing and Documentation</a></li><li class="breadcrumb-item"><a href="../../chapters/part4_encoding_writing/chapter11.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../../">Naming, Representation, and Encoding</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../tablecontent.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Volume III — Naming, Representation, and Encoding</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I — Naming and Definition</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chapter 1: Naming as Stabilization</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 2: Definition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 3: Term Systems</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II — Representation Forms</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Chapter 4: Outline</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Chapter 5: Diagram and Map</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Chapter 6: Table and Matrix</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III — Encoding for Memory</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Memory Anchors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Hierarchical Memory</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part IV — Encoding for Writing and Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter11.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12 — Style and Format Consistency</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part V — Encoding for Systems and Machines</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Chapter 13: Structured Fields and Formats</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Chapter 14: Prompt and Workflow Encoding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Chapter 15: Dataset and Machine-Readable Architecture</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part VI — Representation Quality</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter16.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conclusion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#how-structure-becomes-specification-guide-reference-checklist-and-manual" id="toc-how-structure-becomes-specification-guide-reference-checklist-and-manual" class="nav-link active" data-scroll-target="#how-structure-becomes-specification-guide-reference-checklist-and-manual"><span class="header-section-number">12.1</span> How Structure Becomes Specification, Guide, Reference, Checklist, and Manual</a></li>
+  <li><a href="#the-purpose-of-documentation-instruction-reference-specification-persuasion" id="toc-the-purpose-of-documentation-instruction-reference-specification-persuasion" class="nav-link" data-scroll-target="#the-purpose-of-documentation-instruction-reference-specification-persuasion"><span class="header-section-number">12.2</span> The Purpose of Documentation: Instruction, Reference, Specification, Persuasion</a></li>
+  <li><a href="#major-documentation-types-and-their-structural-patterns" id="toc-major-documentation-types-and-their-structural-patterns" class="nav-link" data-scroll-target="#major-documentation-types-and-their-structural-patterns"><span class="header-section-number">12.3</span> Major Documentation Types and Their Structural Patterns</a>
+  <ul class="collapse">
+  <li><a href="#specifications-and-requirements-documents" id="toc-specifications-and-requirements-documents" class="nav-link" data-scroll-target="#specifications-and-requirements-documents"><span class="header-section-number">12.3.1</span> Specifications and Requirements Documents</a></li>
+  <li><a href="#user-guides-and-tutorials" id="toc-user-guides-and-tutorials" class="nav-link" data-scroll-target="#user-guides-and-tutorials"><span class="header-section-number">12.3.2</span> User Guides and Tutorials</a></li>
+  <li><a href="#reference-manuals" id="toc-reference-manuals" class="nav-link" data-scroll-target="#reference-manuals"><span class="header-section-number">12.3.3</span> Reference Manuals</a></li>
+  <li><a href="#api-documentation" id="toc-api-documentation" class="nav-link" data-scroll-target="#api-documentation"><span class="header-section-number">12.3.4</span> API Documentation</a></li>
+  <li><a href="#checklists-and-procedures" id="toc-checklists-and-procedures" class="nav-link" data-scroll-target="#checklists-and-procedures"><span class="header-section-number">12.3.5</span> Checklists and Procedures</a></li>
+  </ul></li>
+  <li><a href="#how-audience-determines-documentation-structure" id="toc-how-audience-determines-documentation-structure" class="nav-link" data-scroll-target="#how-audience-determines-documentation-structure"><span class="header-section-number">12.4</span> How Audience Determines Documentation Structure</a></li>
+  <li><a href="#the-role-of-consistent-structure-in-reducing-learning-curve" id="toc-the-role-of-consistent-structure-in-reducing-learning-curve" class="nav-link" data-scroll-target="#the-role-of-consistent-structure-in-reducing-learning-curve"><span class="header-section-number">12.5</span> The Role of Consistent Structure in Reducing Learning Curve</a></li>
+  <li><a href="#information-architecture-for-documentation-task-oriented-vs.-feature-oriented" id="toc-information-architecture-for-documentation-task-oriented-vs.-feature-oriented" class="nav-link" data-scroll-target="#information-architecture-for-documentation-task-oriented-vs.-feature-oriented"><span class="header-section-number">12.6</span> Information Architecture for Documentation: Task-Oriented vs.&nbsp;Feature-Oriented</a></li>
+  <li><a href="#the-relationship-between-system-structure-and-documentation-structure" id="toc-the-relationship-between-system-structure-and-documentation-structure" class="nav-link" data-scroll-target="#the-relationship-between-system-structure-and-documentation-structure"><span class="header-section-number">12.7</span> The Relationship Between System Structure and Documentation Structure</a></li>
+  <li><a href="#minimalism-in-documentation" id="toc-minimalism-in-documentation" class="nav-link" data-scroll-target="#minimalism-in-documentation"><span class="header-section-number">12.8</span> Minimalism in Documentation</a></li>
+  <li><a href="#agile-documentation-practices" id="toc-agile-documentation-practices" class="nav-link" data-scroll-target="#agile-documentation-practices"><span class="header-section-number">12.9</span> Agile Documentation Practices</a></li>
+  <li><a href="#versioning-change-tracking-and-documentation-maintenance" id="toc-versioning-change-tracking-and-documentation-maintenance" class="nav-link" data-scroll-target="#versioning-change-tracking-and-documentation-maintenance"><span class="header-section-number">12.10</span> Versioning, Change Tracking, and Documentation Maintenance</a></li>
+  <li><a href="#examples-from-open-source-projects-and-technical-writing" id="toc-examples-from-open-source-projects-and-technical-writing" class="nav-link" data-scroll-target="#examples-from-open-source-projects-and-technical-writing"><span class="header-section-number">12.11</span> Examples from Open Source Projects and Technical Writing</a></li>
+  <li><a href="#how-good-documentation-structure-prevents-errors-and-misunderstandings" id="toc-how-good-documentation-structure-prevents-errors-and-misunderstandings" class="nav-link" data-scroll-target="#how-good-documentation-structure-prevents-errors-and-misunderstandings"><span class="header-section-number">12.12</span> How Good Documentation Structure Prevents Errors and Misunderstandings</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">12.13</span> Conclusion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">12.14</span> References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part4_encoding_writing/chapter10.html">Part IV — Encoding for Writing and Documentation</a></li><li class="breadcrumb-item"><a href="../../chapters/part4_encoding_writing/chapter11.html"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="how-structure-becomes-specification-guide-reference-checklist-and-manual" class="level2" data-number="12.1">
+<h2 data-number="12.1" class="anchored" data-anchor-id="how-structure-becomes-specification-guide-reference-checklist-and-manual"><span class="header-section-number">12.1</span> How Structure Becomes Specification, Guide, Reference, Checklist, and Manual</h2>
+<p>If Chapter 10 examined the book as an encoding of knowledge, this chapter turns to the more pragmatic world of documentation—the structured texts we produce to instruct, specify, guide, and inform. Documentation is perhaps the most explicit form of structural encoding in writing: its success depends almost entirely on whether its structure matches the user’s task. A poorly structured manual is worse than no manual at all; a well-structured specification can prevent years of misunderstanding.</p>
+<p>Documentation occupies a unique position in the spectrum of written forms. Unlike a novel, which seeks to transport the reader, or a poem, which seeks to evoke, documentation seeks to <em>enable action</em>. Its structure is therefore subservient to its purpose: to make tasks achievable, systems understandable, and knowledge transferable. This chapter explores the major types of documentation, the structural patterns that make them effective, and the principles that guide their design.</p>
+</section>
+<section id="the-purpose-of-documentation-instruction-reference-specification-persuasion" class="level2" data-number="12.2">
+<h2 data-number="12.2" class="anchored" data-anchor-id="the-purpose-of-documentation-instruction-reference-specification-persuasion"><span class="header-section-number">12.2</span> The Purpose of Documentation: Instruction, Reference, Specification, Persuasion</h2>
+<p>Documentation serves multiple purposes, and each purpose demands a different structural approach. <span class="citation" data-cites="robertson2012information">Robertson et al. (<a href="#ref-robertson2012information" role="doc-biblioref">2012</a>)</span> identifies four primary functions of documentation:</p>
+<p><strong>Instruction</strong> teaches the user how to perform a task. Tutorials, getting-started guides, and how-to articles are instructional in nature. Their structure is typically step-by-step and task-oriented, leading the user through a sequence of actions toward a concrete goal.</p>
+<p><strong>Reference</strong> provides information that the user looks up when needed. API references, command documentation, and syntax guides are reference-oriented. Their structure is systematic and searchable, organized alphabetically, by module, or by function rather than by task sequence.</p>
+<p><strong>Specification</strong> defines requirements, constraints, and standards. Requirements documents, design specifications, and style guides are specification-oriented. Their structure is hierarchical and precise, with numbered clauses, cross-references, and formal language designed to minimize ambiguity.</p>
+<p><strong>Persuasion</strong> convinces the reader to adopt a particular approach or tool. White papers, comparison guides, and product documentation often have a persuasive element. Their structure is argumentative, presenting evidence and reasoning to support a conclusion.</p>
+<p>Most real-world documents serve multiple purposes. A software manual, for instance, might include a tutorial (instruction), an API reference (reference), a system requirements section (specification), and an introduction explaining why the software is useful (persuasion). The challenge is to structure these different modes so that they coexist without confusing the reader.</p>
+</section>
+<section id="major-documentation-types-and-their-structural-patterns" class="level2" data-number="12.3">
+<h2 data-number="12.3" class="anchored" data-anchor-id="major-documentation-types-and-their-structural-patterns"><span class="header-section-number">12.3</span> Major Documentation Types and Their Structural Patterns</h2>
+<section id="specifications-and-requirements-documents" class="level3" data-number="12.3.1">
+<h3 data-number="12.3.1" class="anchored" data-anchor-id="specifications-and-requirements-documents"><span class="header-section-number">12.3.1</span> Specifications and Requirements Documents</h3>
+<p>A specification document defines what a system must do and how it must behave. Specifications are among the most formally structured types of documentation, because ambiguity in a specification leads directly to errors in implementation.</p>
+<p>The canonical structure of a specification includes:</p>
+<ol type="1">
+<li><strong>Scope</strong> — What the specification covers and what it does not.</li>
+<li><strong>Normative references</strong> — Other documents that form part of the specification.</li>
+<li><strong>Terms and definitions</strong> — Precise definitions of key concepts used in the specification.</li>
+<li><strong>Requirements</strong> — Numbered, testable statements of what the system must do.</li>
+<li><strong>Conformance</strong> — How compliance with the specification will be verified.</li>
+</ol>
+<p>Each requirement in a well-structured specification is atomic (stating one thing), testable (verifiable by inspection or measurement), and uniquely identifiable (numbered for cross-reference). This structural discipline is what makes specifications different from mere descriptions: a specification is a <em>contract</em>, and its structure must support verification.</p>
+</section>
+<section id="user-guides-and-tutorials" class="level3" data-number="12.3.2">
+<h3 data-number="12.3.2" class="anchored" data-anchor-id="user-guides-and-tutorials"><span class="header-section-number">12.3.2</span> User Guides and Tutorials</h3>
+<p>User guides and tutorials are structured for learning. Their fundamental structural principle is <em>progression</em>: the reader moves from simpler to more complex tasks, building competence step by step.</p>
+<p>The standard structural pattern for a tutorial is:</p>
+<ul>
+<li><strong>Prerequisites</strong> — What the reader needs to know or have before starting.</li>
+<li><strong>Objectives</strong> — What the reader will be able to do after completing the tutorial.</li>
+<li><strong>Step-by-step instructions</strong> — Numbered steps that the reader follows.</li>
+<li><strong>Expected results</strong> — What should happen at each step, so the reader can verify progress.</li>
+<li><strong>Summary</strong> — What was learned and where to go next.</li>
+</ul>
+<p>The most important structural insight about tutorials is that they should be <em>task-oriented</em>, not feature-oriented. A task-oriented tutorial asks “How does the user accomplish X?” and structures the tutorial around that question. A feature-oriented tutorial asks “What does feature Y do?” and structures the tutorial around a description of the feature. <span class="citation" data-cites="carroll1998minimalism">Carroll (<a href="#ref-carroll1998minimalism" role="doc-biblioref">1998</a>)</span> demonstrated that task-oriented, minimalist tutorials are more effective than comprehensive, feature-oriented ones.</p>
+</section>
+<section id="reference-manuals" class="level3" data-number="12.3.3">
+<h3 data-number="12.3.3" class="anchored" data-anchor-id="reference-manuals"><span class="header-section-number">12.3.3</span> Reference Manuals</h3>
+<p>Reference manuals are structured for <em>retrieval</em>. Unlike tutorials, which assume sequential reading, reference manuals assume that the reader will jump to a specific entry. The structure must therefore support quick scanning and navigation.</p>
+<p>Common structural patterns for reference manuals include:</p>
+<ul>
+<li><strong>Alphabetical order</strong> — Entries sorted by name (common in command references and glossaries).</li>
+<li><strong>Functional grouping</strong> — Entries grouped by category or module.</li>
+<li><strong>Hierarchical organization</strong> — Entries nested by system or component.</li>
+</ul>
+<p>The key structural device in a reference manual is the <em>entry template</em>. Every entry should follow the same structure: name, description, syntax or signature, parameters, return values, examples, and related entries. This consistency allows the reader to find specific information quickly, because they know where to look within any entry.</p>
+</section>
+<section id="api-documentation" class="level3" data-number="12.3.4">
+<h3 data-number="12.3.4" class="anchored" data-anchor-id="api-documentation"><span class="header-section-number">12.3.4</span> API Documentation</h3>
+<p>API documentation is a specialized form of reference documentation that has developed its own structural conventions. A well-structured API document typically includes:</p>
+<ul>
+<li><strong>Overview</strong> — What the API does and its conceptual model.</li>
+<li><strong>Authentication and authorization</strong> — How to access the API.</li>
+<li><strong>Endpoints</strong> — Each endpoint documented with method, path, parameters, request body, and response.</li>
+<li><strong>Error codes</strong> — Standardized error responses.</li>
+<li><strong>Rate limiting</strong> — Usage policies.</li>
+<li><strong>Examples</strong> — Complete request/response examples.</li>
+<li><strong>SDK and client libraries</strong> — How to use the API from different languages.</li>
+</ul>
+<p>The OpenAPI Specification (formerly Swagger) has become a standard way of encoding API structure in a machine-readable format. This represents a fascinating development: API documentation is now itself a structured specification that can be used to generate client libraries, test cases, and interactive documentation consoles. The structure of the documentation has become executable.</p>
+</section>
+<section id="checklists-and-procedures" class="level3" data-number="12.3.5">
+<h3 data-number="12.3.5" class="anchored" data-anchor-id="checklists-and-procedures"><span class="header-section-number">12.3.5</span> Checklists and Procedures</h3>
+<p>Checklists and procedures are the simplest and most powerful forms of documentation. A checklist is a sequence of items that must be verified or completed. A procedure is a sequence of steps that must be performed.</p>
+<p>The structural genius of the checklist is its <em>flatness</em>. Unlike a tutorial, which may have multiple sections and sub-sections, a checklist reduces everything to a single list. This flatness ensures that no step is overlooked, because the reader can check off each item as it is completed. As Gawande (2009) demonstrated in <em>The Checklist Manifesto</em>, even the most complex procedures become manageable when reduced to a well-structured checklist.</p>
+<p>Procedures, by contrast, often require a more complex structure, with conditional branches (“If X, go to step 5; if Y, go to step 8”), warnings, and notes. The structural challenge is to make these branches visible without overwhelming the user.</p>
+</section>
+</section>
+<section id="how-audience-determines-documentation-structure" class="level2" data-number="12.4">
+<h2 data-number="12.4" class="anchored" data-anchor-id="how-audience-determines-documentation-structure"><span class="header-section-number">12.4</span> How Audience Determines Documentation Structure</h2>
+<p>The same system can be documented in entirely different ways for different audiences. <span class="citation" data-cites="hackos2004information">Hackos (<a href="#ref-hackos2004information" role="doc-biblioref">2004</a>)</span> identifies several audience dimensions that affect documentation structure:</p>
+<p><strong>Expertise level.</strong> Novices need tutorials and conceptual overviews; experts need reference materials and troubleshooting guides. A documentation set that serves both audiences should separate these structures rather than mixing them.</p>
+<p><strong>Task frequency.</strong> Tasks performed frequently should be documented in quick-reference cards or checklists; tasks performed rarely should be documented in detailed procedures.</p>
+<p><strong>Environment.</strong> Documentation for a safety-critical system (e.g., an airplane cockpit) requires a different structure from documentation for a consumer product. The former must be optimized for rapid retrieval under stress; the latter can assume a relaxed, exploratory reading context.</p>
+<p>The principle of <em>audience-driven structure</em> implies that documentation should not be a single document but a <em>system</em> of documents, each structured for a specific use case.</p>
+</section>
+<section id="the-role-of-consistent-structure-in-reducing-learning-curve" class="level2" data-number="12.5">
+<h2 data-number="12.5" class="anchored" data-anchor-id="the-role-of-consistent-structure-in-reducing-learning-curve"><span class="header-section-number">12.5</span> The Role of Consistent Structure in Reducing Learning Curve</h2>
+<p>Consistent structure is one of the most powerful tools for reducing the learning curve of a documentation set. When every document follows the same structural patterns, users can transfer their knowledge from one document to another. They know where to find the overview, where to find the reference, and where to find the troubleshooting information, regardless of which component or product they are reading about.</p>
+<p>This consistency operates at multiple levels:</p>
+<ul>
+<li><strong>Document-level consistency</strong> — Every document has the same sections in the same order.</li>
+<li><strong>Section-level consistency</strong> — Every section of the same type (e.g., every reference entry) follows the same template.</li>
+<li><strong>Formatting consistency</strong> — The same types of information are formatted the same way (e.g., warnings in boxes, commands in code font).</li>
+</ul>
+<p>As we will discuss in Chapter 12, consistency is itself a form of structural encoding that reduces cognitive load by making the structure predictable.</p>
+</section>
+<section id="information-architecture-for-documentation-task-oriented-vs.-feature-oriented" class="level2" data-number="12.6">
+<h2 data-number="12.6" class="anchored" data-anchor-id="information-architecture-for-documentation-task-oriented-vs.-feature-oriented"><span class="header-section-number">12.6</span> Information Architecture for Documentation: Task-Oriented vs.&nbsp;Feature-Oriented</h2>
+<p>The fundamental choice in documentation structure is between a task-oriented and a feature-oriented architecture.</p>
+<p><strong>Task-oriented architecture</strong> organizes documentation around what the user wants to do. The top-level categories are tasks (e.g., “Installing the software,” “Configuring the database,” “Troubleshooting common errors”). This structure is intuitive for beginners and for users who know what they want to accomplish but not how the system works.</p>
+<p><strong>Feature-oriented architecture</strong> organizes documentation around the system’s capabilities. The top-level categories are features (e.g., “User management,” “Reporting module,” “API endpoints”). This structure is better for experienced users who understand the system’s conceptual model and need to look up specific details.</p>
+<p>The best documentation sets often combine both approaches, with task-oriented tutorials and how-to guides supplemented by feature-oriented reference materials. The navigation structure should make it clear which mode the user is in.</p>
+</section>
+<section id="the-relationship-between-system-structure-and-documentation-structure" class="level2" data-number="12.7">
+<h2 data-number="12.7" class="anchored" data-anchor-id="the-relationship-between-system-structure-and-documentation-structure"><span class="header-section-number">12.7</span> The Relationship Between System Structure and Documentation Structure</h2>
+<p>A powerful principle in documentation design is that the documentation structure should mirror the system structure. If a software system has a modular architecture, the documentation should be modular as well. If the system has a layered architecture, the documentation should have corresponding layers.</p>
+<p>This mirroring principle makes the documentation <em>learnable in parallel</em> with the system. As the user learns the system’s structure, they simultaneously learn the documentation’s structure, and vice versa. The documentation becomes a map of the system, and the system becomes a concrete instantiation of the documentation’s abstractions.</p>
+<p>The DITA (Darwin Information Typing Architecture) standard, developed by <span class="citation" data-cites="priestley2001dita">Priestley (<a href="#ref-priestley2001dita" role="doc-biblioref">2001</a>)</span>, formalizes this principle. DITA defines information types—concept, task, reference—that correspond to different cognitive operations. Concepts explain what something is; tasks explain how to do something; references provide detailed specifications. A system’s documentation can be assembled from these typed topics, with the structure of the document set reflecting the structure of the system.</p>
+</section>
+<section id="minimalism-in-documentation" class="level2" data-number="12.8">
+<h2 data-number="12.8" class="anchored" data-anchor-id="minimalism-in-documentation"><span class="header-section-number">12.8</span> Minimalism in Documentation</h2>
+<p>The minimalist approach to documentation, pioneered by <span class="citation" data-cites="carroll1998minimalism">Carroll (<a href="#ref-carroll1998minimalism" role="doc-biblioref">1998</a>)</span>, challenges the assumption that more documentation is better. Carroll’s research showed that users learn better from <em>minimal</em> documentation that:</p>
+<ul>
+<li>Focuses on real tasks rather than abstract descriptions.</li>
+<li>Allows users to start working immediately.</li>
+<li>Provides error recovery information rather than preventive warnings.</li>
+<li>Encourages exploration rather than step-following.</li>
+</ul>
+<p>The structural implication of minimalism is that documentation should be <em>lean</em>. Every section, every paragraph, every step should justify its existence. Tutorials should be short enough to complete in a single sitting. Reference entries should be concise. Documentation should be structured to get out of the user’s way as quickly as possible.</p>
+</section>
+<section id="agile-documentation-practices" class="level2" data-number="12.9">
+<h2 data-number="12.9" class="anchored" data-anchor-id="agile-documentation-practices"><span class="header-section-number">12.9</span> Agile Documentation Practices</h2>
+<p>The agile software development movement has influenced documentation practices by emphasizing <em>just-in-time</em> documentation over comprehensive up-front documentation. <span class="citation" data-cites="brown2007managing">Brown and Henthorne (<a href="#ref-brown2007managing" role="doc-biblioref">2007</a>)</span> describes agile documentation as:</p>
+<ul>
+<li><strong>Just barely good enough</strong> — Documentation that meets the current need without trying to anticipate every future need.</li>
+<li><strong>Collaborative</strong> — Written in close consultation with users and developers.</li>
+<li><strong>Evolving</strong> — Updated incrementally as the system changes.</li>
+<li><strong>Tested</strong> — Treated as part of the system, not an afterthought.</li>
+</ul>
+<p>The structural consequence of agile documentation is that it tends to be more modular and more tightly coupled to the code or system it documents. Documentation is stored in version control alongside the code (a practice known as “docs as code”), and its structure is maintained through the same review and testing processes.</p>
+</section>
+<section id="versioning-change-tracking-and-documentation-maintenance" class="level2" data-number="12.10">
+<h2 data-number="12.10" class="anchored" data-anchor-id="versioning-change-tracking-and-documentation-maintenance"><span class="header-section-number">12.10</span> Versioning, Change Tracking, and Documentation Maintenance</h2>
+<p>Documentation is never finished; it must be maintained. The structural challenge of maintenance is that changes to one part of a document often require changes to other parts. Cross-references must be updated; structural reorganizations must be propagated; deprecated features must be marked or removed.</p>
+<p>Version control systems (Git, Mercurial) have become essential tools for documentation maintenance. They allow documentation to be treated as a codebase, with branches, diffs, and releases. The CHANGELOG or release notes document becomes a structural element that tracks the evolution of both the system and its documentation.</p>
+<p>Good documentation structure anticipates maintenance by:</p>
+<ul>
+<li><strong>Minimizing duplication</strong> — Information that appears in multiple places creates maintenance burden.</li>
+<li><strong>Using modular topics</strong> — Small, self-contained topics are easier to update than large, monolithic documents.</li>
+<li><strong>Automating cross-references</strong> — Where possible, cross-references should be generated automatically rather than maintained manually.</li>
+</ul>
+</section>
+<section id="examples-from-open-source-projects-and-technical-writing" class="level2" data-number="12.11">
+<h2 data-number="12.11" class="anchored" data-anchor-id="examples-from-open-source-projects-and-technical-writing"><span class="header-section-number">12.11</span> Examples from Open Source Projects and Technical Writing</h2>
+<p>Open source projects provide some of the best examples of documentation structure, because their documentation must serve a diverse audience without a dedicated documentation team.</p>
+<p><strong>Read the Docs</strong> hosts documentation for thousands of open source projects and has established structural conventions: a landing page with badges, a quick-start guide, a tutorial, a reference, and a contributing guide. This structure has become a de facto standard.</p>
+<p><strong>Django’s documentation</strong> is exemplary for its clear separation of tutorials, topic guides, reference guides, and how-to guides. Each section follows a consistent template, and the navigation is designed to make it clear which section the user is in.</p>
+<p><strong>Kubernetes documentation</strong> faces the challenge of documenting a complex, rapidly evolving system. Its structure includes concepts, tasks, tutorials, and references, with extensive cross-referencing and a consistent entry template for each resource type.</p>
+</section>
+<section id="how-good-documentation-structure-prevents-errors-and-misunderstandings" class="level2" data-number="12.12">
+<h2 data-number="12.12" class="anchored" data-anchor-id="how-good-documentation-structure-prevents-errors-and-misunderstandings"><span class="header-section-number">12.12</span> How Good Documentation Structure Prevents Errors and Misunderstandings</h2>
+<p>The ultimate test of documentation structure is whether it prevents errors. A well-structured document makes it easy to find the right information and hard to misinterpret it.</p>
+<p>Specific structural features that prevent errors include:</p>
+<ul>
+<li><strong>Warnings and cautions</strong> — Visually distinguished from regular text, placed before the step they apply to.</li>
+<li><strong>Prerequisites</strong> — Stated explicitly before the procedure that requires them.</li>
+<li><strong>Expected results</strong> — Given for each step, so the user can verify they are on the right track.</li>
+<li><strong>Troubleshooting</strong> — Co-located with the procedure it relates to, not in a separate section.</li>
+<li><strong>Glossary</strong> — Available for unfamiliar terms.</li>
+</ul>
+<p>In safety-critical domains, documentation structure is regulated. Aviation maintenance manuals, medical device documentation, and nuclear procedure documents must follow strict structural standards because lives depend on them.</p>
+</section>
+<section id="conclusion" class="level2" data-number="12.13">
+<h2 data-number="12.13" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">12.13</span> Conclusion</h2>
+<p>Documentation structure is not an aesthetic choice; it is a usability requirement. The structure of a document determines whether its users can find the information they need, understand it correctly, and apply it without error. From the hierarchical precision of a specification to the step-by-step clarity of a tutorial, documentation structure encodes the relationship between the user’s task and the system’s capabilities.</p>
+<p>The principles discussed in this chapter—task-orientation, audience-awareness, consistency, modularity, minimalism—are not abstract ideals. They are practical tools for creating documentation that works. As documentation moves increasingly into digital, interactive, and AI-assisted formats, these structural principles will remain essential, even as the specific conventions evolve.</p>
+</section>
+<section id="references" class="level2" data-number="12.14">
+<h2 data-number="12.14" class="anchored" data-anchor-id="references"><span class="header-section-number">12.14</span> References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-brown2007managing" class="csl-entry" role="listitem">
+Brown, M., and K. Henthorne. 2007. <em>Managing Technical Documentation Projects: A Guide for Technical Communicators</em>. Wiley.
+</div>
+<div id="ref-carroll1998minimalism" class="csl-entry" role="listitem">
+Carroll, John M. 1998. <em>Minimalism Beyond the Nurnberg Funnel</em>. MIT Press.
+</div>
+<div id="ref-hackos2004information" class="csl-entry" role="listitem">
+Hackos, JoAnn T. 2004. <em>Information Development: Managing Your Documentation Projects, Portfolio, and People</em>. Wiley.
+</div>
+<div id="ref-priestley2001dita" class="csl-entry" role="listitem">
+Priestley, Michael. 2001. <span>“DITA: An XML-Based Technical Documentation Architecture.”</span> <em>Technical Communication</em> 48 (3): 308–19.
+</div>
+<div id="ref-robertson2012information" class="csl-entry" role="listitem">
+Robertson, A., Peter Morville, and Louis Rosenfeld. 2012. <em>Information Architecture for the World Wide Web</em>. 3rd ed. O’Reilly Media.
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../../chapters/part4_encoding_writing/chapter10.html" class="pagination-link" aria-label="Chapter 10 — Book Structure">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../chapters/part4_encoding_writing/chapter12.html" class="pagination-link" aria-label="Chapter 12 — Style and Format Consistency">
+        <span class="nav-page-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12 — Style and Format Consistency</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

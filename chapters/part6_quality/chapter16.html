@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.36">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>17&nbsp; Speakable, Visible, Memorable, Computable – Naming, Representation, and Encoding</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../chapters/part6_quality/chapter17.html" rel="next">
+<link href="../../chapters/part5_encoding_systems/chapter15.html" rel="prev">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5ccb035bea26c1e21f80f44cf7c27909.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-sidebar floating quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part6_quality/chapter16.html">Part VI — Representation Quality</a></li><li class="breadcrumb-item"><a href="../../chapters/part6_quality/chapter16.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="../../">Naming, Representation, and Encoding</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Preface</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../intro.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Introduction</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../tablecontent.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Volume III — Naming, Representation, and Encoding</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part I — Naming and Definition</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Chapter 1: Naming as Stabilization</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Chapter 2: Definition</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part1_naming/chapter03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Chapter 3: Term Systems</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part II — Representation Forms</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Chapter 4: Outline</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">Chapter 5: Diagram and Map</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part2_representation/chapter06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">Chapter 6: Table and Matrix</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part III — Encoding for Memory</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Memory Anchors</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Hierarchical Memory</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part3_encoding_memory/chapter09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part IV — Encoding for Writing and Documentation</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part4_encoding_writing/chapter12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12 — Style and Format Consistency</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part V — Encoding for Systems and Machines</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">14</span>&nbsp; <span class="chapter-title">Chapter 13: Structured Fields and Formats</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">15</span>&nbsp; <span class="chapter-title">Chapter 14: Prompt and Workflow Encoding</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part5_encoding_systems/chapter15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Chapter 15: Dataset and Machine-Readable Architecture</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true">
+ <span class="menu-text">Part VI — Representation Quality</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-6" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter16.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/part6_quality/chapter18.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../summary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Conclusion</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../references.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">References</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#the-four-criteria-of-representation-quality" id="toc-the-four-criteria-of-representation-quality" class="nav-link active" data-scroll-target="#the-four-criteria-of-representation-quality"><span class="header-section-number">17.1</span> The Four Criteria of Representation Quality</a></li>
+  <li><a href="#speakability-the-test-of-linguistic-expressibility" id="toc-speakability-the-test-of-linguistic-expressibility" class="nav-link" data-scroll-target="#speakability-the-test-of-linguistic-expressibility"><span class="header-section-number">17.2</span> Speakability: The Test of Linguistic Expressibility</a>
+  <ul class="collapse">
+  <li><a href="#nameability-as-the-foundation" id="toc-nameability-as-the-foundation" class="nav-link" data-scroll-target="#nameability-as-the-foundation"><span class="header-section-number">17.2.1</span> Nameability as the Foundation</a></li>
+  <li><a href="#describability-and-explanatory-power" id="toc-describability-and-explanatory-power" class="nav-link" data-scroll-target="#describability-and-explanatory-power"><span class="header-section-number">17.2.2</span> Describability and Explanatory Power</a></li>
+  <li><a href="#linguistic-expressibility-as-a-design-constraint" id="toc-linguistic-expressibility-as-a-design-constraint" class="nav-link" data-scroll-target="#linguistic-expressibility-as-a-design-constraint"><span class="header-section-number">17.2.3</span> Linguistic Expressibility as a Design Constraint</a></li>
+  </ul></li>
+  <li><a href="#visibility-the-test-of-graphical-and-spatial-representation" id="toc-visibility-the-test-of-graphical-and-spatial-representation" class="nav-link" data-scroll-target="#visibility-the-test-of-graphical-and-spatial-representation"><span class="header-section-number">17.3</span> Visibility: The Test of Graphical and Spatial Representation</a>
+  <ul class="collapse">
+  <li><a href="#the-cognitive-advantage-of-spatial-representation" id="toc-the-cognitive-advantage-of-spatial-representation" class="nav-link" data-scroll-target="#the-cognitive-advantage-of-spatial-representation"><span class="header-section-number">17.3.1</span> The Cognitive Advantage of Spatial Representation</a></li>
+  <li><a href="#forms-of-visibility" id="toc-forms-of-visibility" class="nav-link" data-scroll-target="#forms-of-visibility"><span class="header-section-number">17.3.2</span> Forms of Visibility</a></li>
+  <li><a href="#the-visibility-test" id="toc-the-visibility-test" class="nav-link" data-scroll-target="#the-visibility-test"><span class="header-section-number">17.3.3</span> The Visibility Test</a></li>
+  </ul></li>
+  <li><a href="#memorable-the-test-of-cognitive-retention" id="toc-memorable-the-test-of-cognitive-retention" class="nav-link" data-scroll-target="#memorable-the-test-of-cognitive-retention"><span class="header-section-number">17.4</span> Memorable: The Test of Cognitive Retention</a>
+  <ul class="collapse">
+  <li><a href="#the-cognitive-limits-of-representation" id="toc-the-cognitive-limits-of-representation" class="nav-link" data-scroll-target="#the-cognitive-limits-of-representation"><span class="header-section-number">17.4.1</span> The Cognitive Limits of Representation</a></li>
+  <li><a href="#design-for-memorability" id="toc-design-for-memorability" class="nav-link" data-scroll-target="#design-for-memorability"><span class="header-section-number">17.4.2</span> Design for Memorability</a></li>
+  <li><a href="#the-memorability-test" id="toc-the-memorability-test" class="nav-link" data-scroll-target="#the-memorability-test"><span class="header-section-number">17.4.3</span> The Memorability Test</a></li>
+  </ul></li>
+  <li><a href="#computable-the-test-of-machine-processability" id="toc-computable-the-test-of-machine-processability" class="nav-link" data-scroll-target="#computable-the-test-of-machine-processability"><span class="header-section-number">17.5</span> Computable: The Test of Machine Processability</a>
+  <ul class="collapse">
+  <li><a href="#formality-and-processability" id="toc-formality-and-processability" class="nav-link" data-scroll-target="#formality-and-processability"><span class="header-section-number">17.5.1</span> Formality and Processability</a></li>
+  <li><a href="#the-spectrum-of-computability" id="toc-the-spectrum-of-computability" class="nav-link" data-scroll-target="#the-spectrum-of-computability"><span class="header-section-number">17.5.2</span> The Spectrum of Computability</a></li>
+  <li><a href="#the-computability-test" id="toc-the-computability-test" class="nav-link" data-scroll-target="#the-computability-test"><span class="header-section-number">17.5.3</span> The Computability Test</a></li>
+  </ul></li>
+  <li><a href="#the-interdependence-of-the-four-criteria" id="toc-the-interdependence-of-the-four-criteria" class="nav-link" data-scroll-target="#the-interdependence-of-the-four-criteria"><span class="header-section-number">17.6</span> The Interdependence of the Four Criteria</a>
+  <ul class="collapse">
+  <li><a href="#reinforcing-interactions" id="toc-reinforcing-interactions" class="nav-link" data-scroll-target="#reinforcing-interactions"><span class="header-section-number">17.6.1</span> Reinforcing Interactions</a></li>
+  <li><a href="#tensions-and-trade-offs" id="toc-tensions-and-trade-offs" class="nav-link" data-scroll-target="#tensions-and-trade-offs"><span class="header-section-number">17.6.2</span> Tensions and Trade-offs</a></li>
+  </ul></li>
+  <li><a href="#a-practical-evaluation-framework" id="toc-a-practical-evaluation-framework" class="nav-link" data-scroll-target="#a-practical-evaluation-framework"><span class="header-section-number">17.7</span> A Practical Evaluation Framework</a>
+  <ul class="collapse">
+  <li><a href="#applying-the-framework-examples" id="toc-applying-the-framework-examples" class="nav-link" data-scroll-target="#applying-the-framework-examples"><span class="header-section-number">17.7.1</span> Applying the Framework: Examples</a></li>
+  <li><a href="#identifying-weak-points" id="toc-identifying-weak-points" class="nav-link" data-scroll-target="#identifying-weak-points"><span class="header-section-number">17.7.2</span> Identifying Weak Points</a></li>
+  </ul></li>
+  <li><a href="#the-role-of-audience-and-context" id="toc-the-role-of-audience-and-context" class="nav-link" data-scroll-target="#the-role-of-audience-and-context"><span class="header-section-number">17.8</span> The Role of Audience and Context</a></li>
+  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">17.9</span> Conclusion</a></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">17.10</span> References</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part6_quality/chapter16.html">Part VI — Representation Quality</a></li><li class="breadcrumb-item"><a href="../../chapters/part6_quality/chapter16.html"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="the-four-criteria-of-representation-quality" class="level2" data-number="17.1">
+<h2 data-number="17.1" class="anchored" data-anchor-id="the-four-criteria-of-representation-quality"><span class="header-section-number">17.1</span> The Four Criteria of Representation Quality</h2>
+<p>Throughout this volume, we have explored how internal structures—conceptual models, mental categories, logical relations, and cognitive frameworks—become external forms that can be spoken, seen, remembered, and used. We have examined naming and definition as the foundation of linguistic externalization (Part I), representation forms as the visual and symbolic expression of structure (Part II), memory systems as the encoding of structure for cognitive retention (Part III), writing and documentation as the encoding of structure for communication (Part IV), and machine-readable formats as the encoding of structure for computational processing (Part V).</p>
+<p>The question that remains is evaluative: How do we know whether a representation is <em>good</em>? What criteria can we use to assess the quality of any representation, whether it is a name, a diagram, a table, a database schema, or a knowledge graph? This chapter proposes a unified framework organized around four fundamental criteria: <strong>speakability</strong>, <strong>visibility</strong>, <strong>memorability</strong>, and <strong>computability</strong>. A representation that satisfies all four criteria is one that can be fully expressed in language, visually apprehended, cognitively retained, and algorithmically processed. It is, in a word, <em>robust</em>.</p>
+</section>
+<section id="speakability-the-test-of-linguistic-expressibility" class="level2" data-number="17.2">
+<h2 data-number="17.2" class="anchored" data-anchor-id="speakability-the-test-of-linguistic-expressibility"><span class="header-section-number">17.2</span> Speakability: The Test of Linguistic Expressibility</h2>
+<p>The first criterion asks whether a structure can be expressed in language. Can we describe it? Can we name its parts? Can we explain its relationships to others? These questions probe what might be called the <strong>linguistic grasp</strong> of a structure.</p>
+<section id="nameability-as-the-foundation" class="level3" data-number="17.2.1">
+<h3 data-number="17.2.1" class="anchored" data-anchor-id="nameability-as-the-foundation"><span class="header-section-number">17.2.1</span> Nameability as the Foundation</h3>
+<p>At the most basic level, speakability requires that the elements of a structure have names. This is not a trivial requirement, as the earlier chapters on naming (Chapters 1–3) made clear. A structure whose components are nameless is a structure that cannot be pointed to, referred to, or communicated. Consider the problem of describing a complex software architecture without naming its components: one must resort to pointing, drawing, or gesturing—modes that are fragile and context-dependent.</p>
+<p>The philosopher of language Saul Kripke distinguished between <em>rigid designators</em>—names that refer to the same entity in all possible worlds—and <em>accidental descriptions</em>—characterizations that might change. A speakable structure is one whose key elements have rigid designators within the relevant discourse community. This does not mean that every element must have a unique name, but that the naming system must be sufficiently precise to disambiguate the essential components.</p>
+</section>
+<section id="describability-and-explanatory-power" class="level3" data-number="17.2.2">
+<h3 data-number="17.2.2" class="anchored" data-anchor-id="describability-and-explanatory-power"><span class="header-section-number">17.2.2</span> Describability and Explanatory Power</h3>
+<p>Beyond mere naming, speakability requires that relationships between elements can be described. A structure that is purely intuitive—that you can “feel” but not explain—fails the test of speakability. This is the distinction that <span class="citation" data-cites="winograd1986understanding">Winograd and Flores (<a href="#ref-winograd1986understanding" role="doc-biblioref">1986</a>)</span> draw between <em>knowledge that is formalized</em> and <em>knowledge that is merely tacit</em>.</p>
+<p>A speakable representation can be: - <strong>Summarized</strong>: Its essence can be captured in a few sentences - <strong>Paraphrased</strong>: The same structure can be described from multiple perspectives - <strong>Questioned</strong>: One can ask about its properties and receive meaningful answers - <strong>Taught</strong>: It can be transmitted to others who do not already know it</p>
+<p>These criteria connect directly to the work of <span class="citation" data-cites="norman1988design">Norman (<a href="#ref-norman1988design" role="doc-biblioref">1988</a>)</span> on conceptual models. A good conceptual model is one that can be explained to a new user. When a representation is not speakable, the structure it carries remains locked within the mind of its creator, inaccessible to others.</p>
+</section>
+<section id="linguistic-expressibility-as-a-design-constraint" class="level3" data-number="17.2.3">
+<h3 data-number="17.2.3" class="anchored" data-anchor-id="linguistic-expressibility-as-a-design-constraint"><span class="header-section-number">17.2.3</span> Linguistic Expressibility as a Design Constraint</h3>
+<p>The constraint of speakability has practical implications for how we design representations. It suggests that every representation should come with a vocabulary—a lexicon of terms that have been explicitly defined. It suggests that the relationships between these terms should be expressible in natural language sentences. And it suggests that the representation as a whole should be describable at multiple levels of granularity—from a high-level overview down to detailed specifications.</p>
+</section>
+</section>
+<section id="visibility-the-test-of-graphical-and-spatial-representation" class="level2" data-number="17.3">
+<h2 data-number="17.3" class="anchored" data-anchor-id="visibility-the-test-of-graphical-and-spatial-representation"><span class="header-section-number">17.3</span> Visibility: The Test of Graphical and Spatial Representation</h2>
+<p>The second criterion asks whether a structure can be shown. Can it be diagrammed? Can its relationships be visually mapped? Can it be arranged in space so that its organization is perceptually evident?</p>
+<section id="the-cognitive-advantage-of-spatial-representation" class="level3" data-number="17.3.1">
+<h3 data-number="17.3.1" class="anchored" data-anchor-id="the-cognitive-advantage-of-spatial-representation"><span class="header-section-number">17.3.1</span> The Cognitive Advantage of Spatial Representation</h3>
+<p>The cognitive science literature provides strong evidence that spatial representations support reasoning in ways that purely linguistic representations do not. <span class="citation" data-cites="larkin1987diagrammatic">Larkin and Simon (<a href="#ref-larkin1987diagrammatic" role="doc-biblioref">1987</a>)</span> demonstrated that diagrams reduce the load on working memory by making information about relationships directly available through spatial arrangement, rather than requiring the viewer to compute those relationships from a textual description.</p>
+<p>A visible representation externalizes structure in a way that allows the human visual system—a massively parallel pattern-recognition engine—to do much of the work. <span class="citation" data-cites="ware2012information">Ware (<a href="#ref-ware2012information" role="doc-biblioref">2012</a>)</span> has shown how preattentive visual features such as color, shape, size, and spatial position can encode information without requiring conscious attention, making the perception of structure nearly instantaneous.</p>
+</section>
+<section id="forms-of-visibility" class="level3" data-number="17.3.2">
+<h3 data-number="17.3.2" class="anchored" data-anchor-id="forms-of-visibility"><span class="header-section-number">17.3.2</span> Forms of Visibility</h3>
+<p>Visibility takes multiple forms:</p>
+<ul>
+<li><strong>Diagrams</strong>: Spatial arrangements of boxes, lines, and labels that show relationships such as hierarchy, flow, and connection</li>
+<li><strong>Tables</strong>: Two-dimensional arrays that allow comparison across categories</li>
+<li><strong>Timelines</strong>: Linear arrangements that encode temporal order and duration</li>
+<li><strong>Maps</strong>: Spatial arrangements that encode geographic or abstract proximity</li>
+<li><strong>Matrices</strong>: Grids that show the presence or absence of relationships between sets of elements</li>
+</ul>
+<p>Each of these visual forms has its own strengths. A tree diagram visualizes hierarchical structure effectively. A flow chart visualizes sequential and conditional processes. A matrix visualizes cross-cutting relationships. The choice of visual form should depend on the nature of the structure being represented.</p>
+</section>
+<section id="the-visibility-test" class="level3" data-number="17.3.3">
+<h3 data-number="17.3.3" class="anchored" data-anchor-id="the-visibility-test"><span class="header-section-number">17.3.3</span> The Visibility Test</h3>
+<p>To test whether a representation is visible, one can ask:</p>
+<ol type="1">
+<li>Can the structure be drawn on a single page (or screen)?</li>
+<li>Can a viewer grasp the overall organization within a few seconds?</li>
+<li>Are the most important relationships immediately apparent?</li>
+<li>Does the visual form use space to encode meaning, rather than just decoration?</li>
+<li>Can the representation be scanned quickly to find specific information?</li>
+</ol>
+<p>A representation that fails these tests is one that may be logically sound but perceptually opaque. Its structure is present but not accessible to the eye.</p>
+</section>
+</section>
+<section id="memorable-the-test-of-cognitive-retention" class="level2" data-number="17.4">
+<h2 data-number="17.4" class="anchored" data-anchor-id="memorable-the-test-of-cognitive-retention"><span class="header-section-number">17.4</span> Memorable: The Test of Cognitive Retention</h2>
+<p>The third criterion asks whether a structure can be remembered. Can its essential features be held in mind? Can it be recalled accurately after a period of time? Can it be retrieved easily when needed?</p>
+<section id="the-cognitive-limits-of-representation" class="level3" data-number="17.4.1">
+<h3 data-number="17.4.1" class="anchored" data-anchor-id="the-cognitive-limits-of-representation"><span class="header-section-number">17.4.1</span> The Cognitive Limits of Representation</h3>
+<p>The human memory system has well-known limitations. Working memory can hold approximately seven items simultaneously, as famously documented by Miller’s work on the magical number seven <span class="citation" data-cites="chomsky2002syntactic">(<a href="#ref-chomsky2002syntactic" role="doc-biblioref">Chomsky 2002</a>)</span>. Long-term memory requires encoding strategies such as chunking, association, and rehearsal. A representation that overloads these capacities is one that will not be retained.</p>
+<p><span class="citation" data-cites="yates1966art">Yates (<a href="#ref-yates1966art" role="doc-biblioref">1966</a>)</span>, in her landmark study of classical memory systems, showed how the ancient art of memory relied on spatial encoding: structures were remembered by being mapped onto familiar architectural spaces, with each element placed in a specific location within the mental image of a building. This technique, still used by memory champions today, demonstrates that memorability is not just a property of the representation but also of the encoding strategies it affords.</p>
+</section>
+<section id="design-for-memorability" class="level3" data-number="17.4.2">
+<h3 data-number="17.4.2" class="anchored" data-anchor-id="design-for-memorability"><span class="header-section-number">17.4.2</span> Design for Memorability</h3>
+<p>A memorable representation exhibits several properties:</p>
+<ul>
+<li><strong>Chunking</strong>: The structure groups related elements into meaningful clusters that fit within working memory limits</li>
+<li><strong>Anchoring</strong>: The structure connects new information to familiar concepts or schemas</li>
+<li><strong>Hierarchy</strong>: The structure organizes elements into levels, with higher levels providing overview and lower levels providing detail</li>
+<li><strong>Redundancy</strong>: The structure encodes the same information in multiple ways, creating multiple retrieval paths</li>
+<li><strong>Distinctiveness</strong>: The structure uses distinctive features that make it stand out from similar structures</li>
+</ul>
+<p>The memorability of a representation is enhanced when it provides what <span class="citation" data-cites="hutchins1995cognition">Hutchins (<a href="#ref-hutchins1995cognition" role="doc-biblioref">1995</a>)</span> called <em>cognitive artifacts</em>—external structures that support internal cognitive processes. A memorable representation is one that becomes, in a sense, a part of the user’s cognitive system, extending their ability to retain and manipulate complex structures.</p>
+</section>
+<section id="the-memorability-test" class="level3" data-number="17.4.3">
+<h3 data-number="17.4.3" class="anchored" data-anchor-id="the-memorability-test"><span class="header-section-number">17.4.3</span> The Memorability Test</h3>
+<p>To test a representation for memorability, one can ask:</p>
+<ol type="1">
+<li>Can the structure be recalled from memory after a brief study?</li>
+<li>Can a user reconstruct the representation without external aids?</li>
+<li>Does the representation use patterns that align with natural cognitive categories?</li>
+<li>Can the structure be taught to someone else purely from memory?</li>
+<li>Does the representation provide mnemonic anchors that aid recall?</li>
+</ol>
+</section>
+</section>
+<section id="computable-the-test-of-machine-processability" class="level2" data-number="17.5">
+<h2 data-number="17.5" class="anchored" data-anchor-id="computable-the-test-of-machine-processability"><span class="header-section-number">17.5</span> Computable: The Test of Machine Processability</h2>
+<p>The fourth criterion asks whether a structure can be processed by machines. Is it formalized? Can it be encoded in a computable form? Can it be validated, transformed, and queried algorithmically?</p>
+<section id="formality-and-processability" class="level3" data-number="17.5.1">
+<h3 data-number="17.5.1" class="anchored" data-anchor-id="formality-and-processability"><span class="header-section-number">17.5.1</span> Formality and Processability</h3>
+<p>A computable representation is one that has been made formal—its syntax is explicit, its grammar is unambiguous, and its elements can be identified and manipulated by algorithmic processes. This requirement connects to the discussion of syntactic structures in <span class="citation" data-cites="chomsky2002syntactic">Chomsky (<a href="#ref-chomsky2002syntactic" role="doc-biblioref">2002</a>)</span> and to the broader tradition of formal languages in computer science.</p>
+<p>A representation that is computable can be: - <strong>Parsed</strong>: Its elements can be identified and extracted automatically - <strong>Validated</strong>: Its conformance to a schema or grammar can be checked - <strong>Transformed</strong>: It can be converted from one form to another - <strong>Queried</strong>: Specific information can be retrieved programmatically - <strong>Reasoned over</strong>: Logical inferences can be drawn from its content</p>
+</section>
+<section id="the-spectrum-of-computability" class="level3" data-number="17.5.2">
+<h3 data-number="17.5.2" class="anchored" data-anchor-id="the-spectrum-of-computability"><span class="header-section-number">17.5.2</span> The Spectrum of Computability</h3>
+<p>Not all representations need to be fully computable, but the degree of computability is an important design dimension. <span class="citation" data-cites="sowa1999knowledge">Sowa (<a href="#ref-sowa1999knowledge" role="doc-biblioref">1999</a>)</span> distinguished between different levels of formalization in knowledge representation, ranging from entirely informal (natural language text) through semi-formal (structured documents with templates) to fully formal (logical axioms and machine-readable ontologies).</p>
+<p>The level of computability appropriate for a representation depends on its intended use. A representation designed for human readers may need only partial computability (e.g., a document with a structured table of contents that can be automatically extracted). A representation designed for machine processing, such as a database schema or an API specification, requires full computability (e.g., a formally defined grammar that supports automated validation and transformation).</p>
+</section>
+<section id="the-computability-test" class="level3" data-number="17.5.3">
+<h3 data-number="17.5.3" class="anchored" data-anchor-id="the-computability-test"><span class="header-section-number">17.5.3</span> The Computability Test</h3>
+<p>To test a representation for computability, one can ask:</p>
+<ol type="1">
+<li>Is the representation’s syntax explicitly documented?</li>
+<li>Can a parser be written for the representation?</li>
+<li>Can the representation be validated against a schema?</li>
+<li>Can the representation be converted to another format without loss of information?</li>
+<li>Can queries be answered from the representation algorithmically?</li>
+</ol>
+</section>
+</section>
+<section id="the-interdependence-of-the-four-criteria" class="level2" data-number="17.6">
+<h2 data-number="17.6" class="anchored" data-anchor-id="the-interdependence-of-the-four-criteria"><span class="header-section-number">17.6</span> The Interdependence of the Four Criteria</h2>
+<p>The four criteria are not independent. They interact in complex ways, sometimes reinforcing each other and sometimes creating tensions.</p>
+<section id="reinforcing-interactions" class="level3" data-number="17.6.1">
+<h3 data-number="17.6.1" class="anchored" data-anchor-id="reinforcing-interactions"><span class="header-section-number">17.6.1</span> Reinforcing Interactions</h3>
+<p>Speakability and visibility often reinforce each other. A structure that can be described in words can often be diagrammed, and a structure that can be diagrammed is easier to describe. The combination of linguistic and visual representations creates a dual-coding effect that enhances both comprehensibility and memorability <span class="citation" data-cites="ware2012information">Ware (<a href="#ref-ware2012information" role="doc-biblioref">2012</a>)</span>.</p>
+<p>Visibility and memorability are deeply connected. As <span class="citation" data-cites="yates1966art">Yates (<a href="#ref-yates1966art" role="doc-biblioref">1966</a>)</span> demonstrated, the classical art of memory was fundamentally visual: structures were remembered by being placed in imagined spatial locations. Visible representations provide the spatial anchors that support memory.</p>
+<p>Memorability and speakability also reinforce each other. Structures that can be described in language are easier to remember, and structures that can be remembered are easier to describe. The narrative form—a story that captures the essential structure—is perhaps the most powerful reinforcement of memorability through speakability.</p>
+</section>
+<section id="tensions-and-trade-offs" class="level3" data-number="17.6.2">
+<h3 data-number="17.6.2" class="anchored" data-anchor-id="tensions-and-trade-offs"><span class="header-section-number">17.6.2</span> Tensions and Trade-offs</h3>
+<p>However, the criteria sometimes pull in different directions. A representation that is highly computable may be difficult to speak about naturally. Formal grammars, while unambiguous, often use notation that is opaque to non-specialists. The precision required for machine processing can conflict with the flexibility required for human communication.</p>
+<p>Similarly, a representation that is highly visible may sacrifice computability. Complex diagrams are easy for humans to interpret but difficult for machines to parse. The visual layout that communicates structure to a person may be opaque to an algorithm.</p>
+<p>Speakability and computability exist in particular tension. Natural language, while supremely speakable, is notoriously difficult to process computationally because of its ambiguity, context-dependence, and irregularity. Fully computable formal languages, by contrast, often sound unnatural when spoken aloud.</p>
+</section>
+</section>
+<section id="a-practical-evaluation-framework" class="level2" data-number="17.7">
+<h2 data-number="17.7" class="anchored" data-anchor-id="a-practical-evaluation-framework"><span class="header-section-number">17.7</span> A Practical Evaluation Framework</h2>
+<p>The four criteria can be operationalized into a practical framework for evaluating any representation. The framework involves scoring a representation on each criterion using a simple scale:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 23%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 19%">
+<col style="width: 19%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Criterion</th>
+<th>Score 0</th>
+<th>Score 1</th>
+<th>Score 2</th>
+<th>Score 3</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Speakable</td>
+<td>Cannot be described in words</td>
+<td>Can be named but not fully described</td>
+<td>Can be described with effort</td>
+<td>Easily and naturally described</td>
+</tr>
+<tr class="even">
+<td>Visible</td>
+<td>Cannot be diagrammed</td>
+<td>Can be diagrammed but the diagram is misleading</td>
+<td>Can be diagrammed with some clarity</td>
+<td>Naturally visualizable</td>
+</tr>
+<tr class="odd">
+<td>Memorable</td>
+<td>Cannot be remembered</td>
+<td>Can be remembered with significant effort</td>
+<td>Can be remembered with some cues</td>
+<td>Easily and naturally remembered</td>
+</tr>
+<tr class="even">
+<td>Computable</td>
+<td>Cannot be parsed</td>
+<td>Can be parsed but not validated</td>
+<td>Can be parsed and validated</td>
+<td>Fully formalized and machine-processable</td>
+</tr>
+</tbody>
+</table>
+<p>This framework can be used both for <strong>evaluation</strong> (assessing existing representations) and for <strong>design</strong> (guiding the creation of new representations).</p>
+<section id="applying-the-framework-examples" class="level3" data-number="17.7.1">
+<h3 data-number="17.7.1" class="anchored" data-anchor-id="applying-the-framework-examples"><span class="header-section-number">17.7.1</span> Applying the Framework: Examples</h3>
+<p><strong>Natural language text</strong>: Scores high on speakability (3) and memorability (2—stories are memorable), moderate on visibility (1—paragraphs are not naturally spatial), and low on computability (0—natural language is difficult to parse unambiguously).</p>
+<p><strong>A relational database schema</strong>: Scores high on computability (3) and moderate on visibility (2—entity-relationship diagrams help), but lower on speakability (1—SQL schema syntax is not natural language) and memorability (1—schemas are hard to remember without visualization).</p>
+<p><strong>A well-designed concept map</strong>: Scores high on visibility (3) and memorability (2—spatial arrangement aids recall), moderate on speakability (2—concepts can be named and described), and variable on computability (0–2, depending on whether the map follows a formal schema).</p>
+</section>
+<section id="identifying-weak-points" class="level3" data-number="17.7.2">
+<h3 data-number="17.7.2" class="anchored" data-anchor-id="identifying-weak-points"><span class="header-section-number">17.7.2</span> Identifying Weak Points</h3>
+<p>The framework helps identify where a representation needs improvement. A representation that scores well on computability but poorly on speakability may be technically correct but inaccessible to human users. A representation that scores well on visibility but poorly on memorability may be visually clear but cognitively overwhelming.</p>
+<p>The goal is not to maximize all four scores simultaneously—that may be impossible in practice—but to understand the trade-offs and make deliberate choices about which dimensions to prioritize based on the representation’s intended use and audience.</p>
+</section>
+</section>
+<section id="the-role-of-audience-and-context" class="level2" data-number="17.8">
+<h2 data-number="17.8" class="anchored" data-anchor-id="the-role-of-audience-and-context"><span class="header-section-number">17.8</span> The Role of Audience and Context</h2>
+<p>The quality of a representation is not absolute. It depends on who is using the representation and for what purpose. A representation that is highly speakable for a domain expert may be incomprehensible to a novice. A representation that is computable in one programming language may not be in another.</p>
+<p><span class="citation" data-cites="winograd1986understanding">Winograd and Flores (<a href="#ref-winograd1986understanding" role="doc-biblioref">1986</a>)</span> emphasized that understanding is always situated—it depends on the background, tools, and practices of the community in which the representation is used. The four-criteria framework must therefore be applied with attention to audience and context:</p>
+<ul>
+<li><strong>Audience</strong>: Researchers may prioritize speakability; practitioners may prioritize visibility; system engineers may prioritize computability</li>
+<li><strong>Purpose</strong>: A representation for teaching may prioritize memorability; a representation for data exchange may prioritize computability</li>
+<li><strong>Medium</strong>: A printed book prioritizes visibility; a verbal presentation prioritizes speakability; a software system prioritizes computability</li>
+</ul>
+</section>
+<section id="conclusion" class="level2" data-number="17.9">
+<h2 data-number="17.9" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">17.9</span> Conclusion</h2>
+<p>The four criteria of speakability, visibility, memorability, and computability provide a framework for evaluating and designing representations. A robust representation is one that satisfies all four criteria to an adequate degree: it can be expressed in language, shown visually, retained in memory, and processed by machines. The framework reveals the trade-offs that are inherent in representation design and provides a practical tool for identifying weak points and guiding improvement.</p>
+<p>In the chapters that follow, we will use this framework to analyze representation failures (Chapter 17) and to design complete representation packs (Chapter 18). The framework is not merely analytical; it is generative. It provides a target to aim for when creating representations that truly carry structure—from mind to word, from word to image, from image to memory, and from memory to machine.</p>
+<hr>
+</section>
+<section id="references" class="level2" data-number="17.10">
+<h2 data-number="17.10" class="anchored" data-anchor-id="references"><span class="header-section-number">17.10</span> References</h2>
+<p><span class="citation" data-cites="hutchins1995cognition">(<a href="#ref-hutchins1995cognition" role="doc-biblioref">Hutchins 1995</a>)</span> Edwin Hutchins. <em>Cognition in the Wild</em>. MIT Press, 1995.</p>
+<p><span class="citation" data-cites="kirschner2006visualizing">(<a href="#ref-kirschner2006visualizing" role="doc-biblioref">Kirschner et al. 2006</a>)</span> Paul A. Kirschner et al.&nbsp;<em>Visualizing Argumentation: Software Tools for Collaborative and Educational Sense-Making</em>. Springer, 2006.</p>
+<p><span class="citation" data-cites="larkin1987diagrammatic">(<a href="#ref-larkin1987diagrammatic" role="doc-biblioref">Larkin and Simon 1987</a>)</span> Jill H. Larkin and Herbert A. Simon. “Why a Diagram is (Sometimes) Worth Ten Thousand Words.” <em>Cognitive Science</em> 11(1): 65–100, 1987.</p>
+<p><span class="citation" data-cites="norman1988design">(<a href="#ref-norman1988design" role="doc-biblioref">Norman 1988</a>)</span> Donald A. Norman. <em>The Design of Everyday Things</em>. Basic Books, 1988.</p>
+<p><span class="citation" data-cites="sowa1999knowledge">(<a href="#ref-sowa1999knowledge" role="doc-biblioref">Sowa 1999</a>)</span> John F. Sowa. <em>Knowledge Representation: Logical, Philosophical, and Computational Foundations</em>. Brooks/Cole, 1999.</p>
+<p><span class="citation" data-cites="ware2012information">(<a href="#ref-ware2012information" role="doc-biblioref">Ware 2012</a>)</span> Colin Ware. <em>Information Visualization: Perception for Design</em> (3rd ed.). Morgan Kaufmann, 2012.</p>
+<p><span class="citation" data-cites="winograd1986understanding">(<a href="#ref-winograd1986understanding" role="doc-biblioref">Winograd and Flores 1986</a>)</span> Terry Winograd and Fernando Flores. <em>Understanding Computers and Cognition: A New Foundation for Design</em>. Ablex Publishing, 1986.</p>
+<p><span class="citation" data-cites="yates1966art">(<a href="#ref-yates1966art" role="doc-biblioref">Yates 1966</a>)</span> Frances A. Yates. <em>The Art of Memory</em>. University of Chicago Press, 1966.</p>
+<p><span class="citation" data-cites="zachman1987framework">(<a href="#ref-zachman1987framework" role="doc-biblioref">Zachman 1987</a>)</span> John A. Zachman. “A Framework for Information Systems Architecture.” <em>IBM Systems Journal</em> 26(3): 276–292, 1987.</p>
+<p><span class="citation" data-cites="chomsky2002syntactic">(<a href="#ref-chomsky2002syntactic" role="doc-biblioref">Chomsky 2002</a>)</span> Noam Chomsky. <em>Syntactic Structures</em> (2nd ed.). Mouton de Gruyter, 2002.</p>
+<p><span class="citation" data-cites="hutchins1995cognition">(<a href="#ref-hutchins1995cognition" role="doc-biblioref">Hutchins 1995</a>)</span> Edwin Hutchins. <em>Cognition in the Wild</em>. MIT Press, 1995.</p>
+
+
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-chomsky2002syntactic" class="csl-entry" role="listitem">
+Chomsky, Noam. 2002. <em>Syntactic Structures</em>. 2nd ed. Mouton de Gruyter.
+</div>
+<div id="ref-hutchins1995cognition" class="csl-entry" role="listitem">
+Hutchins, Edwin. 1995. <em>Cognition in the Wild</em>. MIT Press.
+</div>
+<div id="ref-kirschner2006visualizing" class="csl-entry" role="listitem">
+Kirschner, Paul A., Simon J. Buckingham-Shum, and Chad S. Carr. 2006. <em>Visualizing Argumentation: Software Tools for Collaborative and Educational Sense-Making</em>. Springer.
+</div>
+<div id="ref-larkin1987diagrammatic" class="csl-entry" role="listitem">
+Larkin, Jill H., and Herbert A. Simon. 1987. <span>“Why a Diagram Is (Sometimes) Worth Ten Thousand Words.”</span> <em>Cognitive Science</em> 11 (1): 65–100.
+</div>
+<div id="ref-norman1988design" class="csl-entry" role="listitem">
+Norman, Donald A. 1988. <em>The Design of Everyday Things</em>. Basic Books.
+</div>
+<div id="ref-sowa1999knowledge" class="csl-entry" role="listitem">
+Sowa, John F. 1999. <em>Knowledge Representation: Logical, Philosophical, and Computational Foundations</em>. Brooks/Cole.
+</div>
+<div id="ref-ware2012information" class="csl-entry" role="listitem">
+Ware, Colin. 2012. <em>Information Visualization: Perception for Design</em>. 3rd ed. Morgan Kaufmann.
+</div>
+<div id="ref-winograd1986understanding" class="csl-entry" role="listitem">
+Winograd, Terry, and Fernando Flores. 1986. <em>Understanding Computers and Cognition: A New Foundation for Design</em>. Ablex Publishing.
+</div>
+<div id="ref-yates1966art" class="csl-entry" role="listitem">
+Yates, Frances A. 1966. <em>The Art of Memory</em>. University of Chicago Press.
+</div>
+<div id="ref-zachman1987framework" class="csl-entry" role="listitem">
+Zachman, John A. 1987. <span>“A Framework for Information Systems Architecture.”</span> <em>IBM Systems Journal</em> 26 (3): 276–92.
+</div>
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="../../chapters/part5_encoding_systems/chapter15.html" class="pagination-link" aria-label="Chapter 15: Dataset and Machine-Readable Architecture">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">16</span>&nbsp; <span class="chapter-title">Chapter 15: Dataset and Machine-Readable Architecture</span></span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="../../chapters/part6_quality/chapter17.html" class="pagination-link" aria-label="Representation Failure">
+        <span class="nav-page-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
