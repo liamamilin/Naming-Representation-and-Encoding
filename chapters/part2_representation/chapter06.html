@@ -23,7 +23,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -198,19 +217,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter07.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Memory Anchors</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Chapter 7: Memory Anchors</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Hierarchical Memory</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Chapter 8: Hierarchical Memory</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chapter 9: Compression for Recall</span></span></a>
   </div>
 </li>
       </ul>
@@ -227,19 +246,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10: Book Structure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11: Documentation Structure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12 — Style and Format Consistency</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12: Style and Format Consistency</span></span></a>
   </div>
 </li>
       </ul>
@@ -285,19 +304,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter16.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></span></a>
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Chapter 16: Speakable, Visible, Memorable, Computable</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter17.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Chapter 17: Representation Failure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter18.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Chapter 18: The Representation Pack</span></span></a>
   </div>
 </li>
       </ul>
@@ -324,18 +343,17 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#the-grid-as-representational-form" id="toc-the-grid-as-representational-form" class="nav-link active" data-scroll-target="#the-grid-as-representational-form"><span class="header-section-number">7.1</span> The Grid as Representational Form</a></li>
-  <li><a href="#what-tables-do-well" id="toc-what-tables-do-well" class="nav-link" data-scroll-target="#what-tables-do-well"><span class="header-section-number">7.2</span> What Tables Do Well</a></li>
-  <li><a href="#a-brief-history-of-tables" id="toc-a-brief-history-of-tables" class="nav-link" data-scroll-target="#a-brief-history-of-tables"><span class="header-section-number">7.3</span> A Brief History of Tables</a></li>
-  <li><a href="#types-of-tables" id="toc-types-of-tables" class="nav-link" data-scroll-target="#types-of-tables"><span class="header-section-number">7.4</span> Types of Tables</a></li>
-  <li><a href="#the-grammar-of-tables" id="toc-the-grammar-of-tables" class="nav-link" data-scroll-target="#the-grammar-of-tables"><span class="header-section-number">7.5</span> The Grammar of Tables</a></li>
-  <li><a href="#tables-in-scientific-writing" id="toc-tables-in-scientific-writing" class="nav-link" data-scroll-target="#tables-in-scientific-writing"><span class="header-section-number">7.6</span> Tables in Scientific Writing</a></li>
-  <li><a href="#tables-vs.-prose-vs.-diagrams" id="toc-tables-vs.-prose-vs.-diagrams" class="nav-link" data-scroll-target="#tables-vs.-prose-vs.-diagrams"><span class="header-section-number">7.7</span> Tables vs.&nbsp;Prose vs.&nbsp;Diagrams</a></li>
-  <li><a href="#matrices-tables-extended" id="toc-matrices-tables-extended" class="nav-link" data-scroll-target="#matrices-tables-extended"><span class="header-section-number">7.8</span> Matrices: Tables Extended</a></li>
-  <li><a href="#multi-dimensional-tables" id="toc-multi-dimensional-tables" class="nav-link" data-scroll-target="#multi-dimensional-tables"><span class="header-section-number">7.9</span> Multi-Dimensional Tables</a></li>
-  <li><a href="#design-principles-for-readable-tables" id="toc-design-principles-for-readable-tables" class="nav-link" data-scroll-target="#design-principles-for-readable-tables"><span class="header-section-number">7.10</span> Design Principles for Readable Tables</a></li>
-  <li><a href="#conclusion-the-table-as-machine-for-thinking" id="toc-conclusion-the-table-as-machine-for-thinking" class="nav-link" data-scroll-target="#conclusion-the-table-as-machine-for-thinking"><span class="header-section-number">7.11</span> Conclusion: The Table as Machine for Thinking</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">7.12</span> References</a></li>
+  <li><a href="#introduction-the-grid-as-representational-form" id="toc-introduction-the-grid-as-representational-form" class="nav-link active" data-scroll-target="#introduction-the-grid-as-representational-form"><span class="header-section-number">7.1</span> 6.1 Introduction: The Grid as Representational Form</a></li>
+  <li><a href="#a-brief-history-of-tables" id="toc-a-brief-history-of-tables" class="nav-link" data-scroll-target="#a-brief-history-of-tables"><span class="header-section-number">7.2</span> 6.2 A Brief History of Tables</a></li>
+  <li><a href="#types-of-tables" id="toc-types-of-tables" class="nav-link" data-scroll-target="#types-of-tables"><span class="header-section-number">7.3</span> 6.3 Types of Tables</a></li>
+  <li><a href="#the-grammar-of-tables" id="toc-the-grammar-of-tables" class="nav-link" data-scroll-target="#the-grammar-of-tables"><span class="header-section-number">7.4</span> 6.4 The Grammar of Tables</a></li>
+  <li><a href="#tables-vs.-prose-vs.-diagrams" id="toc-tables-vs.-prose-vs.-diagrams" class="nav-link" data-scroll-target="#tables-vs.-prose-vs.-diagrams"><span class="header-section-number">7.5</span> 6.5 Tables vs.&nbsp;Prose vs.&nbsp;Diagrams</a></li>
+  <li><a href="#matrices-and-multi-dimensional-tables" id="toc-matrices-and-multi-dimensional-tables" class="nav-link" data-scroll-target="#matrices-and-multi-dimensional-tables"><span class="header-section-number">7.6</span> 6.6 Matrices and Multi-Dimensional Tables</a></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">7.7</span> 6.7 Chapter Summary</a>
+  <ul class="collapse">
+  <li><a href="#must-remember" id="toc-must-remember" class="nav-link" data-scroll-target="#must-remember"><span class="header-section-number">7.7.1</span> Must Remember</a></li>
+  </ul></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">7.8</span> References</a></li>
   </ul>
 </nav>
     </div>
@@ -361,118 +379,105 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<blockquote class="blockquote">
-<p><em>“A table is a machine for comparison — it forces the eye to align, the mind to contrast.”</em></p>
-</blockquote>
-<section id="the-grid-as-representational-form" class="level2" data-number="7.1">
-<h2 data-number="7.1" class="anchored" data-anchor-id="the-grid-as-representational-form"><span class="header-section-number">7.1</span> The Grid as Representational Form</h2>
-<p>A table is a grid of rows and columns into which information is placed such that the spatial relationship of cells corresponds to a logical relationship among the data they contain. It is, along with the outline and the diagram, one of the three fundamental representational forms of structured information. Each form makes different aspects of structure accessible: the outline foregrounds hierarchy 1, the diagram foregrounds connectivity and spatial arrangement 2, and the table foregrounds comparison and classification.</p>
-<p>The essential structure of a table is deceptively simple. Rows typically represent entities or cases; columns represent attributes or variables; cells contain the values of the attributes for the cases. But this basic structure admits endless variation. Tables may have headers on the rows, columns, or both. They may include summary rows, sub-totals, and hierarchical category labels. They may be transposed (rows become columns and vice versa). They may be multi-dimensional, extending beyond the two dimensions of the printed page into the hyper-dimensional space of databases and pivot tables.</p>
-<p>What unifies all tables is the principle of <strong>alignment by category</strong>. Items placed in the same column share an attribute. Items in the same row share an entity. The reader’s eye moves vertically to compare values of a single attribute across entities, and horizontally to compare attributes within a single entity. The table makes these comparisons effortless — or, more precisely, it makes them the natural consequence of the visual layout. Tables are not neutral containers for data; they are cognitive tools that guide the eye toward particular patterns of attention.</p>
+<section id="introduction-the-grid-as-representational-form" class="level2" data-number="7.1">
+<h2 data-number="7.1" class="anchored" data-anchor-id="introduction-the-grid-as-representational-form"><span class="header-section-number">7.1</span> 6.1 Introduction: The Grid as Representational Form</h2>
+<p>A table is a grid of rows and columns into which information is placed such that the spatial relationship of cells corresponds to a logical relationship among the data they contain. Along with the outline and the diagram, the table is one of the three fundamental representational forms of structured information. Each form makes different aspects of structure accessible: the outline foregrounds hierarchy, the diagram foregrounds connectivity and spatial arrangement, and the table foregrounds comparison and classification. The essential structure of a table is deceptively simple: rows typically represent entities or cases, columns represent attributes or variables, and cells contain the values of the attributes for the cases. What unifies all tables is the principle of alignment by category: items placed in the same column share an attribute, items in the same row share an entity, and the reader’s eye moves vertically to compare values of a single attribute across entities and horizontally to compare attributes within a single entity.</p>
+<p>Tables excel at several cognitive tasks that are difficult or impossible to perform with prose or diagrams. They support <strong>comparison</strong> by bringing comparable values into close proximity – the reader can scan a column of numbers and immediately see which is largest, which is smallest, and how they are distributed. They support <strong>lookup</strong>, making them the optimal form for reference information: a well-designed table allows rapid location of a specific value through navigation by row and column headers. They support <strong>classification</strong> by defining categories through rows and columns, where the placement of an item at a particular intersection asserts that the item belongs to both categories simultaneously. And they support <strong>systematic coverage</strong>: a table with exhaustive row and column categories implicitly asserts that every combination of categories is accounted for, a property that database theorists call completeness. This chapter examines the table as a representational form, tracing its history, surveying its types, analyzing its grammar, comparing it with other forms, and exploring its extension into matrices and multi-dimensional representations.</p>
 </section>
-<section id="what-tables-do-well" class="level2" data-number="7.2">
-<h2 data-number="7.2" class="anchored" data-anchor-id="what-tables-do-well"><span class="header-section-number">7.2</span> What Tables Do Well</h2>
-<p>Tables excel at several cognitive tasks that are difficult or impossible to perform with prose or diagrams.</p>
-<p><strong>Comparison</strong>: A table brings comparable values into close proximity. The reader can scan a column of numbers — prices, temperatures, dates — and immediately see which is largest, which is smallest, and how they are distributed. This comparative function is the table’s primary cognitive value. As Tufte 6 observes, the modern table evolved precisely to support comparison at scale — comparing hundreds of items across dozens of attributes would be unthinkable in prose.</p>
-<p><strong>Lookup</strong>: A table is the optimal form for reference information. When a reader needs to find a specific value — the population of a city, the atomic weight of an element, the definition of a term — a well-designed table allows rapid location. This lookup function depends on the table’s structure: the reader navigates by row and column headers, scanning within those categories until the desired cell is found. The table is, in effect, a two-dimensional index.</p>
-<p><strong>Classification</strong>: Tables are natural classification devices. The rows and columns define categories, and the placement of an item at a particular row-column intersection asserts that the item belongs to both categories simultaneously. A periodic table of elements classifies elements by atomic number (rows) and chemical properties (columns). A decision matrix classifies options by their performance on multiple criteria. The table makes the classification visible: empty cells reveal gaps in the classification scheme; duplicate entries reveal overlap.</p>
-<p><strong>Systematic coverage</strong>: A table with exhaustive row and column categories implicitly asserts that every combination of categories is accounted for. This property — what database theorists call <strong>completeness</strong> — is one of the table’s most powerful analytic functions. A table of experimental conditions with rows for treatments and columns for measurement times asserts that every treatment was measured at every time. An empty cell in such a table is not neutral; it signals a missing observation.</p>
-<p>These functions make the table an indispensable tool in science, engineering, business, and administration — anywhere that systematic comparison and classification are required.</p>
+<section id="a-brief-history-of-tables" class="level2" data-number="7.2">
+<h2 data-number="7.2" class="anchored" data-anchor-id="a-brief-history-of-tables"><span class="header-section-number">7.2</span> 6.2 A Brief History of Tables</h2>
+<p>The table is one of the oldest representational forms in human civilization. The earliest known tables date to the fourth millennium BCE in Mesopotamia, where Sumerian scribes used clay tablets to record inventories of grain, livestock, and labor. These early accounting tables already possessed the essential structure: rows for items, columns for quantities, and a systematic arrangement that allowed rapid comparison and totaling. The Babylonians developed the table to a high degree of sophistication, producing clay tablets containing tables of squares, cubes, reciprocals, and compound interest calculations, as well as astronomical tables recording the positions of celestial bodies.</p>
+<p>The tradition of mathematical tables continued through the Hellenistic period, the Islamic Golden Age, and into the European Renaissance. The development of double-entry bookkeeping in fourteenth-century Italy, first described by Luca Pacioli in 1494, represents a major milestone in table design: the paired columns for debits and credits embody a logical structure in which every transaction appears twice and the two columns must balance, making the table an accounting machine that enforces consistency through its form 6. The scientific revolution of the seventeenth century elevated the table to a central role in empirical research: John Graunt’s <em>Natural and Political Observations upon the Bills of Mortality</em> (1662) used tables to analyze mortality data, and the table became the standard format for presenting scientific data because it allowed other researchers to verify, replicate, and extend original findings. The eighteenth century saw the taxonomic table exemplified by Linnaeus’s <em>Systema Naturae</em> (1735), while the nineteenth and twentieth centuries saw the table become the foundation of modern data management through Herman Hollerith’s punched cards, E. F. Codd’s relational database theory, and the modern spreadsheet from VisiCalc onward. This history reveals that the table is not a static form but an evolving one, each period adapting its basic structure to new purposes: accounting, astronomy, taxonomy, statistics, and computation.</p>
 </section>
-<section id="a-brief-history-of-tables" class="level2" data-number="7.3">
-<h2 data-number="7.3" class="anchored" data-anchor-id="a-brief-history-of-tables"><span class="header-section-number">7.3</span> A Brief History of Tables</h2>
-<p>The table is one of the oldest representational forms in human civilization. The earliest known tables date to the fourth millennium BCE in Mesopotamia, where Sumerian scribes used clay tablets to record inventories of grain, livestock, and labor. These early accounting tables already had the essential structure: rows for items, columns for quantities, and a systematic arrangement that allowed rapid comparison and totaling.</p>
-<p>The Babylonians developed the table to a high degree of sophistication. Clay tablets survive that contain tables of squares, cubes, reciprocals, and even compound interest calculations — mathematical tables that served as reference tools for commerce and administration. The Babylonians also produced astronomical tables recording the positions of celestial bodies — the ancestors of modern ephemeris tables.</p>
-<p>The tradition of mathematical tables continued through the Hellenistic period (Ptolemy’s <em>Almagest</em> contains extensive astronomical tables), the Islamic Golden Age (al-Khwārizmī’s astronomical and trigonometric tables), and into the European Renaissance. The development of double-entry bookkeeping in fourteenth-century Italy — first described by Luca Pacioli in 1494 — represents a major milestone in table design. The double-entry table, with its paired columns for debits and credits, embodies a logical structure: every transaction appears twice, once on each side, and the two columns must balance. This is the table as accounting machine — a representational form that enforces consistency through its structure 7.</p>
-<p>The scientific revolution of the seventeenth century elevated the table to a central role in empirical research. John Graunt’s <em>Natural and Political Observations upon the Bills of Mortality</em> (1662) used tables to analyze mortality data — the birth of statistical tables. Robert Boyle recorded experimental results in tables. John Flamsteed and other astronomers compiled star catalogs in tabular form. The table became the standard format for presenting scientific data because it allowed other researchers to verify, replicate, and extend the original findings.</p>
-<p>The eighteenth century saw the development of the <strong>taxonomic table</strong>, exemplified by Linnaeus’s <em>Systema Naturae</em> (1735). Linnaeus’s classification of plants and animals used tables to impose order on biological diversity. His tables were not merely records of observation but theoretical claims about the structure of the natural world — claims made visible and testable through their tabular form.</p>
-<p>In the nineteenth and twentieth centuries, the table became the foundation of modern data management. The punched cards used in the 1890 United States Census by Herman Hollerith were, in effect, physical tables — each card represented a row, and the positions of the punched holes encoded the column values. The relational database, developed by E. F. Codd in 1970, is fundamentally a theory of tables — relations, in Codd’s terminology — and the operations that can be performed on them. The modern spreadsheet, from VisiCalc (1979) through Excel and Google Sheets, is a table that can be manipulated interactively.</p>
-<p>This history reveals that the table is not a static form but an evolving one. Each period adapted the table’s basic structure to new purposes: accounting, astronomy, taxonomy, statistics, computation. The table’s persistence across millennia and across cultures testifies to its fundamental utility as a representational form.</p>
+<section id="types-of-tables" class="level2" data-number="7.3">
+<h2 data-number="7.3" class="anchored" data-anchor-id="types-of-tables"><span class="header-section-number">7.3</span> 6.3 Types of Tables</h2>
+<p>The general category “table” encompasses several distinct types, each optimized for a different cognitive function. <strong>Classification tables</strong> organize entities into categories. The periodic table of elements is the canonical example: each element is placed at the intersection of its atomic number and its chemical group, making the structure of a domain visible by showing which categories exist, which entities belong to them, and where the boundaries between categories lie. <strong>Comparison tables</strong> present values of multiple attributes for multiple entities in aligned columns, designed to support side-by-side evaluation: a product comparison table listing features of competing products in parallel columns makes differences and similarities immediately apparent.</p>
+<p><strong>Truth tables</strong> represent the logical behavior of Boolean operations, with each row representing a possible combination of input values and the final column showing the output for that combination. First used systematically by Ludwig Wittgenstein in the <em>Tractatus Logico-Philosophicus</em> (1921) and later developed by Emil Post and Alfred Tarski, truth tables bridge tabular representation and formal logic by making the semantics of logical operators fully explicit. <strong>Contingency tables</strong>, also called cross-tabulation tables, show the joint distribution of two or more categorical variables. Developed by Karl Pearson and other early statisticians, contingency tables are the foundation of chi-square tests and categorical data analysis, with rows for one variable, columns for another, and cell values showing the frequency of observations at each combination. <strong>Decision matrices</strong>, also called Pugh matrices, are used in engineering and policy to evaluate alternatives against multiple criteria. Rows represent options, columns represent criteria, and cells contain ratings of how well each option performs on each criterion, with a final column or row computing a weighted score. The decision matrix makes trade-offs visible and supports systematic comparison. Choosing the right table type for the task at hand is the first and most important design decision.</p>
 </section>
-<section id="types-of-tables" class="level2" data-number="7.4">
-<h2 data-number="7.4" class="anchored" data-anchor-id="types-of-tables"><span class="header-section-number">7.4</span> Types of Tables</h2>
-<p>The general category “table” encompasses many distinct types, each optimized for a different cognitive function.</p>
-<p><strong>Classification tables</strong> organize entities into categories. The periodic table of elements is the canonical example: each element is placed at the intersection of its atomic number (row) and its chemical group (column). Classification tables make the structure of a domain visible by showing which categories exist, which entities belong to them, and where the boundaries between categories lie.</p>
-<p><strong>Comparison tables</strong> present values of multiple attributes for multiple entities, typically in aligned columns. A product comparison table — listing features of competing products in parallel columns — is a familiar example. Comparison tables are designed to support side-by-side evaluation, making differences and similarities immediately apparent.</p>
-<p><strong>Truth tables</strong> represent the logical behavior of Boolean operations. Each row is a possible combination of input values; the final column shows the output value for that combination. Truth tables, first used systematically by Ludwig Wittgenstein in the <em>Tractatus Logico-Philosophicus</em> (1921) and later by Emil Post and Alfred Tarski, are a bridge between tabular representation and formal logic. They make the semantics of logical operators fully explicit: every possible input combination is listed, and the output for each is shown.</p>
-<p><strong>Contingency tables</strong> (also called cross-tabulation tables) show the joint distribution of two or more categorical variables. Developed by Karl Pearson and other early statisticians, contingency tables are the foundation of chi-square tests and other forms of categorical data analysis. A typical contingency table has rows for one variable, columns for another, and cell values showing the frequency of observations at each combination.</p>
-<p><strong>Decision matrices</strong> (also called Pugh matrices or weighted decision matrices) are used in engineering and policy to evaluate alternatives against multiple criteria. Rows are options; columns are criteria; cells contain ratings of how well each option performs on each criterion. A final column or row computes a weighted score for each option. The decision matrix makes the trade-offs inherent in any multi-criteria decision visible and supports systematic comparison.</p>
-<p>Each table type imposes a specific logical structure on its content. Choosing the right type is the first and most important design decision.</p>
+<section id="the-grammar-of-tables" class="level2" data-number="7.4">
+<h2 data-number="7.4" class="anchored" data-anchor-id="the-grammar-of-tables"><span class="header-section-number">7.4</span> 6.4 The Grammar of Tables</h2>
+<p>Tables, like sentences and diagrams, have a grammar – a set of conventions that govern how their elements are arranged and interpreted. The fundamental elements include the <strong>header</strong> (column and row headers that define the categories of the table, which may be simple or compound), the <strong>stub</strong> (the row header column, usually on the left, listing the entities or categories represented by each row), the <strong>field</strong> (the body of the table where data values appear, each cell defined by the intersection of its row and column headers), the <strong>spanner</strong> (a header that spans multiple columns or rows, indicating a higher-level category), the <strong>total</strong> (summary rows or columns that aggregate data through sums, averages, or counts), and the <strong>footnote</strong> (information that qualifies or explains specific cells).</p>
+<p>The grammar also includes rules about alignment, spacing, and typography that serve the table’s cognitive function by making patterns easier to perceive 4. Numerical data should be right-aligned or decimal-aligned so that place values are comparable; textual data should be left-aligned. Column widths should be proportional to the data they contain, and significant digits should be consistent within a column. Tufte’s 5 principles of table design apply the same logic as his principles of graphical design: the data-ink ratio suggests that tables should minimize grid lines, borders, and other non-data marks, using white space rather than lines to separate rows and columns. Ehrenberg 3 added practical guidance for statistical tables: round numbers to two significant figures for easy comparison; order rows and columns by size or importance; place comparisons the reader is likely to make in adjacent rows or columns; use spacing rather than lines to group related items; and provide row and column averages to give readers a reference point. These rules derive from the properties of human visual perception and cognition: a table that violates them will be harder to read, harder to remember, and more likely to mislead.</p>
 </section>
-<section id="the-grammar-of-tables" class="level2" data-number="7.5">
-<h2 data-number="7.5" class="anchored" data-anchor-id="the-grammar-of-tables"><span class="header-section-number">7.5</span> The Grammar of Tables</h2>
-<p>Tables, like sentences and diagrams, have a grammar — a set of conventions that govern how their elements are arranged and interpreted. This grammar has been most thoroughly analyzed by Tufte 6 and by Ehrenberg 3.</p>
-<p>The fundamental elements of a table’s grammar are:</p>
-<p><strong>The header</strong>: Column headers and row headers define the categories of the table. Headers may be simple (a single word) or compound (hierarchical, with sub-headers). Compound headers group related columns or rows under a common heading, adding a level of structure to the table.</p>
-<p><strong>The stub</strong>: The row header column, usually on the left, lists the entities or categories represented by each row.</p>
-<p><strong>The field</strong>: The body of the table, where the data values appear. Each cell in the field is defined by the intersection of its row and column headers.</p>
-<p><strong>The spanner</strong>: A header that spans multiple columns or rows, indicating a higher-level category.</p>
-<p><strong>The total</strong>: Summary rows or columns that aggregate data (sums, averages, counts).</p>
-<p><strong>The footnote</strong>: Information that qualifies or explains specific cells.</p>
-<p>The grammar also includes rules about alignment, spacing, and typography. Numerical data should be right-aligned or decimal-aligned so that place values are comparable. Textual data should be left-aligned. Column widths should be proportional to the data they contain. Significant digits should be consistent within a column. These rules are not arbitrary; they serve the table’s cognitive function by making patterns easier to perceive 4.</p>
-<p>Tufte’s 6 principles of table design apply the same logic as his principles of graphical design. The <strong>data-ink ratio</strong> — the proportion of ink devoted to data versus decoration — suggests that tables should minimize grid lines, borders, and other non-data marks. Tufte advocates for the <strong>minimal table</strong>: clean, uncluttered, with white space rather than lines separating rows and columns. The reader’s eye should be guided by the spatial arrangement of data, not by the artificial boundaries of ruled lines.</p>
-<p>Ehrenberg 3 added practical guidance for statistical tables: round numbers to two significant figures for easy comparison; order rows and columns by size or importance; place comparisons the reader is likely to make in adjacent rows or columns; use spacing rather than lines to group related items; and provide row and column averages to give readers a reference point.</p>
+<section id="tables-vs.-prose-vs.-diagrams" class="level2" data-number="7.5">
+<h2 data-number="7.5" class="anchored" data-anchor-id="tables-vs.-prose-vs.-diagrams"><span class="header-section-number">7.5</span> 6.5 Tables vs.&nbsp;Prose vs.&nbsp;Diagrams</h2>
+<p>A recurring theme in this part is the question of which representational form to use for which purpose. Tables, prose, and diagrams each have characteristic strengths and weaknesses, and the skilled information designer must know how to choose among them and how to integrate them into a coherent whole.</p>
+<p><strong>Prose</strong> is best for narrative, explanation, and argument – for telling a story or making a case that unfolds over time. Prose can convey nuance, qualification, and uncertainty in ways that tables and diagrams cannot. But prose is poor for comparison: extracting two values from different parts of a paragraph requires holding one in memory while searching for the other. <strong>Diagrams</strong> are best for showing relationships that involve connectivity, hierarchy, or spatial arrangement; they make structure visible at a glance. But diagrams are poor for precise numerical values: a bar chart shows that one bar is taller than another, but reading exact values from a diagram is difficult. <strong>Tables</strong> are best for precise comparison and lookup; they excel at presenting many values in a compact, navigable form. But tables are poor for conveying narrative or explanation – a table of numbers does not tell a story, and the relationships it contains may require careful study to extract.</p>
+<p>The choice among these forms depends on the nature of the content and the needs of the reader. Many effective documents use all three forms in combination: prose to explain, a diagram to show the overall structure, and a table to present the detailed data 6. The skill of the information designer lies in knowing which form to use for which purpose and in understanding how the reader will navigate between them. A scientific paper typically uses prose for its introduction and discussion, a diagram for its conceptual framework, and tables for its evidence, with each form doing what it does best.</p>
 </section>
-<section id="tables-in-scientific-writing" class="level2" data-number="7.6">
-<h2 data-number="7.6" class="anchored" data-anchor-id="tables-in-scientific-writing"><span class="header-section-number">7.6</span> Tables in Scientific Writing</h2>
-<p>Scientific writing depends on tables to an extent that is often underestimated. The standard IMRaD (Introduction, Methods, Results, and Discussion) structure of the scientific paper typically includes at least one table in the Results section, and frequently others throughout. The table is the form in which evidence is presented for scrutiny.</p>
-<p>The conventions of scientific tables are well-established. Every table should be numbered and referenced in the text. The title should be self-explanatory — it should tell the reader what the table shows without referring to the main text. Units of measurement should be specified in the headers, not in every cell. The number of significant digits should reflect the precision of the measurement, not the capacity of the computer that computed it.</p>
-<p>A well-designed scientific table is a miniature argument. It selects which data to present, organizes that data to highlight the relationships most relevant to the paper’s claims, and suppresses details that would distract from those relationships. The table, like the paper itself, is a rhetorical artifact — an attempt to persuade the reader of a particular interpretation of the data 7.</p>
-<p>Wainer 7 identifies three functions of tables in scientific communication: <strong>reference</strong> (making data available for the reader’s own analysis), <strong>comparison</strong> (highlighting differences and similarities), and <strong>summary</strong> (condensing many observations into a compact form). These functions often conflict: a table that is complete enough for reference may be too detailed for easy comparison. The skilled table designer must balance these competing demands.</p>
+<section id="matrices-and-multi-dimensional-tables" class="level2" data-number="7.6">
+<h2 data-number="7.6" class="anchored" data-anchor-id="matrices-and-multi-dimensional-tables"><span class="header-section-number">7.6</span> 6.6 Matrices and Multi-Dimensional Tables</h2>
+<p>A <strong>matrix</strong> is a table whose cells contain numerical values and on which mathematical operations can be performed. Developed by Arthur Cayley and James Joseph Sylvester in the nineteenth century, matrices extend the table’s basic function from static comparison to dynamic computation: a table supports comparison through visual scanning, while a matrix supports computation through algebraic manipulation. An <strong>adjacency matrix</strong> represents the connections in a graph, with rows and columns representing nodes and cells containing a one if there is an edge from the row node to the column node and a zero otherwise. Powers of the adjacency matrix reveal paths of different lengths through the graph, transforming the structure of connections into a form that can be analyzed mathematically. A <strong>correlation matrix</strong> shows the pairwise correlations among a set of variables, with each cell containing the correlation coefficient between the row variable and the column variable; these matrices are the foundation of factor analysis and principal component analysis. A <strong>confusion matrix</strong> shows the performance of a classification model, with rows representing actual classes and columns predicted classes: correct predictions lie on the diagonal, errors lie off the diagonal, and the pattern of errors reveals which classes are confused with which.</p>
+<p>The printed page has only two dimensions, but data often has many more. Representing all these dimensions on a two-dimensional surface is the problem of multi-dimensional tables. The classic solution is the <strong>pivot table</strong>, which allows the user to choose which dimensions appear on rows, which on columns, and which are used for filtering or aggregation. More sophisticated approaches include small multiples (a grid of tables, each showing a subset of the data) and trellis displays (a matrix of diagrams, where each diagram shows a different slice of the multi-dimensional space), both exploiting the visual system’s ability to detect patterns across a grid of similar displays 5. The problem of multi-dimensional tables reveals that the two-dimensional grid is a constraint imposed by the medium of the printed page, not a property of the data. In electronic media, where tables can be sorted, filtered, pivoted, and drilled into, the two-dimensional constraint relaxes, transforming the table from a static arrangement into an interface to a multi-dimensional data space.</p>
 </section>
-<section id="tables-vs.-prose-vs.-diagrams" class="level2" data-number="7.7">
-<h2 data-number="7.7" class="anchored" data-anchor-id="tables-vs.-prose-vs.-diagrams"><span class="header-section-number">7.7</span> Tables vs.&nbsp;Prose vs.&nbsp;Diagrams</h2>
-<p>A recurring theme in this part is the question of which representational form to use for which purpose. Tables, prose, and diagrams each have characteristic strengths and weaknesses.</p>
-<p><strong>Prose</strong> is best for narrative, explanation, and argument — for telling a story or making a case that unfolds over time. Prose can convey nuance, qualification, and uncertainty in ways that tables and diagrams cannot. But prose is poor for comparison: extracting two values from different parts of a paragraph requires holding one in memory while searching for the other.</p>
-<p><strong>Diagrams</strong> are best for showing relationships — especially relationships that involve connectivity, hierarchy, or spatial arrangement. Diagrams make structure visible at a glance. But diagrams are poor for precise numerical values: a bar chart shows that one bar is taller than another, but reading exact values from a diagram is difficult.</p>
-<p><strong>Tables</strong> are best for precise comparison and lookup. They excel at presenting many values in a compact, navigable form. But tables are poor for conveying narrative or explanation — a table of numbers does not tell a story, and the relationships it contains may require careful study to extract.</p>
-<p>The choice among these forms depends on the nature of the content and the needs of the reader. Many documents use all three forms in combination: prose to explain, a diagram to show the overall structure, and a table to present the detailed data. The skill of the information designer lies in knowing which form to use for which purpose and how to integrate them into a coherent whole.</p>
+<section id="chapter-summary" class="level2" data-number="7.7">
+<h2 data-number="7.7" class="anchored" data-anchor-id="chapter-summary"><span class="header-section-number">7.7</span> 6.7 Chapter Summary</h2>
+<p>This chapter has examined the table and the matrix as representational forms that use the grid to make comparison and classification visible. We have traced the history of tables from Sumerian clay tablets to relational databases, surveyed the major types of tables (classification, comparison, truth, contingency, and decision matrices), and analyzed the grammar of tables including headers, stubs, fields, spanners, totals, and the principles of alignment, spacing, and typography that govern effective table design. We have compared tables with prose and diagrams, identifying the strengths and appropriate use cases of each form. And we have explored the extension of the table into matrices and multi-dimensional representations, including adjacency matrices, correlation matrices, confusion matrices, and pivot tables.</p>
+<section id="must-remember" class="level3" data-number="7.7.1">
+<h3 data-number="7.7.1" class="anchored" data-anchor-id="must-remember"><span class="header-section-number">7.7.1</span> Must Remember</h3>
+<p>The table is a representational form that organizes information into rows and columns to support comparison, lookup, classification, and systematic coverage. Its power derives from the principle of alignment by category: items in the same column share an attribute, items in the same row share an entity. Five major table types serve distinct cognitive functions: classification, comparison, truth, contingency, and decision. The grammar of tables – headers, stub, field, spanner, total – combined with proper alignment, spacing, and typography, determines whether a table is readable and trustworthy. Tables excel where prose and diagrams are weak (precise comparison and lookup), and the skilled information designer chooses among the three forms based on the nature of the content and the needs of the reader. Matrices extend tables from static comparison to dynamic computation, and pivot tables address the challenge of multi-dimensional data on the two-dimensional page.</p>
+<p>The following table summarizes the design principles for effective tables:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 32%">
+<col style="width: 17%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Principle</th>
+<th>Rule</th>
+<th>Cognitive Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Minimize non-data marks</td>
+<td>Use white space rather than grid lines and borders</td>
+<td>Visual clutter impairs pattern perception</td>
+</tr>
+<tr class="even">
+<td>Align data properly</td>
+<td>Right-align numbers, left-align text</td>
+<td>Alignment supports rapid scanning</td>
+</tr>
+<tr class="odd">
+<td>Order for comparison</td>
+<td>Arrange rows and columns by size or importance, not alphabetically</td>
+<td>Adjacent placement enables direct comparison</td>
+</tr>
+<tr class="even">
+<td>Round significantly</td>
+<td>Round to two significant figures for statistical data</td>
+<td>Excess digits obscure patterns</td>
+</tr>
+<tr class="odd">
+<td>Structure with spacing</td>
+<td>Group related items with spacing, not ruled lines</td>
+<td>Spatial proximity signals relationship</td>
+</tr>
+<tr class="even">
+<td>Provide reference points</td>
+<td>Include row/column averages or highlight extremes</td>
+<td>Anchors improve magnitude judgment</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="matrices-tables-extended" class="level2" data-number="7.8">
-<h2 data-number="7.8" class="anchored" data-anchor-id="matrices-tables-extended"><span class="header-section-number">7.8</span> Matrices: Tables Extended</h2>
-<p>A <strong>matrix</strong> is a table whose cells contain numerical values and on which mathematical operations can be performed. The term comes from Latin <em>matrix</em> (womb, source), and the mathematical concept was developed by Arthur Cayley and James Joseph Sylvester in the nineteenth century. Matrices are tables generalized to support computation.</p>
-<p>An <strong>adjacency matrix</strong> represents the connections in a graph: rows and columns represent nodes, and a cell contains 1 if there is an edge from the row node to the column node, and 0 otherwise. The adjacency matrix transforms the structure of a graph into a numerical form that can be analyzed mathematically. Powers of the adjacency matrix reveal paths of different lengths through the graph.</p>
-<p>A <strong>correlation matrix</strong> shows the pairwise correlations among a set of variables. Each cell contains the correlation coefficient between the row variable and the column variable. Correlation matrices are the foundation of factor analysis, principal component analysis, and many other multivariate statistical methods.</p>
-<p>A <strong>confusion matrix</strong> shows the performance of a classification model. Rows represent actual classes; columns represent predicted classes. Correct predictions lie on the diagonal; errors lie off the diagonal. The confusion matrix makes the pattern of errors visible — which classes are confused with which — and supports the computation of precision, recall, and other performance metrics.</p>
-<p>Matrices extend the table’s basic function from static comparison to dynamic computation. A table supports comparison through visual scanning; a matrix supports computation through algebraic manipulation. This transformation — from something you look at to something you calculate with — is one of the great intellectual innovations of modern mathematics and data science 5.</p>
 </section>
-<section id="multi-dimensional-tables" class="level2" data-number="7.9">
-<h2 data-number="7.9" class="anchored" data-anchor-id="multi-dimensional-tables"><span class="header-section-number">7.9</span> Multi-Dimensional Tables</h2>
-<p>The printed page has only two dimensions, but data often has many more. A table of sales data might have dimensions for product, region, time period, and customer type. Representing all these dimensions on a two-dimensional surface is the problem of <strong>multi-dimensional tables</strong>.</p>
-<p>The classic solution is the <strong>pivot table</strong> — a tool that allows the user to choose which dimensions appear on rows, which on columns, and which are used for filtering or aggregation. The pivot table does not solve the problem of multi-dimensional representation; it evades it by letting the user focus on two dimensions at a time.</p>
-<p>More sophisticated approaches include <strong>small multiples</strong> (a grid of tables, each showing a subset of the data) and <strong>trellis displays</strong> (a matrix of diagrams, where each diagram shows a different slice of the multi-dimensional space). Both approaches exploit the visual system’s ability to detect patterns across a grid of similar displays 6.</p>
-<p>The problem of multi-dimensional tables is not merely practical; it is epistemological. It reveals that the two-dimensional grid is a constraint imposed by the medium of the printed page, not a property of the data. In electronic media, where tables can be dynamic and interactive, the two-dimensional constraint is relaxed — tables can be sorted, filtered, pivoted, and drilled into. The electronic table is not a static arrangement but an interface to a multi-dimensional data space.</p>
-</section>
-<section id="design-principles-for-readable-tables" class="level2" data-number="7.10">
-<h2 data-number="7.10" class="anchored" data-anchor-id="design-principles-for-readable-tables"><span class="header-section-number">7.10</span> Design Principles for Readable Tables</h2>
-<p>A poorly designed table is worse than no table at all — it distracts, confuses, and misleads. A well-designed table, by contrast, makes its data maximally accessible. Here I distill the principles from Tufte, Ehrenberg, and Few into a cohesive set of design guidelines.</p>
-<p><strong>Minimize non-data marks</strong>: Grid lines, borders, and shading should be used sparingly. White space and alignment are more effective than ruled lines for guiding the eye.</p>
-<p><strong>Align data properly</strong>: Numbers should be right-aligned or decimal-aligned. Text should be left-aligned. Alignment is not cosmetic; it is cognitive.</p>
-<p><strong>Order for comparison</strong>: Arrange rows and columns in an order that supports the comparisons the reader is likely to make. The default alphabetical order is rarely the best choice.</p>
-<p><strong>Use meaningful headers</strong>: Headers should be clear, concise, and informative. Units of measurement belong in headers, not in cells.</p>
-<p><strong>Round to two significant figures</strong>: For most purposes, two significant figures provide sufficient precision while making patterns easy to perceive.</p>
-<p><strong>Highlight structure</strong>: Use spacing, not lines, to group related items. Use bold or italic for row and column totals.</p>
-<p><strong>Provide reference points</strong>: Include row and column averages, or highlight the maximum and minimum values, to give the reader a cognitive anchor.</p>
-<p><strong>Avoid overloading</strong>: A table with too many rows or columns overwhelms the reader. Consider breaking a large table into multiple smaller tables.</p>
-<p>These principles, like the principles of good diagram design, are not arbitrary conventions. They derive from the properties of human visual perception and cognition. A table that violates them will be harder to read, harder to remember, and more likely to mislead.</p>
-</section>
-<section id="conclusion-the-table-as-machine-for-thinking" class="level2" data-number="7.11">
-<h2 data-number="7.11" class="anchored" data-anchor-id="conclusion-the-table-as-machine-for-thinking"><span class="header-section-number">7.11</span> Conclusion: The Table as Machine for Thinking</h2>
-<p>The table, like the outline and the diagram, is a machine for thinking — an external device that extends the cognitive capacities of its user. The outline externalizes hierarchical structure; the diagram externalizes relational structure; the table externalizes comparative and classificatory structure. Each form makes a different kind of thinking possible by making a different kind of structure visible and manipulable.</p>
-<p>The table’s special contribution is its ability to support systematic comparison across multiple dimensions. A well-designed table allows the reader to see at a glance what would require multiple readings of prose or multiple views of a diagram. It imposes a rigorous logical structure — each cell defined by the intersection of a row category and a column category — that enforces consistency and completeness.</p>
-<p>In the chapters that follow, we will see how these representational forms are extended and transformed for specific purposes: mnemonic structures that aid memory, procedural structures that guide action, and formal structures that enable computation. But the fundamental forms — outline, diagram, and table — remain the foundation on which all more specialized representations are built.</p>
-</section>
-<section id="references" class="level2" data-number="7.12">
-<h2 data-number="7.12" class="anchored" data-anchor-id="references"><span class="header-section-number">7.12</span> References</h2>
+<section id="references" class="level2" data-number="7.8">
+<h2 data-number="7.8" class="anchored" data-anchor-id="references"><span class="header-section-number">7.8</span> References</h2>
 <ol class="example" type="1">
 <li><p>See Chapter 4, “Outline,” in this volume.</p></li>
 <li><p>See Chapter 5, “Diagram and Map,” in this volume.</p></li>
 <li><p>Ehrenberg, A. S. C. “Some Rules of Data Presentation.” <em>Journal of the Royal Statistical Society, Series D (The Statistician)</em> 26, no. 4 (1977): 251–264.</p></li>
 <li><p>Few, Stephen. <em>Show Me the Numbers: Designing Tables and Graphs to Enlighten</em>. 2nd ed.&nbsp;Burlingame, CA: Analytics Press, 2012.</p></li>
-<li><p>Gopnik, Alison, and Laura Schulz. “The Philosophical Baby: What Children’s Minds Tell Us About Truth, Love, and the Meaning of Life.” New York: Farrar, Straus and Giroux, 1999. [Note: This citation is for the general discussion of representational change; the specific argument about matrices extends from the broader cognitive science literature.]</p></li>
 <li><p>Tufte, Edward R. <em>The Visual Display of Quantitative Information</em>. Cheshire, CT: Graphics Press, 1983.</p></li>
 <li><p>Wainer, Howard. <em>Visual Revelations: Graphical Tales of Fate and Deception from Napoleon Bonaparte to Ross Perot</em>. New York: Copernicus, 1997.</p></li>
 </ol>
+<div id="refs" role="list" style="display: none">
+
+</div>
 
 
 </section>
@@ -885,8 +890,8 @@ ul.task-list li input[type="checkbox"] {
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../chapters/part3_encoding_memory/chapter07.html" class="pagination-link" aria-label="Memory Anchors">
-        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Memory Anchors</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../chapters/part3_encoding_memory/chapter07.html" class="pagination-link" aria-label="Chapter 7: Memory Anchors">
+        <span class="nav-page-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Chapter 7: Memory Anchors</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

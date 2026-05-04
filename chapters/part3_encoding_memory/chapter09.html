@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>10&nbsp; Compression for Recall – Naming, Representation, and Encoding</title>
+<title>10&nbsp; Chapter 9: Compression for Recall – Naming, Representation, and Encoding</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -92,6 +92,35 @@ div.csl-indent {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -104,7 +133,7 @@ div.csl-indent {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part3_encoding_memory/chapter07.html">Part III — Encoding for Memory</a></li><li class="breadcrumb-item"><a href="../../chapters/part3_encoding_memory/chapter09.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part3_encoding_memory/chapter07.html">Part III — Encoding for Memory</a></li><li class="breadcrumb-item"><a href="../../chapters/part3_encoding_memory/chapter09.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chapter 9: Compression for Recall</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -217,19 +246,19 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter07.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Memory Anchors</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Chapter 7: Memory Anchors</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Hierarchical Memory</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Chapter 8: Hierarchical Memory</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter09.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chapter 9: Compression for Recall</span></span></a>
   </div>
 </li>
       </ul>
@@ -246,19 +275,19 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10: Book Structure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11: Documentation Structure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12 — Style and Format Consistency</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12: Style and Format Consistency</span></span></a>
   </div>
 </li>
       </ul>
@@ -304,19 +333,19 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter16.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></span></a>
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Chapter 16: Speakable, Visible, Memorable, Computable</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter17.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Chapter 17: Representation Failure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter18.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Chapter 18: The Representation Pack</span></span></a>
   </div>
 </li>
       </ul>
@@ -343,26 +372,26 @@ div.csl-indent {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#the-problem-of-scale" id="toc-the-problem-of-scale" class="nav-link active" data-scroll-target="#the-problem-of-scale"><span class="header-section-number">10.1</span> The Problem of Scale</a></li>
-  <li><a href="#chunking-abbreviation-and-pattern-extraction-three-compression-strategies" id="toc-chunking-abbreviation-and-pattern-extraction-three-compression-strategies" class="nav-link" data-scroll-target="#chunking-abbreviation-and-pattern-extraction-three-compression-strategies"><span class="header-section-number">10.2</span> Chunking, Abbreviation, and Pattern Extraction: Three Compression Strategies</a></li>
-  <li><a href="#how-expert-memory-works-through-compression" id="toc-how-expert-memory-works-through-compression" class="nav-link" data-scroll-target="#how-expert-memory-works-through-compression"><span class="header-section-number">10.3</span> How Expert Memory Works Through Compression</a></li>
-  <li><a href="#mnemonic-systems-as-compression-engines" id="toc-mnemonic-systems-as-compression-engines" class="nav-link" data-scroll-target="#mnemonic-systems-as-compression-engines"><span class="header-section-number">10.4</span> Mnemonic Systems as Compression Engines</a></li>
-  <li><a href="#first-principles-thinking-as-compression" id="toc-first-principles-thinking-as-compression" class="nav-link" data-scroll-target="#first-principles-thinking-as-compression"><span class="header-section-number">10.5</span> First Principles Thinking as Compression</a></li>
-  <li><a href="#the-one-page-the-big-picture" id="toc-the-one-page-the-big-picture" class="nav-link" data-scroll-target="#the-one-page-the-big-picture"><span class="header-section-number">10.6</span> The “One Page” / “The Big Picture”</a></li>
-  <li><a href="#the-dangers-of-over-compression" id="toc-the-dangers-of-over-compression" class="nav-link" data-scroll-target="#the-dangers-of-over-compression"><span class="header-section-number">10.7</span> The Dangers of Over-Compression</a></li>
-  <li><a href="#compression-in-education-teaching-the-essential-structure" id="toc-compression-in-education-teaching-the-essential-structure" class="nav-link" data-scroll-target="#compression-in-education-teaching-the-essential-structure"><span class="header-section-number">10.8</span> Compression in Education: Teaching the Essential Structure</a></li>
-  <li><a href="#balancing-compression-and-coverage" id="toc-balancing-compression-and-coverage" class="nav-link" data-scroll-target="#balancing-compression-and-coverage"><span class="header-section-number">10.9</span> Balancing Compression and Coverage</a></li>
-  <li><a href="#conclusion" id="toc-conclusion" class="nav-link" data-scroll-target="#conclusion"><span class="header-section-number">10.10</span> Conclusion</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">10.11</span> References</a></li>
+  <li><a href="#introduction-the-problem-of-scale" id="toc-introduction-the-problem-of-scale" class="nav-link active" data-scroll-target="#introduction-the-problem-of-scale"><span class="header-section-number">10.1</span> 9.1 Introduction: The Problem of Scale</a></li>
+  <li><a href="#three-compression-strategies" id="toc-three-compression-strategies" class="nav-link" data-scroll-target="#three-compression-strategies"><span class="header-section-number">10.2</span> 9.2 Three Compression Strategies</a></li>
+  <li><a href="#how-expert-memory-works-through-compression" id="toc-how-expert-memory-works-through-compression" class="nav-link" data-scroll-target="#how-expert-memory-works-through-compression"><span class="header-section-number">10.3</span> 9.3 How Expert Memory Works Through Compression</a></li>
+  <li><a href="#first-principles-thinking-as-compression" id="toc-first-principles-thinking-as-compression" class="nav-link" data-scroll-target="#first-principles-thinking-as-compression"><span class="header-section-number">10.4</span> 9.4 First Principles Thinking as Compression</a></li>
+  <li><a href="#the-dangers-of-over-compression" id="toc-the-dangers-of-over-compression" class="nav-link" data-scroll-target="#the-dangers-of-over-compression"><span class="header-section-number">10.5</span> 9.5 The Dangers of Over-Compression</a></li>
+  <li><a href="#compression-in-education" id="toc-compression-in-education" class="nav-link" data-scroll-target="#compression-in-education"><span class="header-section-number">10.6</span> 9.6 Compression in Education</a></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">10.7</span> 9.7 Chapter Summary</a>
+  <ul class="collapse">
+  <li><a href="#must-remember" id="toc-must-remember" class="nav-link" data-scroll-target="#must-remember"><span class="header-section-number">10.7.1</span> Must Remember</a></li>
+  </ul></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">10.8</span> References</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part3_encoding_memory/chapter07.html">Part III — Encoding for Memory</a></li><li class="breadcrumb-item"><a href="../../chapters/part3_encoding_memory/chapter09.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/part3_encoding_memory/chapter07.html">Part III — Encoding for Memory</a></li><li class="breadcrumb-item"><a href="../../chapters/part3_encoding_memory/chapter09.html"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chapter 9: Compression for Recall</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></h1>
+<h1 class="title"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chapter 9: Compression for Recall</span></h1>
 </div>
 
 
@@ -382,93 +411,97 @@ div.csl-indent {
 <blockquote class="blockquote">
 <p>How structural compression makes large domains easier to internalize.</p>
 </blockquote>
-<section id="the-problem-of-scale" class="level2" data-number="10.1">
-<h2 data-number="10.1" class="anchored" data-anchor-id="the-problem-of-scale"><span class="header-section-number">10.1</span> The Problem of Scale</h2>
-<p>The preceding chapters have established two fundamental principles of memorable structure. First, memory anchors — images, locations, numbers, and prior schemas — provide fixed points of attachment for abstract information (Chapter 7). Second, hierarchical organization — the nesting of information into layers — enables the management of complexity within the constraints of working memory (Chapter 8). Together, these principles explain how individual items are remembered and how moderately complex domains can be mastered.</p>
-<p>But what of truly vast domains? A medical student must internalize thousands of anatomical structures, hundreds of diseases, dozens of drug classes, and countless biochemical pathways. A lawyer must command tens of thousands of cases, statutes, and regulations. A musician must hold in memory an entire repertoire spanning multiple composers, styles, and centuries. For domains of this scale, anchors and hierarchies, while necessary, are not sufficient. Something more radical is required: <strong>compression</strong>.</p>
-<p>Compression for recall is the process of reducing a complex domain to its essential, generative core — a small set of principles, formulas, patterns, or rules from which the rest can be derived. It is the difference between memorizing every case in a legal system and understanding the principles from which those cases follow. It is the difference between memorizing every fact of chemistry and understanding the periodic table. This chapter explores how structural compression works, what makes it effective, and what is lost when it is taken too far.</p>
+<section id="introduction-the-problem-of-scale" class="level2" data-number="10.1">
+<h2 data-number="10.1" class="anchored" data-anchor-id="introduction-the-problem-of-scale"><span class="header-section-number">10.1</span> 9.1 Introduction: The Problem of Scale</h2>
+<p>The preceding chapters have established two fundamental principles of memorable structure. First, memory anchors provide fixed points of attachment for abstract information (Chapter 7). Second, hierarchical organization enables the management of complexity within the constraints of working memory (Chapter 8). Together, these principles explain how individual items are remembered and how moderately complex domains can be mastered. But what of truly vast domains? A medical student must internalize thousands of anatomical structures, hundreds of diseases, and countless biochemical pathways. A lawyer must command tens of thousands of cases and statutes. A musician must hold an entire repertoire spanning multiple composers and centuries. For domains of this scale, anchors and hierarchies, while necessary, are not sufficient. Something more radical is required: <strong>compression</strong>. Compression for recall is the process of reducing a complex domain to its essential, generative core – a small set of principles, formulas, patterns, or rules from which the rest can be derived. This chapter explores how structural compression works, what makes it effective, and what is lost when it is taken too far.</p>
 </section>
-<section id="chunking-abbreviation-and-pattern-extraction-three-compression-strategies" class="level2" data-number="10.2">
-<h2 data-number="10.2" class="anchored" data-anchor-id="chunking-abbreviation-and-pattern-extraction-three-compression-strategies"><span class="header-section-number">10.2</span> Chunking, Abbreviation, and Pattern Extraction: Three Compression Strategies</h2>
-<p>Compression is not a single technique but a family of strategies that share a common goal: representing more information with less mental real estate. We can distinguish three broad categories:</p>
-<p><strong>Chunking</strong> compresses by grouping discrete items into larger units. The phone number 415-273-8910 is compressed from ten separate digits into three chunks. The chord C-E-G is compressed from three notes into a single harmonic entity — a C-major triad. Chunking exploits the mind’s capacity to treat complex patterns as atomic units, as discussed in the previous chapter. It is the most basic form of compression.</p>
-<p><strong>Abbreviation</strong> compresses by replacing a longer form with a shorter symbolic representation. Acronyms (UNESCO, NATO, NASA), initialisms (FBI, CIA, IBM), chemical symbols (H₂O, CO₂, NaCl), and mathematical notation (∑, ∫, √) all compress extended verbal descriptions into compact symbols. Abbreviation is not merely a convenience; it transforms the cognitive load from holding many words in mind to holding a single symbol, and then unpacking it when needed.</p>
-<p><strong>Pattern extraction</strong> is the most powerful form of compression. It identifies the underlying rule or principle that generates the surface details. Newton’s law of universal gravitation (F = G·m₁·m₂/r²) compresses an infinite number of specific gravitational interactions into a single equation. The principle of natural selection compresses the entire diversity of life into a single generative mechanism. Pattern extraction compresses not by grouping or abbreviating but by revealing the generative logic.</p>
-<p>These three strategies are not mutually exclusive; they operate at different levels and can be combined. A well-compressed domain uses chunking for surface details, abbreviation for technical terminology, and pattern extraction for deep principles. The goal is to minimize the cognitive burden of remembering while maximizing the ability to reconstruct the domain in its full richness.</p>
+<section id="three-compression-strategies" class="level2" data-number="10.2">
+<h2 data-number="10.2" class="anchored" data-anchor-id="three-compression-strategies"><span class="header-section-number">10.2</span> 9.2 Three Compression Strategies</h2>
+<p>Compression is not a single technique but a family of strategies that share a common goal: representing more information with less mental real estate. We can distinguish three broad categories. <strong>Chunking</strong> compresses by grouping discrete items into larger units. The phone number 415-273-8910 is compressed from ten separate digits into three chunks; the chord C-E-G is compressed from three notes into a single harmonic entity, a C-major triad. Chunking, as discussed in Chapter 8, exploits the mind’s capacity to treat complex patterns as atomic units and is the most basic form of compression. <strong>Abbreviation</strong> compresses by replacing a longer form with a shorter symbolic representation. Acronyms (UNESCO, NATO), chemical symbols (H<span class="math inline">\(_2\)</span>O, CO<span class="math inline">\(_2\)</span>), and mathematical notation (<span class="math inline">\(\sum\)</span>, <span class="math inline">\(\int\)</span>) all transform extended verbal descriptions into compact symbols. Abbreviation reduces cognitive load from holding many words in mind to holding a single symbol that can be unpacked when needed.</p>
+<p><strong>Pattern extraction</strong> is the most powerful form of compression. It identifies the underlying rule or principle that generates the surface details. Newton’s law of universal gravitation (<span class="math inline">\(F = G \cdot m_1 \cdot m_2 / r^2\)</span>) compresses an infinite number of specific gravitational interactions into a single equation. The principle of natural selection compresses the entire diversity of life into a single generative mechanism. Pattern extraction compresses not by grouping or abbreviating but by revealing the generative logic that produces the domain’s details. These three strategies are not mutually exclusive; they operate at different levels and can be combined. A well-compressed domain uses chunking for surface details, abbreviation for technical terminology, and pattern extraction for deep principles, minimizing the cognitive burden of remembering while maximizing the ability to reconstruct the domain in its full richness.</p>
 </section>
 <section id="how-expert-memory-works-through-compression" class="level2" data-number="10.3">
-<h2 data-number="10.3" class="anchored" data-anchor-id="how-expert-memory-works-through-compression"><span class="header-section-number">10.3</span> How Expert Memory Works Through Compression</h2>
-<p>The most dramatic demonstrations of compression for recall come from the study of expert memory. The classic work of Chase and Simon on chess masters showed that expert chess players could recall the positions of pieces from a game in progress with astonishing accuracy — far beyond the capacity of novices <span class="citation" data-cites="chase1973perception">(<a href="#ref-chase1973perception" role="doc-biblioref">Chase and Simon 1973</a>)</span>. However, this advantage vanished when the pieces were arranged randomly. The masters were not simply better at remembering; they were better at <strong>chunking meaningful configurations</strong>.</p>
-<p>A chess master’s knowledge is organized into an estimated 50,000 to 100,000 chunks — patterns of pieces that recur across games <span class="citation" data-cites="gobet2001chess">(<a href="#ref-gobet2001chess" role="doc-biblioref">Gobet and Simon 1998</a>)</span>. Each chunk is a compressed representation of a specific configuration. When the master looks at a board, they do not see thirty-two individual pieces; they see perhaps twenty or thirty chunks, each representing a familiar pattern. The working memory load is reduced from thirty-two items (overload) to twenty or thirty items (still heavy, but manageable). Through a lifetime of practice, the master has compressed the infinite variety of chess positions into a finite vocabulary of recognizable patterns.</p>
-<p>The same phenomenon has been observed in medical diagnosis. An expert physician does not consider every possible disease when presented with a set of symptoms; they recognize a pattern — a <strong>syndrome</strong> — that compresses the symptoms into a single diagnostic hypothesis. This pattern recognition is not conscious deliberation but automatic, the result of years of exposure to cases. The physician’s memory has been compressed into a library of diagnostic patterns, each representing a cluster of symptoms, causes, and treatments <span class="citation" data-cites="howard1994expert">(<a href="#ref-howard1994expert" role="doc-biblioref">Howard 1994</a>)</span>.</p>
-<p>Expert memory in any domain follows the same principle: <strong>the expert has compressed the domain into a set of patterns, and recall is a process of pattern recognition</strong>. The novice, lacking these compressed patterns, must rely on slow, effortful reasoning or rote memorization. The expert sees the domain differently because they have internalized its compressed structure.</p>
+<h2 data-number="10.3" class="anchored" data-anchor-id="how-expert-memory-works-through-compression"><span class="header-section-number">10.3</span> 9.3 How Expert Memory Works Through Compression</h2>
+<p>The most dramatic demonstrations of compression for recall come from the study of expert memory. The classic work of Chase and Simon on chess masters showed that expert chess players could recall the positions of pieces from a game in progress with astonishing accuracy – far beyond the capacity of novices <span class="citation" data-cites="chase1973perception">(<a href="../../references.html#ref-chase1973perception" role="doc-biblioref">Chase and Simon 1973</a>)</span>. However, this advantage vanished when the pieces were arranged randomly. The masters were not simply better at remembering; they were better at chunking meaningful configurations. A chess master’s knowledge is organized into an estimated 50,000 to 100,000 chunks – patterns of pieces that recur across games <span class="citation" data-cites="gobet2001chess">(<a href="../../references.html#ref-gobet2001chess" role="doc-biblioref">Gobet and Simon 1998</a>)</span>. Each chunk is a compressed representation of a specific configuration. When the master looks at a board, they see perhaps twenty or thirty chunks rather than thirty-two individual pieces, reducing the working memory load from overload to a manageable level.</p>
+<p>The same phenomenon has been observed in medical diagnosis. An expert physician does not consider every possible disease when presented with a set of symptoms; they recognize a pattern – a <strong>syndrome</strong> – that compresses the symptoms into a single diagnostic hypothesis. This pattern recognition is not conscious deliberation but automatic, the result of years of exposure to cases. Mnemonic systems, discussed in Chapter 7 as anchoring devices, can also be understood as compression engines. The peg-word system compresses ten items into ten images tied to pre-learned pegs; the method of loci compresses a sequence into a spatial journey; the major system compresses numbers into words. The most powerful mnemonic systems combine multiple levels of compression, translating information from hard-to-remember formats (arbitrary digits) into easy-to-remember ones (vivid narratives in spatial contexts). In every domain, expert memory follows the same principle: the expert has compressed the domain into a set of patterns, and recall becomes a process of pattern recognition rather than rote retrieval.</p>
 </section>
-<section id="mnemonic-systems-as-compression-engines" class="level2" data-number="10.4">
-<h2 data-number="10.4" class="anchored" data-anchor-id="mnemonic-systems-as-compression-engines"><span class="header-section-number">10.4</span> Mnemonic Systems as Compression Engines</h2>
-<p>Mnemonic systems, discussed in Chapter 7 as anchoring devices, can also be understood as compression engines. The peg-word system compresses ten items into ten images, each tied to a pre-learned peg. The method of loci compresses a sequence of items into a spatial journey. The major system compresses numbers into words. In each case, compression is achieved by mapping the target information onto a pre-existing structure that is itself compact and highly rehearsed.</p>
-<p>The most powerful mnemonic systems combine multiple levels of compression. Consider the task of memorizing the first twenty digits of π: 3.14159265358979323846. The raw digits are twenty items — well beyond working memory. A mnemonicist might use the major system to convert each pair of digits into a word: (14) → “door,” (15) → “towel,” (92) → “bone,” (65) → “jail,” (35) → “mule,” (89) → “fob,” (79) → “cap,” (32) → “man,” (38) → “muff,” (46) → “roach.” These ten words can then be placed along a memory palace journey. The final compressed representation is a short narrative: “I open the <em>door</em> and grab a <em>towel</em>, then hit my <em>bone</em> on the <em>jail</em> bars, causing a <em>mule</em> to kick my <em>fob</em> watch, which hits my <em>cap</em> and makes the <em>man</em> drop his <em>muff</em>, attracting a <em>roach</em>.” Twenty digits compressed into a single bizarre story.</p>
-<p>This example illustrates a crucial point: <strong>effective compression does not merely reduce information; it transforms it into a form that aligns with the brain’s natural processing strengths</strong>. The brain is not well-adapted to remembering arbitrary sequences of digits; it is superbly adapted to remembering vivid narratives in spatial contexts. Compression works by translating information from a hard-to-remember format into an easy-to-remember one.</p>
+<section id="first-principles-thinking-as-compression" class="level2" data-number="10.4">
+<h2 data-number="10.4" class="anchored" data-anchor-id="first-principles-thinking-as-compression"><span class="header-section-number">10.4</span> 9.4 First Principles Thinking as Compression</h2>
+<p>The most radical form of compression is <strong>first-principles thinking</strong>: reducing a domain to its most fundamental axioms – the irreducible truths from which everything else follows. In physics, Newton’s three laws of motion and the law of universal gravitation are first principles from which the entire structure of classical mechanics can be derived. In ethics, Kant’s categorical imperative is a first principle from which moral duties can be deduced. In economics, the principle of supply and demand is a first principle from which market dynamics flow. In each case, the first principle compresses a vast body of knowledge into a single, memorable proposition. First-principles thinking is the ultimate compression strategy because it replaces memorization of facts with understanding of generative rules: the learner who understands the first principles of a domain does not need to remember the details because they can reconstruct them on demand.</p>
+<p>This is the difference between <strong>declarative memory</strong> (knowing that) and <strong>procedural memory</strong> (knowing how). The cognitive psychologist John Sweller’s cognitive load theory explains why first-principles thinking reduces cognitive burden <span class="citation" data-cites="sweller1988cognitive">(<a href="../../references.html#ref-sweller1988cognitive" role="doc-biblioref">Sweller 1988</a>)</span>. Novices must process information in working memory in a piecemeal fashion, generating high cognitive load. Experts, by contrast, have automated the lower-level components of a domain through practice, freeing working memory for higher-level reasoning. First principles are the ultimate form of automation: they reduce an entire domain to a compact set of rules that can be held in working memory and applied automatically. There is a practical intuition behind this principle shared by teachers, managers, and designers: the value of capturing the essence of a complex subject on a single page. The “one-pager” forces the creator to identify what is essential, and it aligns with the visual system’s capacity for parallel processing. The “big picture” is, similarly, a compressed mental model that captures essential dynamics without being distracted by details – a first-principles view of the domain.</p>
 </section>
-<section id="first-principles-thinking-as-compression" class="level2" data-number="10.5">
-<h2 data-number="10.5" class="anchored" data-anchor-id="first-principles-thinking-as-compression"><span class="header-section-number">10.5</span> First Principles Thinking as Compression</h2>
-<p>The most radical form of compression is <strong>first-principles thinking</strong>: reducing a domain to its most fundamental axioms — the irreducible truths from which everything else follows. A first principle is a compressed representation of an entire domain: when you know the first principles, you can derive the rest.</p>
-<p>In physics, Newton’s three laws of motion and the law of universal gravitation are first principles from which the entire structure of classical mechanics can be derived. In ethics, Kant’s categorical imperative is a first principle from which moral duties can be deduced. In economics, the principle of supply and demand is a first principle from which market dynamics flow. In each case, the first principle compresses a vast body of knowledge into a single, memorable proposition.</p>
-<p>First-principles thinking is the ultimate compression strategy because it replaces memorization of facts with understanding of generative rules. The learner who understands the first principles of a domain does not need to remember the details because they can reconstruct them on demand. This is the difference between knowing the answer and knowing how to find the answer — between <strong>declarative memory</strong> (knowing that) and <strong>procedural memory</strong> (knowing how).</p>
-<p>The cognitive psychologist John Sweller’s cognitive load theory explains why first-principles thinking reduces cognitive burden <span class="citation" data-cites="sweller1988cognitive">(<a href="#ref-sweller1988cognitive" role="doc-biblioref">Sweller 1988</a>)</span>. Novices must process information in working memory in a piecemeal fashion, generating high cognitive load. Experts, by contrast, have automated the lower-level components of a domain through practice, freeing working memory for higher-level reasoning. First principles are the ultimate form of automation: they reduce an entire domain to a compact set of rules that can be held in working memory and applied automatically.</p>
+<section id="the-dangers-of-over-compression" class="level2" data-number="10.5">
+<h2 data-number="10.5" class="anchored" data-anchor-id="the-dangers-of-over-compression"><span class="header-section-number">10.5</span> 9.5 The Dangers of Over-Compression</h2>
+<p>Compression is powerful, but it is also dangerous. The act of compressing necessarily involves selection and omission: some information is kept, and some is discarded. When compression is done well, what is kept is essential and what is discarded is incidental. When compression is done poorly, what is kept is misleading and what is discarded is crucial. The danger of over-compression is that it creates a <strong>caricature</strong> of the domain – a simplified representation that captures some features but distorts or loses others. A student who learns only the compressed version of a domain – the one-pager, the mnemonic, the acronym – may be unable to handle real-world complexity that the compression does not capture.</p>
+<p>Consider the acronym “HOMES” for the Great Lakes. It is a useful compression: five letters encode five names. But the compression discards information about the lakes’ sizes, locations, depths, and interconnections. A student who knows only “HOMES” can name the lakes but cannot answer questions about their geographical relationships. The compression has traded depth for convenience. The more profound danger is that over-compression can create false understanding. A student who has memorized the acronym “ROYGBIV” may believe they understand the visible spectrum when, in fact, they have only memorized a sequence of color names. The acronym provides the illusion of understanding without its substance – what educational psychologists call <strong>inert knowledge</strong>: knowledge that can be recalled but not applied. The antidote to over-compression is <strong>layered compression</strong>: multiple levels of representation that can be switched between depending on the task. The expert chess player has both the compressed pattern (the configuration chunk) and the detailed knowledge (the individual pieces and their positions). The deeply understood domain is one in which compression serves as an entry point rather than a substitute – a gateway to deeper knowledge, not a barrier against it.</p>
 </section>
-<section id="the-one-page-the-big-picture" class="level2" data-number="10.6">
-<h2 data-number="10.6" class="anchored" data-anchor-id="the-one-page-the-big-picture"><span class="header-section-number">10.6</span> The “One Page” / “The Big Picture”</h2>
-<p>There is a practical intuition shared by teachers, managers, and designers: the value of being able to fit the essence of a complex subject on a single page. The “one-pager” — whether it is a concept map, a visual summary, a chart, or a diagram — is an exercise in compression. It forces the creator to identify what is essential and to represent it in a form that can be taken in at a glance.</p>
-<p>The cognitive rationale for the one-pager is that it aligns with the limits and strengths of the visual system. Visual processing is massively parallel: a well-designed diagram can convey dozens of relationships simultaneously, whereas text conveys them sequentially. A one-page diagram of the human circulatory system can be absorbed in seconds; the same information in textual form would require minutes to read and far more cognitive effort to integrate.</p>
-<p>But the one-pager is not merely about convenience; it is about <strong>relational understanding</strong>. A good one-pager shows not just the components of a domain but how they relate to one another. It reveals the structure — the hierarchy, the dependencies, the feedback loops, the causal chains. This relational information is precisely what is most valuable for deep understanding and what is most difficult to extract from linear text.</p>
-<p>The concept of “the big picture” is closely related. To see the big picture is to have a compressed mental model of a domain that captures its essential dynamics without being distracted by details. The big picture is not the details; it is the structure that organizes the details. A leader who understands the big picture of their organization can make decisions without consulting every piece of data because they know how the pieces fit together.</p>
+<section id="compression-in-education" class="level2" data-number="10.6">
+<h2 data-number="10.6" class="anchored" data-anchor-id="compression-in-education"><span class="header-section-number">10.6</span> 9.6 Compression in Education</h2>
+<p>The implications for education are profound. If compression is the key to expert memory, then education should explicitly teach the compressed structure of each domain. Students should learn not only the facts but also the principles, patterns, and first principles that compress those facts into memorable forms. The periodic table is perhaps the most powerful example of compression in education. It compresses the entire science of chemistry – the properties of every known element, their relationships, their tendencies to combine – into a single, elegant two-dimensional chart. A student who understands the periodic table’s structure – the periods, the groups, the trends in electronegativity, atomic radius, and ionization energy – has a compressed representation of chemistry that allows them to predict the properties of elements they have never studied. The periodic table is not merely a reference tool; it is a memory system of extraordinary power.</p>
+<p>Similarly, the grammar of a language compresses the infinite set of possible sentences into a finite set of rules. A speaker who has internalized the grammar can generate and understand sentences they have never encountered before. Grammar is compression: it reduces the unbounded diversity of language to a manageable set of generative principles. The tension between compression and coverage is fundamental to educational design. Compression seeks to reduce information to its essential core; coverage seeks to include all relevant information. The resolution is not to choose one over the other but to recognize that they serve different purposes at different stages of learning. In the initial stage, compression is essential: the learner needs a manageable entry point. In the intermediate stage, coverage becomes important: the learner needs to populate the compressed structure with details. In the advanced stage, compression and coverage merge: the expert sees both the big picture and the details because the details have been assimilated into the compressed structure. A well-designed curriculum moves through these stages deliberately, beginning with the compressed structure, filling in details, and constantly returning to the compressed structure to show how each new detail fits within it.</p>
 </section>
-<section id="the-dangers-of-over-compression" class="level2" data-number="10.7">
-<h2 data-number="10.7" class="anchored" data-anchor-id="the-dangers-of-over-compression"><span class="header-section-number">10.7</span> The Dangers of Over-Compression</h2>
-<p>Compression is powerful, but it is also dangerous. The act of compressing necessarily involves <strong>selection and omission</strong>: some information is kept, and some is discarded. When compression is done well, what is kept is essential and what is discarded is incidental. When compression is done poorly, what is kept is misleading and what is discarded is crucial.</p>
-<p>The danger of over-compression is that it creates a <strong>caricature</strong> of the domain — a simplified representation that captures some features but distorts or loses others. A student who learns only the compressed version of a domain — the one-pager, the mnemonic, the acronym — may be unable to handle real-world complexity that the compression does not capture.</p>
-<p>Consider the acronym “HOMES” for the Great Lakes. It is a useful compression: five letters encode five names. But the compression discards information about the lakes’ sizes, locations, depths, and interconnections. A student who knows only “HOMES” can name the lakes but cannot answer questions about their geographical relationships. The compression has traded depth for convenience.</p>
-<p>The more profound danger is that over-compression can create <strong>false understanding</strong>. A student who has memorized the acronym “ROYGBIV” may believe they understand the visible spectrum when, in fact, they have only memorized a sequence of color names. The acronym provides the illusion of understanding without its substance. This is the mnemonic equivalent of what educational psychologists call <strong>inert knowledge</strong>: knowledge that can be recalled but not applied.</p>
-<p>The antidote to over-compression is <strong>layered compression</strong>: multiple levels of representation that can be switched between depending on the task. The expert chess player has both the compressed pattern (the configuration chunk) and the detailed knowledge (the individual pieces and their positions). The physician has both the compressed syndrome and the detailed knowledge of underlying pathophysiology. The deeply understood domain is one in which compression serves as an entry point rather than a substitute — a gateway to deeper knowledge rather than a barrier against it.</p>
+<section id="chapter-summary" class="level2" data-number="10.7">
+<h2 data-number="10.7" class="anchored" data-anchor-id="chapter-summary"><span class="header-section-number">10.7</span> 9.7 Chapter Summary</h2>
+<p>Compression for recall is the art of making vast domains manageable by reducing them to their essential, generative core. Through chunking, abbreviation, and pattern extraction, compression transforms an overwhelming array of details into a compact set of principles, patterns, and rules. The study of expert memory shows that expertise is, to a large degree, the possession of a richly compressed representation of the domain – a library of patterns that can be recognized automatically. First-principles thinking is the ultimate compression strategy, replacing the memorization of facts with the understanding of generative rules. But compression has its limits: over-compression can produce caricatures rather than models, and inert knowledge rather than genuine understanding. The antidote is layered compression – multiple levels of representation that can be switched between depending on the task. The goal is not to replace depth with convenience but to use compression as a gateway to depth.</p>
+<section id="must-remember" class="level3" data-number="10.7.1">
+<h3 data-number="10.7.1" class="anchored" data-anchor-id="must-remember"><span class="header-section-number">10.7.1</span> Must Remember</h3>
+<p>The following table compares the three compression strategies discussed in this chapter, summarizing their mechanisms, strengths, and trade-offs.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 17%">
+<col style="width: 19%">
+<col style="width: 17%">
+<col style="width: 21%">
+<col style="width: 23%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Strategy</th>
+<th>Mechanism</th>
+<th>Strength</th>
+<th>Limitation</th>
+<th>Key Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Chunking</td>
+<td>Grouping discrete items into larger, meaningful units</td>
+<td>Exploits existing patterns; expands effective working memory capacity</td>
+<td>Requires pre-existing pattern knowledge; limited to adjacency-based grouping</td>
+<td>Phone number 415-273-8910 as three chunks; chess configurations</td>
+</tr>
+<tr class="even">
+<td>Abbreviation</td>
+<td>Replacing longer forms with compact symbols (acronyms, notation)</td>
+<td>Reduces verbal working memory load; enables rapid reference</td>
+<td>Discards semantic content; can create inert knowledge if not unpacked</td>
+<td>HOMES for Great Lakes; chemical symbols (H<span class="math inline">\(_2\)</span>O); mathematical notation</td>
+</tr>
+<tr class="odd">
+<td>Pattern extraction</td>
+<td>Identifying generative rules or principles that produce surface details</td>
+<td>Replaces memorization with derivation; enables prediction and transfer</td>
+<td>Most cognitively demanding to acquire; risk of false analogy or over-generalization</td>
+<td>Newton’s laws; natural selection; periodic table structure</td>
+</tr>
+</tbody>
+</table>
+<p>The core lesson is that these strategies are complementary rather than competing. Chunking provides immediate capacity gains for working memory, abbreviation enables compact symbolic manipulation, and pattern extraction yields the deepest and most transferable understanding. A well-rounded memory system employs all three, using chunking for surface structure, abbreviation for technical fluency, and pattern extraction for generative mastery. The risk of over-compression can be mitigated by maintaining multiple layers of representation and by regularly returning to the full detail that the compression was designed to summarize.</p>
 </section>
-<section id="compression-in-education-teaching-the-essential-structure" class="level2" data-number="10.8">
-<h2 data-number="10.8" class="anchored" data-anchor-id="compression-in-education-teaching-the-essential-structure"><span class="header-section-number">10.8</span> Compression in Education: Teaching the Essential Structure</h2>
-<p>The implications for education are profound. If compression is the key to expert memory, then education should explicitly teach the compressed structure of each domain. Students should learn not only the facts but also the principles, patterns, and first principles that compress those facts into memorable forms.</p>
-<p>This is, in fact, what the best teachers already do. A great physics teacher does not present equations as facts to be memorized but as compressed representations of physical principles. A great history teacher does not present dates and names as isolated facts but as elements of causal narratives that compress events into meaningful patterns. A great writing teacher does not present grammar rules as arbitrary constraints but as compressed principles of effective communication.</p>
-<p>The periodic table is perhaps the most powerful example of compression in education. It compresses the entire science of chemistry — the properties of every known element, their relationships, their tendencies to combine — into a single, elegant two-dimensional chart. A student who understands the periodic table’s structure — the periods, the groups, the trends in electronegativity, atomic radius, and ionization energy — has a compressed representation of chemistry that allows them to predict the properties of elements they have never studied. The periodic table is not merely a reference tool; it is a memory system of extraordinary power.</p>
-<p>Similarly, the grammar of a language compresses the infinite set of possible sentences into a finite set of rules. A speaker who has internalized the grammar can generate and understand sentences they have never encountered before. Grammar is compression: it reduces the unbounded diversity of language to a manageable set of generative principles.</p>
 </section>
-<section id="balancing-compression-and-coverage" class="level2" data-number="10.9">
-<h2 data-number="10.9" class="anchored" data-anchor-id="balancing-compression-and-coverage"><span class="header-section-number">10.9</span> Balancing Compression and Coverage</h2>
-<p>The tension between compression and coverage is fundamental. <strong>Compression</strong> seeks to reduce information to its essential core; <strong>coverage</strong> seeks to include all relevant information. These goals are in conflict: the more you compress, the less you cover; the more you cover, the less you compress.</p>
-<p>The resolution is not to choose one over the other but to recognize that they serve different purposes at different stages of learning. In the initial stage, compression is essential: the learner needs a manageable entry point into the domain. The one-pager, the mnemonic, the first principle — these provide the initial cognitive foothold. In the intermediate stage, coverage becomes important: the learner needs to populate the compressed structure with details. In the advanced stage, compression and coverage merge: the expert sees both the big picture and the details, because the details have been assimilated into the compressed structure.</p>
-<p>A well-designed curriculum moves through these stages deliberately. It begins with the compressed structure — the map of the territory. It then fills in the details — the specific facts, cases, and examples. And it constantly returns to the compressed structure, showing how each new detail fits within it. The curriculum is, in effect, a process of progressive enrichment of a compressed core.</p>
-</section>
-<section id="conclusion" class="level2" data-number="10.10">
-<h2 data-number="10.10" class="anchored" data-anchor-id="conclusion"><span class="header-section-number">10.10</span> Conclusion</h2>
-<p>Compression for recall is the art of making vast domains manageable by reducing them to their essential, generative core. Through chunking, abbreviation, and pattern extraction, compression transforms an overwhelming array of details into a compact set of principles, patterns, and rules. The study of expert memory shows that expertise is, to a large degree, the possession of a richly compressed representation of the domain — a library of patterns that can be recognized automatically and applied flexibly.</p>
-<p>Mnemonic systems are compression engines that translate hard-to-remember information into formats that align with the brain’s natural processing strengths. First-principles thinking is the ultimate compression strategy, replacing the memorization of facts with the understanding of generative rules. The one-pager and the big picture are practical expressions of the same principle: that understanding is the ability to see the structure that organizes the details.</p>
-<p>But compression has its limits. Over-compression can produce caricatures rather than models, inert knowledge rather than genuine understanding. The antidote is layered compression — multiple levels of representation that can be switched between depending on the task. The goal is not to replace depth with convenience but to use compression as a gateway to depth.</p>
-<p>Part III has argued that structure becomes memorable through three complementary mechanisms: anchoring (Chapter 7), which provides fixed points of attachment; hierarchical organization (Chapter 8), which creates systematic layers of recall; and compression (Chapter 9), which reduces complexity to its essential core. Together, these mechanisms form the foundation of a cognitive technology for making internal structure externally usable — for transforming the fleeting patterns of thought into durable, retrievable, communicable forms.</p>
-</section>
-<section id="references" class="level2" data-number="10.11">
-<h2 data-number="10.11" class="anchored" data-anchor-id="references"><span class="header-section-number">10.11</span> References</h2>
-<p>Chase, William G., and Herbert A. Simon. “Perception in Chess.” <em>Cognitive Psychology</em> 4, no. 1 (1973): 55–81. <span class="citation" data-cites="chase1973perception">(<a href="#ref-chase1973perception" role="doc-biblioref">Chase and Simon 1973</a>)</span></p>
-<p>Gobet, Fernand, and Herbert A. Simon. “Expert Chess Memory: Revisiting the Chunking Hypothesis.” <em>Memory</em> 6, no. 2 (1998): 225–55. <span class="citation" data-cites="gobet2001chess">(<a href="#ref-gobet2001chess" role="doc-biblioref">Gobet and Simon 1998</a>)</span></p>
-<p>Howard, Robert W. “Expertise and Memory.” In <em>The Encyclopedia of Human Intelligence</em>, edited by Robert J. Sternberg, 419–23. Macmillan, 1994. <span class="citation" data-cites="howard1994expert">(<a href="#ref-howard1994expert" role="doc-biblioref">Howard 1994</a>)</span></p>
-<p>Schank, Roger C., and Robert P. Abelson. <em>Scripts, Plans, Goals, and Understanding: An Inquiry into Human Knowledge Structures</em>. Lawrence Erlbaum, 1977. <span class="citation" data-cites="schank1977scripts">(<a href="#ref-schank1977scripts" role="doc-biblioref">Schank and Abelson 1977</a>)</span></p>
-<p>Sweller, John. “Cognitive Load During Problem Solving: Effects on Learning.” <em>Cognitive Science</em> 12, no. 2 (1988): 257–85. <span class="citation" data-cites="sweller1988cognitive">(<a href="#ref-sweller1988cognitive" role="doc-biblioref">Sweller 1988</a>)</span></p>
-
-
-<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<section id="references" class="level2" data-number="10.8">
+<h2 data-number="10.8" class="anchored" data-anchor-id="references"><span class="header-section-number">10.8</span> References</h2>
+<p>Chase, William G., and Herbert A. Simon. “Perception in Chess.” <em>Cognitive Psychology</em> 4, no. 1 (1973): 55–81. <span class="citation" data-cites="chase1973perception">(<a href="../../references.html#ref-chase1973perception" role="doc-biblioref">Chase and Simon 1973</a>)</span></p>
+<p>Gobet, Fernand, and Herbert A. Simon. “Expert Chess Memory: Revisiting the Chunking Hypothesis.” <em>Memory</em> 6, no. 2 (1998): 225–55. <span class="citation" data-cites="gobet2001chess">(<a href="../../references.html#ref-gobet2001chess" role="doc-biblioref">Gobet and Simon 1998</a>)</span></p>
+<p>Schank, Roger C., and Robert P. Abelson. <em>Scripts, Plans, Goals, and Understanding: An Inquiry into Human Knowledge Structures</em>. Lawrence Erlbaum, 1977. <span class="citation" data-cites="schank1977scripts">(<a href="../../references.html#ref-schank1977scripts" role="doc-biblioref">Schank and Abelson 1977</a>)</span></p>
+<p>Sweller, John. “Cognitive Load During Problem Solving: Effects on Learning.” <em>Cognitive Science</em> 12, no. 2 (1988): 257–85. <span class="citation" data-cites="sweller1988cognitive">(<a href="../../references.html#ref-sweller1988cognitive" role="doc-biblioref">Sweller 1988</a>)</span></p>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
 <div id="ref-chase1973perception" class="csl-entry" role="listitem">
 Chase, William G., and Herbert A. Simon. 1973. <span>“Perception in Chess.”</span> <em>Cognitive Psychology</em> 4 (1): 55–81.
 </div>
 <div id="ref-gobet2001chess" class="csl-entry" role="listitem">
 Gobet, Fernand, and Herbert A. Simon. 1998. <span>“Expert Chess Memory: Revisiting the Chunking Hypothesis.”</span> <em>Memory</em> 6 (2): 225–55.
-</div>
-<div id="ref-howard1994expert" class="csl-entry" role="listitem">
-Howard, Robert W. 1994. <span>“Expertise and Memory.”</span> In <em>The Encyclopedia of Human Intelligence</em>, edited by Robert J. Sternberg. Macmillan.
 </div>
 <div id="ref-schank1977scripts" class="csl-entry" role="listitem">
 Schank, Roger C., and Robert P. Abelson. 1977. <em>Scripts, Plans, Goals, and Understanding: An Inquiry into Human Knowledge Structures</em>. Lawrence Erlbaum.
@@ -477,6 +510,8 @@ Schank, Roger C., and Robert P. Abelson. 1977. <em>Scripts, Plans, Goals, and Un
 Sweller, John. 1988. <span>“Cognitive Load During Problem Solving: Effects on Learning.”</span> <em>Cognitive Science</em> 12 (2): 257–85.
 </div>
 </div>
+
+
 </section>
 
 </main> <!-- /main -->
@@ -882,13 +917,13 @@ Sweller, John. 1988. <span>“Cognitive Load During Problem Solving: Effects on 
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="../../chapters/part3_encoding_memory/chapter08.html" class="pagination-link" aria-label="Hierarchical Memory">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Hierarchical Memory</span></span>
+      <a href="../../chapters/part3_encoding_memory/chapter08.html" class="pagination-link" aria-label="Chapter 8: Hierarchical Memory">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Chapter 8: Hierarchical Memory</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../../chapters/part4_encoding_writing/chapter10.html" class="pagination-link" aria-label="Chapter 10 — Book Structure">
-        <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../../chapters/part4_encoding_writing/chapter10.html" class="pagination-link" aria-label="Chapter 10: Book Structure">
+        <span class="nav-page-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10: Book Structure</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

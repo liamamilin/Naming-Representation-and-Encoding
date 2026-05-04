@@ -23,7 +23,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -198,19 +217,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter07.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Memory Anchors</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Chapter 7: Memory Anchors</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Hierarchical Memory</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Chapter 8: Hierarchical Memory</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chapter 9: Compression for Recall</span></span></a>
   </div>
 </li>
       </ul>
@@ -227,19 +246,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10: Book Structure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11: Documentation Structure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12 — Style and Format Consistency</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12: Style and Format Consistency</span></span></a>
   </div>
 </li>
       </ul>
@@ -285,19 +304,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter16.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></span></a>
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Chapter 16: Speakable, Visible, Memorable, Computable</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter17.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Chapter 17: Representation Failure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter18.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Chapter 18: The Representation Pack</span></span></a>
   </div>
 </li>
       </ul>
@@ -324,16 +343,17 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#seeing-structure" id="toc-seeing-structure" class="nav-link active" data-scroll-target="#seeing-structure"><span class="header-section-number">6.1</span> Seeing Structure</a></li>
-  <li><a href="#the-cognitive-basis-of-diagrammatic-reasoning" id="toc-the-cognitive-basis-of-diagrammatic-reasoning" class="nav-link" data-scroll-target="#the-cognitive-basis-of-diagrammatic-reasoning"><span class="header-section-number">6.2</span> The Cognitive Basis of Diagrammatic Reasoning</a></li>
-  <li><a href="#types-of-diagrams" id="toc-types-of-diagrams" class="nav-link" data-scroll-target="#types-of-diagrams"><span class="header-section-number">6.3</span> Types of Diagrams</a></li>
-  <li><a href="#the-history-of-diagrammatic-reasoning" id="toc-the-history-of-diagrammatic-reasoning" class="nav-link" data-scroll-target="#the-history-of-diagrammatic-reasoning"><span class="header-section-number">6.4</span> The History of Diagrammatic Reasoning</a></li>
-  <li><a href="#visual-variables-and-the-semiology-of-graphics" id="toc-visual-variables-and-the-semiology-of-graphics" class="nav-link" data-scroll-target="#visual-variables-and-the-semiology-of-graphics"><span class="header-section-number">6.5</span> Visual Variables and the Semiology of Graphics</a></li>
-  <li><a href="#maps-as-representational-forms" id="toc-maps-as-representational-forms" class="nav-link" data-scroll-target="#maps-as-representational-forms"><span class="header-section-number">6.6</span> Maps as Representational Forms</a></li>
-  <li><a href="#diagrams-in-computer-science" id="toc-diagrams-in-computer-science" class="nav-link" data-scroll-target="#diagrams-in-computer-science"><span class="header-section-number">6.7</span> Diagrams in Computer Science</a></li>
-  <li><a href="#how-diagrams-mislead" id="toc-how-diagrams-mislead" class="nav-link" data-scroll-target="#how-diagrams-mislead"><span class="header-section-number">6.8</span> How Diagrams Mislead</a></li>
-  <li><a href="#diagrams-and-knowledge-representation" id="toc-diagrams-and-knowledge-representation" class="nav-link" data-scroll-target="#diagrams-and-knowledge-representation"><span class="header-section-number">6.9</span> Diagrams and Knowledge Representation</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">6.10</span> References</a></li>
+  <li><a href="#introduction-seeing-structure-through-visual-configuration" id="toc-introduction-seeing-structure-through-visual-configuration" class="nav-link active" data-scroll-target="#introduction-seeing-structure-through-visual-configuration"><span class="header-section-number">6.1</span> 5.1 Introduction: Seeing Structure Through Visual Configuration</a></li>
+  <li><a href="#the-cognitive-basis-of-diagrammatic-reasoning" id="toc-the-cognitive-basis-of-diagrammatic-reasoning" class="nav-link" data-scroll-target="#the-cognitive-basis-of-diagrammatic-reasoning"><span class="header-section-number">6.2</span> 5.2 The Cognitive Basis of Diagrammatic Reasoning</a></li>
+  <li><a href="#types-of-diagrams" id="toc-types-of-diagrams" class="nav-link" data-scroll-target="#types-of-diagrams"><span class="header-section-number">6.3</span> 5.3 Types of Diagrams</a></li>
+  <li><a href="#visual-variables-and-the-semiology-of-graphics" id="toc-visual-variables-and-the-semiology-of-graphics" class="nav-link" data-scroll-target="#visual-variables-and-the-semiology-of-graphics"><span class="header-section-number">6.4</span> 5.4 Visual Variables and the Semiology of Graphics</a></li>
+  <li><a href="#maps-as-representational-forms" id="toc-maps-as-representational-forms" class="nav-link" data-scroll-target="#maps-as-representational-forms"><span class="header-section-number">6.5</span> 5.5 Maps as Representational Forms</a></li>
+  <li><a href="#how-diagrams-mislead" id="toc-how-diagrams-mislead" class="nav-link" data-scroll-target="#how-diagrams-mislead"><span class="header-section-number">6.6</span> 5.6 How Diagrams Mislead</a></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">6.7</span> 5.7 Chapter Summary</a>
+  <ul class="collapse">
+  <li><a href="#must-remember" id="toc-must-remember" class="nav-link" data-scroll-target="#must-remember"><span class="header-section-number">6.7.1</span> Must Remember</a></li>
+  </ul></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">6.8</span> References</a></li>
   </ul>
 </nav>
     </div>
@@ -359,104 +379,113 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<blockquote class="blockquote">
-<p><em>“A diagram is a picture that does not look like its subject but whose structure corresponds to it.”</em></p>
-</blockquote>
-<section id="seeing-structure" class="level2" data-number="6.1">
-<h2 data-number="6.1" class="anchored" data-anchor-id="seeing-structure"><span class="header-section-number">6.1</span> Seeing Structure</h2>
-<p>Of all the representational forms examined in this part, diagrams and maps are the most visually immediate. Where an outline relies on text and indentation to convey hierarchy 2, and a table relies on the arrangement of rows and columns for comparison 3, a diagram uses spatial position, line, shape, and color to make relationships visible. The diagram’s power lies in its exploitation of the human visual system — the most bandwidth-rich of our sensory channels — to represent relationships that might otherwise remain abstract and difficult to grasp.</p>
-<p>A diagram works by establishing a <strong>structural isomorphism</strong> between the visual configuration on the page and the conceptual configuration in the subject matter. The lines connecting nodes in a network diagram are not decorative; they correspond to actual relationships. The containment of one shape within another in a Venn diagram corresponds to set inclusion. The spatial arrangement of regions in a map corresponds to the spatial arrangement of geographical features. The diagram does not merely illustrate; it embodies.</p>
-<p>This chapter examines diagrams and maps together because they share a fundamental property: both use spatial representation to encode non-spatial (or differently spatial) relationships. A flow chart uses left-to-right or top-to-bottom arrangement to encode temporal sequence. A tree diagram uses vertical position to encode hierarchical subordination. A subway map uses straight lines and regular spacing to encode connectivity, sacrificing geographical accuracy for topological clarity. In each case, spatial form is the vehicle through which structure becomes visible.</p>
+<section id="introduction-seeing-structure-through-visual-configuration" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="introduction-seeing-structure-through-visual-configuration"><span class="header-section-number">6.1</span> 5.1 Introduction: Seeing Structure Through Visual Configuration</h2>
+<p>Of all the representational forms examined in this part, diagrams and maps are the most visually immediate. Where an outline relies on text and indentation to convey hierarchy, and a table relies on the arrangement of rows and columns for comparison, a diagram uses spatial position, line, shape, and color to make relationships visible. The diagram’s power lies in its exploitation of the human visual system – the most bandwidth-rich of our sensory channels – to represent relationships that might otherwise remain abstract and difficult to grasp. A diagram works by establishing a structural isomorphism between the visual configuration on the page and the conceptual configuration in the subject matter. The lines connecting nodes in a network diagram are not decorative; they correspond to actual relationships. The containment of one shape within another in a Venn diagram corresponds to set inclusion. The diagram does not merely illustrate; it embodies.</p>
+<p>This chapter examines diagrams and maps together because they share a fundamental property: both use spatial representation to encode non-spatial or differently spatial relationships. A flowchart uses left-to-right or top-to-bottom arrangement to encode temporal sequence. A tree diagram uses vertical position to encode hierarchical subordination. A subway map uses straight lines and regular spacing to encode connectivity, sacrificing geographical accuracy for topological clarity. In each case, spatial form is the vehicle through which structure becomes visible. We begin by examining why diagrams work cognitively, then survey the major diagram types, analyze the visual variables that constitute their grammar, consider maps as a special case of diagrammatic representation, and confront the ways in which diagrams can mislead.</p>
 </section>
 <section id="the-cognitive-basis-of-diagrammatic-reasoning" class="level2" data-number="6.2">
-<h2 data-number="6.2" class="anchored" data-anchor-id="the-cognitive-basis-of-diagrammatic-reasoning"><span class="header-section-number">6.2</span> The Cognitive Basis of Diagrammatic Reasoning</h2>
-<p>Why do diagrams work? The answer lies in the properties of human visual cognition. Colin Ware 8 has articulated several principles that explain why visual representations are effective for reasoning.</p>
-<p><strong>The principle of parallelism</strong>: Visual processing is massively parallel. When we look at a diagram, we can take in the entire configuration at once — the relative positions of elements, their sizes, their connections — in a fraction of a second. This parallel processing allows us to perceive relationships that would require sequential computation to extract from text. A diagram’s “pre-attentive” features — differences in color, orientation, size, and shape — are processed automatically by the visual system before conscious attention is engaged.</p>
-<p><strong>The principle of visual inference</strong>: Diagrams support a form of reasoning that Larkin and Simon 5 called <strong>diagrammatic reasoning</strong>. In a diagram, the perceptual inference that “A is connected to B” and “B is connected to C, therefore A is connected to C” can be made by looking, not by searching through a list of propositions. The diagram makes the relationship perceptually available; the reader does not need to compute it.</p>
-<p><strong>The principle of computational offloading</strong>: By representing relationships visually, diagrams reduce the cognitive load on working memory. The spatial arrangement of elements serves as an external memory that can be scanned and re-scanned without the reader having to hold all the relationships in mind simultaneously. This is why diagrams are particularly useful for complex systems with many interacting components.</p>
-<p>Larkin and Simon’s 5 seminal comparison of diagrammatic and sentential representations demonstrated that diagrams are not merely easier to understand — they are computationally different. In a sentential representation (a list of propositions), finding the relationship between two items requires searching through the list. In a diagrammatic representation, the same relationship is often directly perceivable from the spatial configuration. This difference in computational efficiency explains why diagrams are not just illustrations but genuine reasoning tools.</p>
+<h2 data-number="6.2" class="anchored" data-anchor-id="the-cognitive-basis-of-diagrammatic-reasoning"><span class="header-section-number">6.2</span> 5.2 The Cognitive Basis of Diagrammatic Reasoning</h2>
+<p>Why do diagrams work? The answer lies in the properties of human visual cognition. Colin Ware 7 has articulated several principles that explain why visual representations are effective for reasoning. The first is the <strong>principle of parallelism</strong>: visual processing is massively parallel. When we look at a diagram, we can take in the entire configuration at once – the relative positions of elements, their sizes, their connections – in a fraction of a second. The diagram’s pre-attentive features – differences in color, orientation, size, and shape – are processed automatically by the visual system before conscious attention is engaged.</p>
+<p>The second is the <strong>principle of visual inference</strong>. Diagrams support a form of reasoning that Larkin and Simon 4 called diagrammatic reasoning. In a diagram, the perceptual inference that “A is connected to B, and B is connected to C, therefore A is connected to C” can be made by looking, not by searching through a list of propositions. The diagram makes the relationship perceptually available; the reader does not need to compute it. Larkin and Simon’s seminal comparison of diagrammatic and sentential representations demonstrated that diagrams are not merely easier to understand – they are computationally different. In a sentential representation, finding the relationship between two items requires searching through a list; in a diagrammatic representation, the same relationship is often directly perceivable from the spatial configuration.</p>
+<p>The third principle is <strong>computational offloading</strong>: by representing relationships visually, diagrams reduce the cognitive load on working memory. The spatial arrangement of elements serves as an external memory that can be scanned and re-scanned without the reader having to hold all the relationships in mind simultaneously. This is why diagrams are particularly useful for complex systems with many interacting components. These three principles explain why diagrams are not merely illustrations but genuine cognitive tools – they transform the computational demands of reasoning from sequential search to parallel perception. With this cognitive foundation in place, we can now survey the major types of diagrams and understand what each is designed to reveal.</p>
 </section>
 <section id="types-of-diagrams" class="level2" data-number="6.3">
-<h2 data-number="6.3" class="anchored" data-anchor-id="types-of-diagrams"><span class="header-section-number">6.3</span> Types of Diagrams</h2>
-<p>The family of diagrammatic representations is diverse. The major types include:</p>
-<p><strong>Tree diagrams</strong> represent hierarchical relationships through branching structures. A root node at the top (or left) branches into sub-nodes, which branch further. The tree is the visual counterpart of the outline hierarchy discussed in Chapter 4 2, but with an important difference: the tree diagram makes the branching structure immediately visible, revealing symmetries, imbalances, and patterns in the hierarchy that might be invisible in a linear outline. Tree diagrams are used for taxonomies, organizational charts, decision trees, and family trees.</p>
-<p><strong>Flowcharts</strong> represent sequences and processes. Nodes represent steps or states; arrows represent transitions. Flowcharts are one of the most widely used diagram types, appearing in everything from computer programming (where they originated with the work of John von Neumann and Herman Goldstine in the 1940s) to business process modeling. The flowchart’s strength is its ability to represent branching — decisions that lead down different paths — and iteration — steps that loop back to earlier points. These are precisely the features that are hardest to represent in a linear outline.</p>
-<p><strong>Network graphs</strong> represent relationships among a set of entities where the relationships need not be hierarchical. Nodes (vertices) represent entities; lines (edges) represent connections between them. Network graphs are used for social networks, citation networks, communication networks, and any system where the pattern of connections is of interest. Unlike tree diagrams, network graphs permit cycles, multiple connections, and any topology that the data demands.</p>
-<p><strong>Venn diagrams</strong> represent set relationships through overlapping circles. Invented by John Venn in 1880 (building on earlier work by Leonhard Euler), Venn diagrams make visible the logical relationships of inclusion, exclusion, and overlap. The two-circle Venn diagram for two sets and the three-circle diagram for three sets are among the most recognizable diagrammatic forms in education. Venn’s original paper, “On the Diagrammatic and Mechanical Representation of Propositions and Reasonings” (1880), argued that diagrams could serve as a tool for logical reasoning, not merely as an aid to instruction 6.</p>
-<p><strong>Concept maps</strong> represent knowledge as a network of concepts connected by labeled relationships. Developed by Joseph Novak and his colleagues in the 1970s based on David Ausubel’s assimilation theory of learning, concept maps are used in education to externalize and assess understanding. Unlike tree diagrams, concept maps allow arbitrary relationships between any two concepts. Unlike network graphs, concept maps label the relationships with verbs or prepositions (“causes,” “is part of,” “leads to”). This labeling makes the nature of each connection explicit, transforming a bare network into a representation of propositional knowledge.</p>
-<p>Each diagram type makes different relationships salient. A tree diagram foregrounds hierarchy and subordination. A flowchart foregrounds sequence and decision. A network graph foregrounds connectivity and centrality. The choice of diagram type is itself an analytical act: the diagrammer must decide which relationships are most important and select the form that best reveals them.</p>
+<h2 data-number="6.3" class="anchored" data-anchor-id="types-of-diagrams"><span class="header-section-number">6.3</span> 5.3 Types of Diagrams</h2>
+<p>The family of diagrammatic representations is diverse, with each type optimized to reveal a different kind of relationship. <strong>Tree diagrams</strong> represent hierarchical relationships through branching structures. A root node at the top or left branches into sub-nodes, which branch further. The tree diagram makes the branching structure of a hierarchy immediately visible, revealing symmetries, imbalances, and patterns that might be invisible in a linear outline. Tree diagrams are used for taxonomies, organizational charts, decision trees, and family trees.</p>
+<p><strong>Flowcharts</strong> represent sequences and processes. Nodes represent steps or states; arrows represent transitions. Originating in computer programming with the work of John von Neumann and Herman Goldstine in the 1940s, flowcharts are now used across business process modeling, software design, and instructional materials. The flowchart’s strength is its ability to represent branching (decisions that lead down different paths) and iteration (steps that loop back to earlier points) – precisely the features that are hardest to represent in a linear outline.</p>
+<p><strong>Network graphs</strong> represent relationships among a set of entities where the relationships need not be hierarchical. Nodes represent entities; edges represent connections between them. Used for social networks, citation networks, communication networks, and any system where the pattern of connections is of interest, network graphs permit cycles, multiple connections, and any topology that the data demands, unlike the strict parent-child structure of tree diagrams.</p>
+<p><strong>Venn diagrams</strong> represent set relationships through overlapping circles. Invented by John Venn in 1880, building on earlier work by Leonhard Euler, Venn diagrams make visible the logical relationships of inclusion, exclusion, and overlap. The two-circle diagram for two sets and the three-circle diagram for three sets are among the most recognizable diagrammatic forms. Venn argued that diagrams could serve as a tool for logical reasoning, an insight extended by Charles Sanders Peirce, whose existential graphs constituted a complete diagrammatic notation for first-order logic. Peirce argued that “all necessary reasoning is diagrammatic” – a claim that anticipated the modern understanding of diagrams as cognitive tools 5.</p>
+<p><strong>Concept maps</strong> represent knowledge as a network of concepts connected by labeled relationships. Developed by Joseph Novak and his colleagues in the 1970s based on David Ausubel’s assimilation theory of learning, concept maps are used in education to externalize and assess understanding. Unlike tree diagrams, they allow arbitrary relationships between any two concepts; unlike network graphs, they label the relationships with verbs or prepositions, making the nature of each connection explicit. Each diagram type foregrounds a different kind of structure, and the choice of type is itself an analytical act: the diagrammer must decide which relationships are most important and select the form that best reveals them.</p>
 </section>
-<section id="the-history-of-diagrammatic-reasoning" class="level2" data-number="6.4">
-<h2 data-number="6.4" class="anchored" data-anchor-id="the-history-of-diagrammatic-reasoning"><span class="header-section-number">6.4</span> The History of Diagrammatic Reasoning</h2>
-<p>The use of diagrams as reasoning tools has a rich intellectual history that predates the modern period by centuries.</p>
-<p>Leonhard Euler (1707–1783) was among the first to use spatial diagrams systematically for logical reasoning. His Euler diagrams used circles to represent categorical propositions: “All A are B” was shown as a circle A entirely inside a circle B; “No A is B” as two non-overlapping circles; “Some A is B” as two partially overlapping circles. These diagrams made syllogistic reasoning visually transparent. A syllogism that might take several lines of text to state could be grasped at a glance when diagrammed.</p>
-<p>John Venn (1834–1923) extended Euler’s approach by developing a more systematic diagrammatic method that could represent all possible combinations of set relationships. Venn’s diagrams, with their overlapping circles, were designed for formal logical analysis, not just illustration. He argued that diagrams could serve as a “mechanical” method for testing the validity of logical inferences — an early anticipation of the idea that visual representation could serve as a computational device 6.</p>
-<p>Charles Sanders Peirce (1839–1914) went further than either Euler or Venn in his development of <strong>existential graphs</strong>, a diagrammatic system for representing logical propositions and inferences. Peirce’s existential graphs were not merely illustrations but a complete notation for first-order logic — a diagrammatic alternative to the algebraic notation developed by Frege, Peano, and Whitehead. Peirce argued that diagrammatic representation was not a poor cousin of symbolic notation but a distinct and powerful mode of reasoning. “All necessary reasoning,” he wrote, “is diagrammatic” — a claim that anticipated the modern understanding of diagrams as cognitive tools 6.</p>
-<p>This history is important for our purposes because it establishes that diagrams are not secondary or decorative. They are primary tools of thought that have been part of the intellectual tradition since its origins.</p>
+<section id="visual-variables-and-the-semiology-of-graphics" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="visual-variables-and-the-semiology-of-graphics"><span class="header-section-number">6.4</span> 5.4 Visual Variables and the Semiology of Graphics</h2>
+<p>The effectiveness of a diagram depends critically on how its visual elements encode information. The foundational work on this subject is Jacques Bertin’s <em>Semiology of Graphics</em> 1, originally published in 1967. Bertin identified eight <strong>visual variables</strong> – properties of marks on a page that can be used to encode information – and analyzed their properties systematically.</p>
+<p>The eight variables are position (the x and y coordinates of a mark), size (its extent), shape (its geometric form), value (its lightness or darkness), color (hue), orientation (its angle), texture (the pattern of marks within an area), and grain (the coarseness or fineness of texture). For each variable, Bertin asked whether it is selective (can it pick out a particular category?), associative (do marks sharing the same value appear grouped?), ordered (can it represent ordered data?), and quantitative (can it represent numerical proportions?). The answers determine which variables suit which kinds of data. Position is the most powerful variable, being selective, associative, ordered, and quantitative – which is why maps, which encode information primarily through spatial position, are so effective. Size is ordered and quantitative but not strongly associative. Color (hue) is selective and associative but not naturally ordered: red is not inherently “greater than” blue. Value is ordered and selective but not naturally quantitative.</p>
+<p>Edward Tufte’s principles of graphical integrity build on Bertin’s semiology. Tufte 6 introduced the concepts of the <strong>data-ink ratio</strong> (the proportion of ink devoted to data relative to the total ink used), the <strong>lie factor</strong> (the ratio of the size of the effect shown in the graphic to the size of the effect in the data), and <strong>chartjunk</strong> (decorative elements that do not carry information). His concept of <strong>small multiples</strong> – a series of similar diagrams arranged in a grid that allows comparison across conditions – exploits the visual system’s ability to detect differences between similar configurations. Where Bertin provided the grammar of visual variables, Tufte provided the ethical and aesthetic principles for their responsible use: every visual element should carry information, and the designer’s task is to remove obstacles to the perception of data.</p>
 </section>
-<section id="visual-variables-and-the-semiology-of-graphics" class="level2" data-number="6.5">
-<h2 data-number="6.5" class="anchored" data-anchor-id="visual-variables-and-the-semiology-of-graphics"><span class="header-section-number">6.5</span> Visual Variables and the Semiology of Graphics</h2>
-<p>The effectiveness of a diagram depends crucially on how its visual elements encode information. The foundational work on this subject is Jacques Bertin’s <em>Semiology of Graphics</em> 1, originally published in 1967. Bertin identified a set of <strong>visual variables</strong> — properties of marks on a page that can be used to encode information — and analyzed their properties systematically.</p>
-<p>Bertin’s eight visual variables are:</p>
-<ol type="1">
-<li><strong>Position</strong> (the x and y coordinates of a mark on the plane)</li>
-<li><strong>Size</strong> (the extent of the mark)</li>
-<li><strong>Shape</strong> (the geometric form of the mark)</li>
-<li><strong>Value</strong> (the lightness or darkness of the mark)</li>
-<li><strong>Color</strong> (hue)</li>
-<li><strong>Orientation</strong> (the angle of the mark)</li>
-<li><strong>Texture</strong> (the pattern of marks within an area)</li>
-<li><strong>Grain</strong> (the coarseness or fineness of texture)</li>
-</ol>
-<p>For each variable, Bertin asked: Is it selective (can it be used to pick out a particular category)? Is it associative (do marks sharing the same value of this variable appear grouped)? Is it ordered (can it represent ordered data)? Is it quantitative (can it represent numerical proportions)? The answers determine which variables are suitable for which kinds of data.</p>
-<p><strong>Position</strong> is the most powerful variable: it is selective, associative, ordered, and quantitative. This is why maps — which encode information primarily through spatial position — are so effective. <strong>Size</strong> is ordered and quantitative but not strongly associative. <strong>Color</strong> (hue) is selective and associative but not naturally ordered (red is not inherently “greater than” blue). <strong>Value</strong> is ordered and selective but not naturally quantitative.</p>
-<p>Tufte’s 7 principles of graphical integrity — the <strong>data-ink ratio</strong>, <strong>lie factor</strong>, and <strong>chartjunk</strong> — build on Bertin’s semiology by emphasizing that good diagrams maximize the communication of data relative to the ink consumed. Tufte’s famous injunction to “above all, show the data” is a practical application of Bertin’s insight that every visual element should carry information.</p>
-<p>Edward Tufte 7 further developed these principles into a comprehensive philosophy of information display. His concept of <strong>small multiples</strong> — a series of similar diagrams arranged in a grid that allows comparison across conditions — exploits the visual system’s ability to detect differences between similar configurations. His principle of <strong>graphical excellence</strong> — that a diagram should “reveal the data” — emphasizes that the designer’s task is not to decorate the data but to remove obstacles to its perception.</p>
+<section id="maps-as-representational-forms" class="level2" data-number="6.5">
+<h2 data-number="6.5" class="anchored" data-anchor-id="maps-as-representational-forms"><span class="header-section-number">6.5</span> 5.5 Maps as Representational Forms</h2>
+<p>Maps deserve special attention as a distinct representational form with its own logic and history. A map is a diagram that represents spatial relationships through a systematic transformation of the territory it depicts. This transformation involves three essential operations: <strong>selection</strong> (choosing what to include and what to omit), <strong>projection</strong> (transforming the curved Earth onto a flat surface), and <strong>abstraction</strong> (generalizing and simplifying the features that are included). Every map embodies these operations, and the choices made at each step determine what the map reveals and what it conceals.</p>
+<p>The map is conceptually distinct from the diagram in an important respect: the map represents something that itself has a spatial structure (the territory), while the diagram typically represents something that does not (a logical relationship, a process, a classification). The map’s spatial form is therefore <strong>iconic</strong> – it resembles the spatial form of its subject – while the diagram’s spatial form is <strong>arbitrary</strong>, chosen by the diagrammer to make a particular set of relationships visible. This distinction is not absolute: some diagrams (architectural plans, circuit diagrams) are also iconic, and some maps (subway maps, cartograms) are highly abstract. But it captures a real difference: maps are always representations of space, while diagrams are representations of relationships that may or may not be spatial.</p>
+<p>The history of cartography reveals the same concerns that govern all representational forms: how to select, simplify, and represent structure. Every map is a compromise: the Mercator projection preserves angles but distorts area; the Peters projection preserves area but distorts shape; no flat map can preserve all properties of the sphere. For our purposes, the map is a limiting case of diagrammatic representation that shows what happens when the domain being represented already has an inherent spatial structure: the representation must select, simplify, and transform that structure, and those choices determine what is revealed. The same is true of all diagrams, but in maps the process is easier to see because the original – the territory – is available for comparison.</p>
 </section>
-<section id="maps-as-representational-forms" class="level2" data-number="6.6">
-<h2 data-number="6.6" class="anchored" data-anchor-id="maps-as-representational-forms"><span class="header-section-number">6.6</span> Maps as Representational Forms</h2>
-<p>Maps deserve special attention as a distinct representational form with its own logic and history. A map is a diagram that represents spatial relationships through a systematic transformation of the territory it depicts. This transformation involves three essential operations: <strong>selection</strong> (choosing what to include), <strong>projection</strong> (transforming the curved Earth onto a flat surface), and <strong>abstraction</strong> (generalizing and simplifying the features that are included).</p>
-<p>The map is conceptually distinct from the diagram in an important way: the map represents something that itself has a spatial structure (the territory), while the diagram typically represents something that does not (a logical relationship, a process, a classification). The map’s spatial form is therefore <strong>iconic</strong> — it resembles the spatial form of its subject — while the diagram’s spatial form is <strong>arbitrary</strong> — it is chosen by the diagrammer to make a particular set of relationships visible.</p>
-<p>This distinction is not absolute. Some diagrams (architectural plans, circuit diagrams) are also iconic; some maps (subway maps, cartograms) are highly abstract. But the distinction captures a real difference: maps are always representations of space, while diagrams are representations of relationships that may or may not be spatial.</p>
-<p>The history of cartography reveals the same concerns we have been exploring: how to select, simplify, and represent structure. The earliest known maps — Babylonian clay tablets from the 6th century BCE, the Ptolemaic maps of the 2nd century CE — already grappled with the problem of representing a three-dimensional world on a two-dimensional surface. Every map is a compromise: the Mercator projection preserves angles but distorts area; the Peters projection preserves area but distorts shape; no flat map can preserve all properties of the sphere.</p>
-<p>For our purposes, the map is a limiting case of diagrammatic representation. It shows us what happens when the domain being represented already has an inherent spatial structure: the representation must select, simplify, and transform that structure, and those choices determine what the map reveals. The same is true of all diagrams, but in maps the process is easier to see because the original — the territory — is available for comparison.</p>
+<section id="how-diagrams-mislead" class="level2" data-number="6.6">
+<h2 data-number="6.6" class="anchored" data-anchor-id="how-diagrams-mislead"><span class="header-section-number">6.6</span> 5.6 How Diagrams Mislead</h2>
+<p>Diagrams are powerful, but they can also mislead. The same properties that make them effective – their ability to make relationships immediately visible – can also produce false impressions. <strong>Misleading scale</strong> is one of the most common problems: a diagram that uses area to represent quantity can be deceptive because the human visual system does not judge area linearly. A circle with twice the area of another does not appear twice as large. Tufte 6 formalizes this as the <strong>lie factor</strong>, the ratio of the size of the effect shown in the graphic to the size of the effect in the data. A lie factor of one indicates accurate representation; values above or below one indicate distortion.</p>
+<p><strong>False precision</strong> arises when a diagram suggests a level of precision that the underlying data does not support. A network graph with precisely placed nodes may imply that node positions carry meaning when they are actually chosen arbitrarily by the layout algorithm. <strong>Hidden assumptions</strong> are embedded in every diagram: a tree diagram assumes hierarchy, a network graph assumes connectivity, and if the diagram type is chosen without reflection, these assumptions may be imposed on the subject rather than revealed from it. Finally, <strong>oversimplification</strong> occurs when simplification, which is the diagram’s purpose, crosses into misrepresentation. A flowchart that omits an exception path, a map that generalizes away a boundary dispute, or a Venn diagram that forces crisp boundaries onto fuzzy categories each trades accuracy for clarity without acknowledging the trade. The responsible use of diagrams requires awareness of these dangers and transparency about the design choices that shape what the reader sees.</p>
 </section>
-<section id="diagrams-in-computer-science" class="level2" data-number="6.7">
-<h2 data-number="6.7" class="anchored" data-anchor-id="diagrams-in-computer-science"><span class="header-section-number">6.7</span> Diagrams in Computer Science</h2>
-<p>No field has embraced diagrammatic representation more thoroughly than computer science. From the earliest programs, which were often described with flowcharts, to modern modeling languages like UML (Unified Modeling Language), diagrams have been central to how computer scientists think, communicate, and design.</p>
-<p><strong>Flowcharts</strong> were one of the first formal diagrammatic methods in computing. Goldstine and von Neumann developed the “flow diagram” in the 1940s as a way of representing program logic before coding. The flowchart served as an intermediate representation between the problem and the code — a diagrammatic program that could be reasoned about and optimized before being translated into machine instructions.</p>
-<p><strong>Entity-relationship diagrams</strong> (ER diagrams) represent the structure of databases: entities (things about which data is stored) as rectangles, relationships between entities as diamonds connected by lines, and attributes as ovals. Peter Chen’s 1976 paper introduced this notation, which remains one of the most widely used diagrammatic methods in software engineering.</p>
-<p><strong>Unified Modeling Language (UML)</strong>, developed in the 1990s by Grady Booch, Ivar Jacobson, and James Rumbaugh, is the most extensive standardized diagrammatic notation in computing. UML includes 14 types of diagrams covering structure (class diagrams, component diagrams, deployment diagrams) and behavior (use case diagrams, sequence diagrams, activity diagrams, state machine diagrams). UML is remarkable not just for its comprehensiveness but for its explicit treatment of diagrammatic representation as a formal language — a visual notation with defined syntax and semantics.</p>
-<p>The prevalence of diagrams in computer science is evidence of their power as tools for reasoning about complex systems. But it also illustrates a danger: diagrammatic notations can become so elaborate that they lose the cognitive advantages that make diagrams valuable. A UML class diagram with dozens of classes and hundreds of relationships may be no easier to understand than the code it represents. The diagram, in such cases, has ceased to be a cognitive aid and has become a documentation burden.</p>
+<section id="chapter-summary" class="level2" data-number="6.7">
+<h2 data-number="6.7" class="anchored" data-anchor-id="chapter-summary"><span class="header-section-number">6.7</span> 5.7 Chapter Summary</h2>
+<p>This chapter has examined diagrams and maps as representational forms that use spatial configuration to make structure visible. We have explored the cognitive basis of diagrammatic reasoning, including the principles of parallelism, visual inference, and computational offloading that explain why diagrams are effective reasoning tools. We have surveyed the major diagram types – tree diagrams, flowcharts, network graphs, Venn diagrams, and concept maps – each optimized for a different kind of relationship. We have analyzed Bertin’s eight visual variables and Tufte’s principles of graphical integrity as the grammar that governs effective diagram design. We have considered maps as a special case of diagrammatic representation, distinguished by their iconic relationship to spatial territory. And we have confronted the ways in which diagrams can mislead through misleading scale, false precision, hidden assumptions, and oversimplification.</p>
+<section id="must-remember" class="level3" data-number="6.7.1">
+<h3 data-number="6.7.1" class="anchored" data-anchor-id="must-remember"><span class="header-section-number">6.7.1</span> Must Remember</h3>
+<p>Diagrams work because they exploit the parallel processing capacity of the human visual system, enabling visual inference and computational offloading that make relationships immediately perceivable. The choice of diagram type is an analytical decision: tree diagrams for hierarchy, flowcharts for process, network graphs for connectivity, Venn diagrams for set relationships, and concept maps for propositional knowledge. Bertin’s eight visual variables – position, size, shape, value, color, orientation, texture, and grain – constitute the grammar of diagrammatic representation, and their properties determine which variables are suited to which kinds of data. Every diagram embeds assumptions about what matters; responsible diagramming requires making those assumptions transparent.</p>
+<p>The following table summarizes the major diagram types and their recommended uses:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 24%">
+<col style="width: 32%">
+<col style="width: 32%">
+<col style="width: 11%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Diagram Type</th>
+<th>Primary Function</th>
+<th>Best Application</th>
+<th>Risk</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tree diagram</td>
+<td>Represent hierarchy</td>
+<td>Taxonomies, org charts, decision trees</td>
+<td>Imposes hierarchy where none exists</td>
+</tr>
+<tr class="even">
+<td>Flowchart</td>
+<td>Represent process</td>
+<td>Algorithms, workflows, decision procedures</td>
+<td>Oversimplifies complex processes</td>
+</tr>
+<tr class="odd">
+<td>Network graph</td>
+<td>Represent connectivity</td>
+<td>Social networks, citation networks</td>
+<td>Layout may imply false meaning</td>
+</tr>
+<tr class="even">
+<td>Venn diagram</td>
+<td>Represent set relations</td>
+<td>Logic, classification, overlapping categories</td>
+<td>Forces crisp boundaries on fuzzy sets</td>
+</tr>
+<tr class="odd">
+<td>Concept map</td>
+<td>Represent propositional knowledge</td>
+<td>Education, knowledge elicitation</td>
+<td>Can become cluttered with many concepts</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="how-diagrams-mislead" class="level2" data-number="6.8">
-<h2 data-number="6.8" class="anchored" data-anchor-id="how-diagrams-mislead"><span class="header-section-number">6.8</span> How Diagrams Mislead</h2>
-<p>Diagrams are powerful, but they can also mislead. The same properties that make diagrams effective — their ability to make relationships immediately visible — can also produce false impressions.</p>
-<p><strong>Misleading scale</strong>: A diagram that uses area to represent quantity can be deceptive because the human visual system does not judge area accurately. A circle with twice the area of another does not appear twice as large; the perception of area is nonlinear. Tufte 7 calls this the <strong>lie factor</strong> — the ratio of the size of the effect shown in the graphic to the size of the effect in the data. A lie factor of 1 means the graphic accurately represents the data; values above or below 1 indicate distortion.</p>
-<p><strong>False precision</strong>: A diagram can suggest a level of precision that the underlying data does not support. A network graph with precisely placed nodes may imply that node positions carry meaning, when in fact they are chosen arbitrarily by the layout algorithm.</p>
-<p><strong>Hidden assumptions</strong>: Every diagram embeds assumptions about what relationships matter and how they should be represented. A tree diagram assumes hierarchy; a network graph assumes connectivity. If the diagram type is chosen without reflection, these assumptions may be imposed on the subject matter rather than revealed from it.</p>
-<p><strong>Over-simplification</strong>: Diagrams simplify by necessity — that is their purpose. But simplification can cross the line into misrepresentation. A flowchart that omits an exception path, a map that generalizes away a boundary dispute, a Venn diagram that forces crisp boundaries onto fuzzy categories — each of these is a diagram that has traded accuracy for clarity without acknowledging the trade.</p>
-<p>The responsible use of diagrams requires awareness of these dangers. A diagram should be accompanied by an explanation of its design choices, the limits of its accuracy, and the nature of the transformations it applies to the underlying data. In Bertin’s terms, the semiology of the diagram — what each visual variable encodes — should be transparent to the reader 1.</p>
 </section>
-<section id="diagrams-and-knowledge-representation" class="level2" data-number="6.9">
-<h2 data-number="6.9" class="anchored" data-anchor-id="diagrams-and-knowledge-representation"><span class="header-section-number">6.9</span> Diagrams and Knowledge Representation</h2>
-<p>The relationship between diagrams and formal knowledge representation systems — the topic of Part V of this volume 4 — is deeper than it might first appear. A diagram is, in a sense, a <strong>visual ontology</strong>: it defines the categories of entities that exist in the represented domain and the relationships that hold among them.</p>
-<p>In artificial intelligence and knowledge representation, there has been a long debate about the role of diagrams in reasoning. The <strong>diagrammatic reasoning</strong> tradition, following Peirce, argues that visual representations can support reasoning that is not reducible to propositional inference. The <strong>sentential</strong> tradition, following Frege and the logical atomists, argues that all valid reasoning can be expressed in symbolic notation and that diagrams are at best psychological aids.</p>
-<p>This debate mirrors a deeper philosophical question: Is visual thinking a distinct cognitive mode, or is all thinking ultimately propositional? The evidence from cognitive science 5 suggests that visual thinking is indeed distinct — that diagrams support reasoning processes that differ in kind, not just in degree, from those supported by symbolic representations. If this is correct, then diagrams are not merely useful tools but irreplaceable ones: they provide cognitive access to structures that symbolic notation cannot make accessible in the same way.</p>
-<p>For the argument of this book, the importance of diagrams is that they represent a distinct way in which structure becomes visible. Where the outline represents structure through text and indentation, and the table represents it through rows and columns, the diagram represents it through spatial configuration. Each form makes structure accessible in a different sensory mode. Together, they provide a repertoire of representational strategies for making structure external, shareable, and usable.</p>
-</section>
-<section id="references" class="level2" data-number="6.10">
-<h2 data-number="6.10" class="anchored" data-anchor-id="references"><span class="header-section-number">6.10</span> References</h2>
+<section id="references" class="level2" data-number="6.8">
+<h2 data-number="6.8" class="anchored" data-anchor-id="references"><span class="header-section-number">6.8</span> References</h2>
 <ol class="example" type="1">
 <li><p>Bertin, Jacques. <em>Semiology of Graphics: Diagrams, Networks, Maps</em>. Translated by William J. Berg. Redlands, CA: ESRI Press, 2011. Originally published as <em>Sémiologie Graphique</em> (1967).</p></li>
 <li><p>See Chapter 4, “Outline,” in this volume.</p></li>
 <li><p>See Chapter 6, “Table and Matrix,” in this volume.</p></li>
-<li><p>See Chapter 13, “Formal Ontologies and Controlled Vocabularies,” in this volume.</p></li>
 <li><p>Larkin, Jill H., and Herbert A. Simon. “Why a Diagram Is (Sometimes) Worth Ten Thousand Words.” <em>Cognitive Science</em> 11, no. 1 (1987): 65–100.</p></li>
 <li><p>Peirce, Charles Sanders. <em>Collected Papers of Charles Sanders Peirce</em>. Edited by Charles Hartshorne and Paul Weiss. Volumes 1–6. Cambridge, MA: Harvard University Press, 1931–1935.</p></li>
 <li><p>Tufte, Edward R. <em>The Visual Display of Quantitative Information</em>. Cheshire, CT: Graphics Press, 1983.</p></li>
 <li><p>Ware, Colin. <em>Information Visualization: Perception for Design</em>. 3rd ed.&nbsp;Waltham, MA: Morgan Kaufmann, 2012.</p></li>
 </ol>
+<div id="refs" role="list" style="display: none">
+
+</div>
 
 
 </section>

@@ -23,7 +23,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -198,19 +217,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter07.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Memory Anchors</span></span></a>
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Chapter 7: Memory Anchors</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter08.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Hierarchical Memory</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Chapter 8: Hierarchical Memory</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part3_encoding_memory/chapter09.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Compression for Recall</span></span></a>
+ <span class="menu-text"><span class="chapter-number">10</span>&nbsp; <span class="chapter-title">Chapter 9: Compression for Recall</span></span></a>
   </div>
 </li>
       </ul>
@@ -227,19 +246,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter10.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10 — Book Structure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">11</span>&nbsp; <span class="chapter-title">Chapter 10: Book Structure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter11.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11 — Documentation Structure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">12</span>&nbsp; <span class="chapter-title">Chapter 11: Documentation Structure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part4_encoding_writing/chapter12.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12 — Style and Format Consistency</span></span></a>
+ <span class="menu-text"><span class="chapter-number">13</span>&nbsp; <span class="chapter-title">Chapter 12: Style and Format Consistency</span></span></a>
   </div>
 </li>
       </ul>
@@ -285,19 +304,19 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter16.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Speakable, Visible, Memorable, Computable</span></span></a>
+ <span class="menu-text"><span class="chapter-number">17</span>&nbsp; <span class="chapter-title">Chapter 16: Speakable, Visible, Memorable, Computable</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter17.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Representation Failure</span></span></a>
+ <span class="menu-text"><span class="chapter-number">18</span>&nbsp; <span class="chapter-title">Chapter 17: Representation Failure</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../chapters/part6_quality/chapter18.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">The Representation Pack</span></span></a>
+ <span class="menu-text"><span class="chapter-number">19</span>&nbsp; <span class="chapter-title">Chapter 18: The Representation Pack</span></span></a>
   </div>
 </li>
       </ul>
@@ -324,17 +343,17 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#the-architecture-of-progression" id="toc-the-architecture-of-progression" class="nav-link active" data-scroll-target="#the-architecture-of-progression"><span class="header-section-number">5.1</span> The Architecture of Progression</a></li>
-  <li><a href="#the-historical-roots-of-outlining" id="toc-the-historical-roots-of-outlining" class="nav-link" data-scroll-target="#the-historical-roots-of-outlining"><span class="header-section-number">5.2</span> The Historical Roots of Outlining</a></li>
-  <li><a href="#the-logic-of-hierarchical-structure" id="toc-the-logic-of-hierarchical-structure" class="nav-link" data-scroll-target="#the-logic-of-hierarchical-structure"><span class="header-section-number">5.3</span> The Logic of Hierarchical Structure</a></li>
-  <li><a href="#decimal-alphanumeric-and-bullet-systems" id="toc-decimal-alphanumeric-and-bullet-systems" class="nav-link" data-scroll-target="#decimal-alphanumeric-and-bullet-systems"><span class="header-section-number">5.4</span> Decimal, Alphanumeric, and Bullet Systems</a></li>
-  <li><a href="#outlines-in-writing-from-planning-to-revision" id="toc-outlines-in-writing-from-planning-to-revision" class="nav-link" data-scroll-target="#outlines-in-writing-from-planning-to-revision"><span class="header-section-number">5.5</span> Outlines in Writing: From Planning to Revision</a></li>
-  <li><a href="#outlines-as-cognitive-tools" id="toc-outlines-as-cognitive-tools" class="nav-link" data-scroll-target="#outlines-as-cognitive-tools"><span class="header-section-number">5.6</span> Outlines as Cognitive Tools</a></li>
-  <li><a href="#outlines-in-technical-documentation" id="toc-outlines-in-technical-documentation" class="nav-link" data-scroll-target="#outlines-in-technical-documentation"><span class="header-section-number">5.7</span> Outlines in Technical Documentation</a></li>
-  <li><a href="#the-limits-of-outlining" id="toc-the-limits-of-outlining" class="nav-link" data-scroll-target="#the-limits-of-outlining"><span class="header-section-number">5.8</span> The Limits of Outlining</a></li>
-  <li><a href="#outlines-and-tables-of-contents" id="toc-outlines-and-tables-of-contents" class="nav-link" data-scroll-target="#outlines-and-tables-of-contents"><span class="header-section-number">5.9</span> Outlines and Tables of Contents</a></li>
-  <li><a href="#the-outline-as-bridge" id="toc-the-outline-as-bridge" class="nav-link" data-scroll-target="#the-outline-as-bridge"><span class="header-section-number">5.10</span> The Outline as Bridge</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">5.11</span> References</a></li>
+  <li><a href="#introduction-the-architecture-of-progression" id="toc-introduction-the-architecture-of-progression" class="nav-link active" data-scroll-target="#introduction-the-architecture-of-progression"><span class="header-section-number">5.1</span> 4.1 Introduction: The Architecture of Progression</a></li>
+  <li><a href="#the-logic-of-hierarchical-structure" id="toc-the-logic-of-hierarchical-structure" class="nav-link" data-scroll-target="#the-logic-of-hierarchical-structure"><span class="header-section-number">5.2</span> 4.2 The Logic of Hierarchical Structure</a></li>
+  <li><a href="#notation-systems" id="toc-notation-systems" class="nav-link" data-scroll-target="#notation-systems"><span class="header-section-number">5.3</span> 4.3 Notation Systems</a></li>
+  <li><a href="#outlines-in-writing-and-cognition" id="toc-outlines-in-writing-and-cognition" class="nav-link" data-scroll-target="#outlines-in-writing-and-cognition"><span class="header-section-number">5.4</span> 4.4 Outlines in Writing and Cognition</a></li>
+  <li><a href="#outlines-in-technical-documentation" id="toc-outlines-in-technical-documentation" class="nav-link" data-scroll-target="#outlines-in-technical-documentation"><span class="header-section-number">5.5</span> 4.5 Outlines in Technical Documentation</a></li>
+  <li><a href="#the-limits-of-outlining" id="toc-the-limits-of-outlining" class="nav-link" data-scroll-target="#the-limits-of-outlining"><span class="header-section-number">5.6</span> 4.6 The Limits of Outlining</a></li>
+  <li><a href="#chapter-summary" id="toc-chapter-summary" class="nav-link" data-scroll-target="#chapter-summary"><span class="header-section-number">5.7</span> 4.7 Chapter Summary</a>
+  <ul class="collapse">
+  <li><a href="#must-remember" id="toc-must-remember" class="nav-link" data-scroll-target="#must-remember"><span class="header-section-number">5.7.1</span> Must Remember</a></li>
+  </ul></li>
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">5.8</span> References</a></li>
   </ul>
 </nav>
     </div>
@@ -360,108 +379,99 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<blockquote class="blockquote">
-<p><em>“The outline is the skeleton of thought — it does not show the flesh, but it shows how the bones connect.”</em></p>
-</blockquote>
-<section id="the-architecture-of-progression" class="level2" data-number="5.1">
-<h2 data-number="5.1" class="anchored" data-anchor-id="the-architecture-of-progression"><span class="header-section-number">5.1</span> The Architecture of Progression</h2>
-<p>An outline is a hierarchical representation of structure. It arranges ideas, topics, or components into a sequence that reveals both order and subordination — what comes first, what comes next, what belongs under what, and how the whole fits together. The outline is perhaps the most familiar of the representational forms examined in this part, and also the most deceptively simple. It is easy to produce a list; it is far harder to produce a list whose structure faithfully mirrors the logical organization of the subject matter.</p>
-<p>The outline occupies a unique position among the representational forms studied in Part II. Where a diagram makes relationships visible through spatial arrangement 3, and a table organizes data into cells for comparison 4, the outline operates in the middle ground between pure structure and natural language. It is the form that most directly bridges the abstract hierarchies we explored in Part I <span class="citation" data-cites="ch01-hierarchy-and-taxonomy">(<a href="#ref-ch01-hierarchy-and-taxonomy" role="doc-biblioref"><strong>ch01-hierarchy-and-taxonomy?</strong></a>)</span> and the prose that eventually embodies them. As such, the outline is both a planning tool and a communication device — a scaffold for thought and a deliverable in its own right.</p>
-<p>At its core, every outline answers a small set of fundamental questions: What are the main parts? In what order should they appear? Which items belong to which categories? How deep does the hierarchy run? These questions are simultaneously structural and rhetorical. The outline is never neutral: its arrangement reflects a theory of how the content should be understood, a sequence designed to guide a reader from one point to the next along a path that the author has chosen.</p>
+<section id="introduction-the-architecture-of-progression" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="introduction-the-architecture-of-progression"><span class="header-section-number">5.1</span> 4.1 Introduction: The Architecture of Progression</h2>
+<p>An outline is a hierarchical representation of structure. It arranges ideas, topics, or components into a sequence that reveals both order and subordination – what comes first, what comes next, what belongs under what, and how the whole fits together. Among the representational forms examined in Part II, the outline occupies a unique position: it operates in the middle ground between pure structure and natural language, bridging the abstract hierarchies explored in Part I and the prose that eventually embodies them. Where a diagram makes relationships visible through spatial arrangement, and a table organizes data into cells for comparison, the outline uses the simplest of devices – indentation and numbering – to externalize the architecture of thought. This chapter examines the outline as a representational form: its internal logic, its notation systems, its roles in writing and cognition, its applications in technical documentation, and the limits beyond which it cannot serve.</p>
+<p>The outline at its core answers a small set of fundamental questions: What are the main parts? In what order should they appear? Which items belong to which categories? How deep does the hierarchy run? These questions are simultaneously structural and rhetorical. An outline is never neutral: its arrangement reflects a theory of how the content should be understood, a sequence designed to guide a reader from one point to the next along a path the author has chosen. As we shall see, the outline is both a planning tool and a communication device – a scaffold for thought and a deliverable in its own right.</p>
 </section>
-<section id="the-historical-roots-of-outlining" class="level2" data-number="5.2">
-<h2 data-number="5.2" class="anchored" data-anchor-id="the-historical-roots-of-outlining"><span class="header-section-number">5.2</span> The Historical Roots of Outlining</h2>
-<p>The practice of outlining predates writing itself. Oral traditions relied on mnemonic structures — lists, genealogies, catalogs — that served the same organizing function that outlines serve today 5. But the formal outline as a literary and rhetorical tool has a more traceable pedigree.</p>
-<p>In classical rhetoric, the dispositio — the arrangement of arguments within a speech — was one of the five canons of rhetoric articulated by Cicero and Quintilian. The speaker was taught to organize material into a sequence: exordium (introduction), narratio (statement of facts), divisio (division of the case), confirmatio (proof), refutatio (refutation), and peroratio (conclusion). This was, in effect, a rhetorical outline — a prescribed hierarchical structure that governed the presentation of argument. The outline was not merely an aid to composition; it was itself a technique of persuasion, because the arrangement of arguments could influence how an audience received them.</p>
-<p>The medieval period saw the development of the <em>summa</em>, a genre of systematic theological and philosophical writing whose organizational structure was itself a form of argument. Thomas Aquinas’s <em>Summa Theologiae</em>, with its questions, articles, objections, and responses, constitutes a monumental outline in which the very structure embodies a method of inquiry. The scholastic method required that every proposition be examined through a fixed sequence of consideration — first the objections, then the counter-arguments, then the master’s response, then the replies to each objection. This was outlining as epistemology: the form of the presentation determined the thoroughness of the analysis 7.</p>
-<p>With the rise of the essay in the Renaissance and the scientific article in the seventeenth century, outlining became increasingly important as a method of managing complex material. Francis Bacon’s tables of presence, absence, and comparison in <em>Novum Organum</em> (1620) represent an early hybrid of outline and table: a structured method for organizing observations according to a logical scheme. The tradition continued through the Enlightenment, as encyclopedists like Diderot and d’Alembert wrestled with the problem of arranging all human knowledge into a coherent outline — the <em>Système figuré des connaissances humaines</em> that prefaced the <em>Encyclopédie</em>.</p>
-<p>In the twentieth century, the outline became a standard pedagogical tool. Strunk and White’s <em>The Elements of Style</em> 6 advised writers to “make the paragraph the unit of composition” and to use outlining as a method of ensuring coherence. The outline was taught as a prerequisite to writing: first you outline, then you write. This pedagogical tradition embedded the outline so deeply into Western literacy education that it became almost invisible — a piece of intellectual infrastructure so basic that its nature and limitations were rarely examined.</p>
+<section id="the-logic-of-hierarchical-structure" class="level2" data-number="5.2">
+<h2 data-number="5.2" class="anchored" data-anchor-id="the-logic-of-hierarchical-structure"><span class="header-section-number">5.2</span> 4.2 The Logic of Hierarchical Structure</h2>
+<p>Every outline presupposes a partitive hierarchy: the whole is divided into parts, and those parts are divided into sub-parts. This is the same kind of hierarchy examined in Chapter 2, where the organizing relationship is that of whole-to-part rather than kind-to-kind. The indentation levels of the outline correspond to levels of decomposition: the more deeply indented an item, the more specific its scope and the more dependent it is on the item above it. Understanding this logic is essential before we turn to the notation systems that encode it.</p>
+<p>The logic of hierarchical outlining imposes several constraints that are often unstated but always operative. The first is the constraint of <strong>unique subordination</strong>: each item in an outline has exactly one parent, with the exception of top-level items. An item cannot belong to two different categories simultaneously, because the outline’s tree structure permits only a single path from root to leaf. The second is the constraint of <strong>exhaustive coverage</strong>: the sub-items of any given item should collectively exhaust the scope of that item. If Chapter 4 has three main sections, those sections should cover everything that Chapter 4 is about. The third is the constraint of <strong>consistent granularity</strong>: items at the same level should be of comparable scope and importance. One should not have a major section and a minor sub-point at the same indentation level. The fourth is the constraint of <strong>sequential ordering</strong>: items at the same level are ordered, and the ordering implies a reading sequence. The first item is where the reader starts; the last item is where the reader finishes before moving up or out. These constraints give the outline its power and also mark its limits. The tree structure is well-suited to representing nested part-whole relationships, but it is poorly suited to representing networks, overlapping categories, feedback loops, or any relationship that is not strictly hierarchical. With this logical framework in place, we can now examine the notational systems that make hierarchical structure visible on the page.</p>
 </section>
-<section id="the-logic-of-hierarchical-structure" class="level2" data-number="5.3">
-<h2 data-number="5.3" class="anchored" data-anchor-id="the-logic-of-hierarchical-structure"><span class="header-section-number">5.3</span> The Logic of Hierarchical Structure</h2>
-<p>An outline represents a hierarchy — a set of items related by subordination. The standard notation for this hierarchy is the numbered or bulleted list with indentation, but the visual form is merely the surface manifestation of a deeper logical structure.</p>
-<p>Every outline presupposes a <strong>partitive hierarchy</strong>: the whole is divided into parts, and those parts are divided into sub-parts. This is the same kind of hierarchy we examined in Chapter 2 2, where the organizing relationship is that of whole-to-part rather than kind-to-kind. An outline of a book divides the book into chapters; each chapter is a part of the book, not a kind of book. The indentation levels of the outline correspond to levels of decomposition: the more deeply indented an item, the more specific its scope and the more dependent it is on the item above it.</p>
-<p>The logic of hierarchical outlining imposes several constraints that are often unstated but always operative:</p>
-<ol type="1">
-<li><p><strong>The constraint of unique subordination</strong>: Each item in an outline has exactly one parent (with the exception of top-level items). An item cannot belong to two different categories simultaneously, because the outline’s tree structure permits only a single path from root to leaf.</p></li>
-<li><p><strong>The constraint of exhaustive coverage</strong>: The sub-items of any given item should collectively exhaust the scope of that item. If Chapter 4 has three sections, those sections should cover everything that Chapter 4 is about.</p></li>
-<li><p><strong>The constraint of consistent granularity</strong>: Items at the same level should be of comparable scope and importance. One should not have a major section and a minor sub-point at the same indentation level.</p></li>
-<li><p><strong>The constraint of sequential ordering</strong>: Items at the same level are ordered, and the ordering implies a reading sequence. The first item is where the reader starts; the last item is where the reader finishes before moving up or out.</p></li>
-</ol>
-<p>These constraints give the outline its power and also its limitations. The tree structure, which we examined in Chapter 5 3 as a form of diagram, is well-suited to representing nested part-whole relationships. But it is poorly suited to representing networks, overlapping categories, feedback loops, or any relationship that is not strictly hierarchical.</p>
+<section id="notation-systems" class="level2" data-number="5.3">
+<h2 data-number="5.3" class="anchored" data-anchor-id="notation-systems"><span class="header-section-number">5.3</span> 4.3 Notation Systems</h2>
+<p>The three dominant notational systems for outlines – decimal, alphanumeric, and bullet – each encode hierarchy differently and carry different implications for how the outline is used and understood. Choosing among them requires understanding the trade-off between precision and readability that each system represents.</p>
+<p><strong>Decimal notation</strong> (1, 1.1, 1.1.1, 1.2, 2, and so forth) is the most precise and the most common in technical and academic contexts 1. Each digit adds a level of specificity: 4.2.1 means “the first sub-point of the second sub-point of the fourth major point.” The decimal system is infinitely extensible – any number of levels can be represented – and it provides unambiguous cross-referencing. When an author writes “see Section 4.2.1,” the reader knows exactly where to look. The decimal system also makes the depth of the hierarchy immediately visible: a string of four digits signals that the reader is deep in the structure.</p>
+<p><strong>Alphanumeric notation</strong> (I, A, 1, a, i) is the traditional system taught in composition classes. Roman numerals mark major sections, capital letters subsections, Arabic numerals sub-subsections, lowercase letters further subdivisions, and lowercase Roman numerals the deepest level. This system offers visual distinctiveness – each level uses a different character set – but it is less precise than decimal notation for cross-referencing and less flexible for deep hierarchies. Most alphanumeric outlines rarely exceed five levels, partly because the system itself becomes unwieldy beyond that point.</p>
+<p><strong>Bullet notation</strong> uses typographic symbols (such as the bullet, open circle, en dash, and square) to indicate hierarchy without explicit numbering. Common in presentations, slide decks, and informal documentation, bullet outlines have the advantage of visual clarity and low cognitive overhead – the reader does not need to parse numbers. But they sacrifice precision: without numbers, it is impossible to refer to a specific point without quoting its text. Bullet outlines also tend to encourage flat, shallow hierarchies, since the visual distinction between levels becomes harder to perceive beyond three or four levels. The choice of notation system shapes how the outline is used: a technical specification with many cross-references demands decimal notation; a brainstorming outline designed to be revised and reorganized might benefit from bullet notation, where items can be moved without breaking a numbering scheme. Having surveyed the notational options, we turn next to the cognitive functions that outlines serve in the writing process.</p>
 </section>
-<section id="decimal-alphanumeric-and-bullet-systems" class="level2" data-number="5.4">
-<h2 data-number="5.4" class="anchored" data-anchor-id="decimal-alphanumeric-and-bullet-systems"><span class="header-section-number">5.4</span> Decimal, Alphanumeric, and Bullet Systems</h2>
-<p>The three dominant notational systems for outlines — decimal, alphanumeric, and bullet — each encode hierarchy differently and carry different implications for how the outline is used and understood.</p>
-<p><strong>Decimal notation</strong> (1, 1.1, 1.1.1, 1.2, 2, etc.) is the most precise and the most common in technical and academic contexts 1. Each digit adds a level of specificity: 4.2.1 means “the first sub-point of the second sub-point of the fourth major point.” The decimal system has the advantage of being infinitely extensible — any number of levels can be represented — and it provides unambiguous cross-referencing. When an author writes “see Section 4.2.1,” the reader knows exactly where to look. The decimal system also makes the depth of the hierarchy visible: a string of four digits (4.2.1.3) immediately signals that the reader is deep in the hierarchy.</p>
-<p><strong>Alphanumeric notation</strong> (I, A, 1, a, i) is the traditional system taught in composition classes: Roman numerals for major sections, capital letters for subsections, Arabic numerals for sub-subsections, lowercase letters for further subdivisions, and lowercase Roman numerals for the deepest level. This system has the virtue of visual distinctiveness — each level uses a different character set — but it is less precise than decimal notation for cross-referencing and less flexible for deep hierarchies. Most alphanumeric outlines rarely exceed five levels, partly because the system itself becomes unwieldy beyond that point.</p>
-<p><strong>Bullet notation</strong> uses typographic symbols (•, ◦, –, ▪, etc.) to indicate hierarchy without explicit numbering. Bullet outlines are common in presentations, slide decks, and informal documentation. They have the advantage of visual clarity and low cognitive overhead — the reader does not need to parse numbers. But they sacrifice precision: without numbers, it is impossible to refer to a specific point in a bullet outline without quoting its text. Bullet outlines also tend to encourage flat, shallow hierarchies, since the visual distinction between levels (different bullet characters) becomes harder to perceive beyond three or four levels.</p>
-<p>Each system, in essence, makes a different trade-off between precision and readability. The decimal system optimizes for reference; the alphanumeric system optimizes for tradition and visual variety; the bullet system optimizes for quick scanning. The choice of system shapes how the outline is used. A technical specification with many cross-references demands decimal notation. A brainstorming outline designed to be revised and reorganized might benefit from bullet notation, where items can be moved without breaking a numbering scheme.</p>
+<section id="outlines-in-writing-and-cognition" class="level2" data-number="5.4">
+<h2 data-number="5.4" class="anchored" data-anchor-id="outlines-in-writing-and-cognition"><span class="header-section-number">5.4</span> 4.4 Outlines in Writing and Cognition</h2>
+<p>The most familiar use of outlines is in the writing process, where they serve distinct functions across the stages of composition. During planning, the outline externalizes the writer’s nascent understanding of the material, forcing decisions about sequence, emphasis, and scope that might otherwise remain implicit. The very act of producing an outline reveals gaps in the writer’s knowledge – places where a required sub-point cannot be named because the writer does not yet know what it should be. This diagnostic function is among the outline’s greatest values: a writer who cannot produce an outline of a proposed chapter almost certainly does not understand the material well enough to write it 5.</p>
+<p>During drafting, the outline serves as a roadmap, telling the writer what to write next and keeping the writer from wandering off-topic. Experienced writers often report that the outline does not constrain them so much as liberate them: because the overall structure is settled, they can focus on the prose of individual sections without worrying about how those sections fit together. The outline absorbs the anxiety of global coherence so that the writer can concentrate on local quality. During revision, writers can employ a technique known as the <strong>reverse outline</strong>: extracting a new outline from the actual paragraph topics of a completed draft and comparing it to the original planned outline. Where the two diverge, the writer must decide whether the draft has discovered a better structure or merely wandered into irrelevance.</p>
+<p>Beyond the writing process, outlines function as <strong>advance organizers</strong> – structures presented to a learner before the detailed material, providing a conceptual framework for assimilating new information. Research in educational psychology has shown that advance organizers improve comprehension and retention, particularly for complex or unfamiliar material 7. An outline presented at the beginning of a chapter tells the reader what to expect, how the material is organized, and which points are primary and which are secondary. This framework allows the reader to build a mental model of the content while reading, rather than having to construct one retrospectively. The outline also serves as a memory aid: its hierarchical structure maps naturally onto the way human memory organizes information through chunking, categorization, and hierarchical association. A reader who remembers that Chapter 4 had three main sections can use that high-level structure as a retrieval cue for lower-level details. In this sense, the outline is a bridge between representation and cognition – simultaneously an external document and an internal mnemonic device.</p>
 </section>
-<section id="outlines-in-writing-from-planning-to-revision" class="level2" data-number="5.5">
-<h2 data-number="5.5" class="anchored" data-anchor-id="outlines-in-writing-from-planning-to-revision"><span class="header-section-number">5.5</span> Outlines in Writing: From Planning to Revision</h2>
-<p>The most familiar use of outlines is in the writing process. Here the outline serves multiple functions across the stages of composition.</p>
-<p><strong>During planning</strong>, the outline externalizes the writer’s nascent understanding of the material. It forces decisions about sequence, emphasis, and scope that might otherwise remain implicit. The very act of producing an outline reveals gaps in the writer’s knowledge — places where a required sub-point cannot be named because the writer does not yet know what it should be. This diagnostic function is one of the outline’s greatest values. A writer who cannot produce an outline of a proposed chapter almost certainly does not understand the material well enough to write it 6.</p>
-<p><strong>During drafting</strong>, the outline serves as a roadmap. It tells the writer what to write next and keeps the writer from wandering off-topic. Experienced writers often report that the outline does not constrain them so much as liberate them: because the overall structure is settled, they can focus on the prose of individual sections without worrying about how those sections fit together. The outline absorbs the anxiety of global coherence so that the writer can concentrate on local quality.</p>
-<p><strong>During revision</strong>, the outline can be used diagnostically. A writer who has completed a draft can extract a reverse outline — a new outline derived from the actual paragraph topics of the draft — and compare it to the original planned outline. Where the two diverge, the writer has choices to make: Has the draft discovered a better structure than the original plan? Or has the draft wandered into irrelevance? The reverse outline is a powerful tool for detecting structural problems that are invisible at the sentence level.</p>
-<p>The role of outlines in writing has evolved with digital tools. Modern word processors and outliners (such as OmniOutliner, Workflowy, and the outline views in Microsoft Word and Google Docs) have made outlining a fluid, dynamic process. Items can be moved, promoted, demoted, and reordered with drag-and-drop. This malleability has changed the nature of outlining: it is no longer a static plan made before writing begins, but a living structure that evolves alongside the text. Some writers now use outliners as their primary composition environment, writing paragraph summaries in outline cells and expanding them into prose only when the structure is fully resolved.</p>
+<section id="outlines-in-technical-documentation" class="level2" data-number="5.5">
+<h2 data-number="5.5" class="anchored" data-anchor-id="outlines-in-technical-documentation"><span class="header-section-number">5.5</span> 4.5 Outlines in Technical Documentation</h2>
+<p>Technical documentation has elevated outlining to a central methodological principle. The discipline of <strong>information architecture</strong> – the organization of content in digital products – is in large part a discipline of outlining at scale. In software documentation, the outline takes the form of the table of contents for a documentation set, the navigation tree of a help system, and the site map of a website. These are outlines that have been operationalized: they are not merely plans for writing but the actual interface through which users find information. The quality of such outlines directly determines the usability of the documentation 6. A table of contents, which is essentially an outline extracted from a completed work, shares the outline’s hierarchical structure but differs in being public, definitive, and anchored to page numbers that enable navigation.</p>
+<p>The challenges of outlining at scale include granularity (how deep should the outline go before users lose their sense of location within the hierarchy?), polyhierarchy (what if a topic belongs in two places, violating the constraint of unique subordination?), change management (how does the outline accommodate growth without becoming incoherent?), and alignment with user mental models (an outline that makes perfect sense to the author may be opaque to the reader). Technical documentation outlines are often tested with users to ensure that the organizational scheme matches how the audience thinks about the subject matter. These challenges reveal that outlining at scale is not a clerical task but a design problem requiring deep understanding of both the content domain and the needs of the audience. A table of contents, the most public form of an outline, must serve readers who have not yet read the work – a very different audience from the author who created the planning outline.</p>
 </section>
-<section id="outlines-as-cognitive-tools" class="level2" data-number="5.6">
-<h2 data-number="5.6" class="anchored" data-anchor-id="outlines-as-cognitive-tools"><span class="header-section-number">5.6</span> Outlines as Cognitive Tools</h2>
-<p>The power of outlines extends beyond the writing process and into the cognitive experience of reading and understanding. Outlines function as <strong>advance organizers</strong> — structures presented to a learner before the detailed material, which provide a conceptual framework for assimilating new information.</p>
-<p>Research in educational psychology has shown that advance organizers improve comprehension and retention, particularly for complex or unfamiliar material 8. An outline presented at the beginning of a chapter tells the reader what to expect, how the material is organized, and which points are primary and which are secondary. This framework allows the reader to build a mental model of the content while reading, rather than having to construct one retrospectively.</p>
-<p>The outline also serves as a <strong>memory aid</strong>. The hierarchical structure of an outline maps naturally onto the way human memory organizes information — through chunking, categorization, and hierarchical association. A reader who remembers that Chapter 4 had three main sections (history, structure, applications) can use that high-level structure as a retrieval cue for lower-level details. The outline provides the cognitive scaffolding that makes detailed information retrievable.</p>
-<p>In this sense, the outline is a bridge between the representational forms of Part II and the encoding systems of Part III 5. It is simultaneously a representation of structure (a document that shows how things are organized) and a mnemonic device (a structure that helps the reader remember what they have read). The outline’s dual function — as external representation and as cognitive aid — is one of its most distinctive properties.</p>
+<section id="the-limits-of-outlining" class="level2" data-number="5.6">
+<h2 data-number="5.6" class="anchored" data-anchor-id="the-limits-of-outlining"><span class="header-section-number">5.6</span> 4.6 The Limits of Outlining</h2>
+<p>Despite its power, the outline has significant limitations that must be acknowledged. The tree structure at its heart imposes a particular ontology on the material – one that may not fit all subjects equally well.</p>
+<p>Many real-world relationships are not hierarchical. Processes involve feedback loops, systems involve mutual dependencies, and concepts overlap and intersect. A strict outline cannot represent these relationships without distortion, which is why a book organized by outline may still need cross-references, footnotes, and parenthetical remarks that acknowledge connections not captured by the hierarchy. Outlines also require that everything has a place, yet some items resist categorization – they belong to multiple categories, or to none. The constraint of unique subordination forces the author to choose a placement, and that choice may misrepresent the item’s nature. The “miscellaneous” category is, in effect, a confession of the outline’s failure to capture the material’s true structure.</p>
+<p>Furthermore, an outline can make a subject appear more orderly than it actually is. The neat indentation levels can suggest a precision of relationship that does not exist in the underlying material. This is particularly dangerous in academic writing, where the outline can impose a spurious certainty on subjects that are inherently ambiguous or contested. Finally, because outlines present items in a fixed sequence, they assume a linear reading path that real readers may not follow; readers may jump between sections, read non-sequentially, or approach the material from a different starting point 1. These limitations do not invalidate the outline as a representational form, but they do constrain its applicability. The wise author or information architect knows when to use an outline and when to choose a different form – a diagram, a table, or a network graph – that better suits the material’s inherent structure.</p>
 </section>
-<section id="outlines-in-technical-documentation" class="level2" data-number="5.7">
-<h2 data-number="5.7" class="anchored" data-anchor-id="outlines-in-technical-documentation"><span class="header-section-number">5.7</span> Outlines in Technical Documentation</h2>
-<p>Technical documentation has elevated outlining to a central methodological principle. The tradition of <strong>information architecture</strong> — the discipline of organizing content in digital products — is in large part a discipline of outlining at scale.</p>
-<p>In software documentation, the outline takes the form of the <strong>table of contents</strong> for a documentation set, the <strong>navigation tree</strong> of a help system, and the <strong>site map</strong> of a website. These are outlines that have been operationalized: they are not merely plans for writing but the actual interface through which users find information. The quality of such outlines directly determines the usability of the documentation 7.</p>
-<p>The challenges of outlining at scale include:</p>
-<ul>
-<li><p><strong>Granularity</strong>: How deep should the outline go? Too shallow, and users cannot find specific information. Too deep, and users lose their sense of location within the hierarchy.</p></li>
-<li><p><strong>Polyhierarchy</strong>: What if a topic belongs in two places? In a strict outline, each item has one parent. But in practice, topics often relate to multiple higher-level categories. Technical documentation systems sometimes address this through <strong>cross-references</strong> — links that connect items across different branches of the outline hierarchy.</p></li>
-<li><p><strong>Change management</strong>: As content grows and evolves, the outline must be maintained. Adding a new topic may require restructuring existing sections. The outline must be robust enough to accommodate growth without becoming incoherent.</p></li>
-<li><p><strong>User mental models</strong>: An outline that makes perfect sense to the author may be opaque to the reader. Technical documentation outlines are often tested with users to ensure that the organizational scheme matches how users think about the subject matter.</p></li>
-</ul>
-<p>These challenges illustrate that outlining, at scale, is not merely a clerical task but a design problem that requires deep understanding of both the content domain and the needs of the audience.</p>
+<section id="chapter-summary" class="level2" data-number="5.7">
+<h2 data-number="5.7" class="anchored" data-anchor-id="chapter-summary"><span class="header-section-number">5.7</span> 4.7 Chapter Summary</h2>
+<p>This chapter has examined the outline as a representational form that externalizes hierarchical structure through text, indentation, and sequential ordering. We have seen how the outline’s logic of unique subordination, exhaustive coverage, consistent granularity, and sequential ordering gives it both power and limitations. We have compared the three dominant notation systems – decimal, alphanumeric, and bullet – each embodying a different trade-off between precision and readability. We have explored the outline’s roles in writing and cognition, from planning through revision, and its function as an advance organizer and memory aid. We have examined the challenges of outlining at scale in technical documentation, and we have confronted the limits of outlining as a representational form.</p>
+<section id="must-remember" class="level3" data-number="5.7.1">
+<h3 data-number="5.7.1" class="anchored" data-anchor-id="must-remember"><span class="header-section-number">5.7.1</span> Must Remember</h3>
+<p>The outline is a hierarchical representation that externalizes part-whole structure through indentation and notation. Its four logical constraints (unique subordination, exhaustive coverage, consistent granularity, and sequential ordering) are the source of its analytical power and the boundary of its applicability. The choice of notation system – decimal, alphanumeric, or bullet – shapes how the outline is used and should be driven by the demands of the task. The outline serves critical cognitive functions as a planning tool, a reverse-diagnostic device, and an advance organizer that improves comprehension and retention. An outline is never neutral: its arrangement reflects a theory of how the content should be understood.</p>
+<p>The following table summarizes the three notation systems and their trade-offs:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 19%">
+<col style="width: 26%">
+<col style="width: 24%">
+<col style="width: 29%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>System</th>
+<th>Structure</th>
+<th>Best For</th>
+<th>Limitation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Decimal</td>
+<td>1, 1.1, 1.1.1</td>
+<td>Technical and academic writing with cross-references</td>
+<td>Can become cumbersome at deep levels</td>
+</tr>
+<tr class="even">
+<td>Alphanumeric</td>
+<td>I, A, 1, a, i</td>
+<td>Composition and rhetoric; traditional publishing</td>
+<td>Limited to five levels; imprecise for cross-referencing</td>
+</tr>
+<tr class="odd">
+<td>Bullet</td>
+<td>Typographic symbols (•, ◦, –)</td>
+<td>Brainstorming, informal outlines, presentations</td>
+<td>No referential precision; shallow hierarchies</td>
+</tr>
+</tbody>
+</table>
 </section>
-<section id="the-limits-of-outlining" class="level2" data-number="5.8">
-<h2 data-number="5.8" class="anchored" data-anchor-id="the-limits-of-outlining"><span class="header-section-number">5.8</span> The Limits of Outlining</h2>
-<p>Despite its power, the outline has significant limitations that must be acknowledged. The tree structure at the heart of outlining imposes a particular ontology on the material — one that may not fit all subjects equally well.</p>
-<p><strong>Non-hierarchical relationships</strong>: Many real-world relationships are not hierarchical. Processes involve feedback loops. Systems involve mutual dependencies. Concepts overlap and intersect. A strict outline cannot represent these relationships without distortion. This is why a book organized by outline may still need cross-references, footnotes, and parenthetical remarks that acknowledge connections not captured by the hierarchy.</p>
-<p><strong>The problem of the miscellaneous</strong>: Outlines require that everything has a place. But some items resist categorization — they belong to multiple categories, or to none. The outline’s constraint of unique subordination forces the author to choose a placement, and that choice may misrepresent the item’s nature. The “miscellaneous” category is a confession of the outline’s failure to capture the material’s true structure.</p>
-<p><strong>False clarity</strong>: An outline can make a subject appear more orderly than it actually is. The neat indentation levels can suggest a precision of relationship that does not exist in the underlying material. This is particularly dangerous in academic writing, where the outline can impose a spurious certainty on subjects that are inherently ambiguous or contested.</p>
-<p><strong>The tyranny of the sequence</strong>: Because outlines are linear (items at the same level appear in sequence), they force a particular order of reading. The outline expects the reader to proceed from first item to last. But real readers may not follow this path; they may jump between sections, read non-sequentially, or approach the material from a different starting point. The outline’s implicit assumption of linear reading may not match how the text is actually used 1.</p>
-<p>These limitations do not invalidate the outline as a representational form, but they do constrain its applicability. The wise author or information architect knows when to use an outline and when to choose a different form — a diagram, perhaps, or a table, or a network graph 3 4.</p>
 </section>
-<section id="outlines-and-tables-of-contents" class="level2" data-number="5.9">
-<h2 data-number="5.9" class="anchored" data-anchor-id="outlines-and-tables-of-contents"><span class="header-section-number">5.9</span> Outlines and Tables of Contents</h2>
-<p>The relationship between outlines and tables of contents deserves particular attention. A table of contents is essentially an outline that has been extracted from a completed work and presented as navigation. But there are important differences.</p>
-<p>A planning outline is generative: it precedes the text and shapes it. A table of contents is reflective: it follows the text and describes it. The planning outline is provisional and subject to change; the table of contents is a faithful record of what was actually written.</p>
-<p>A planning outline often contains items that will not appear verbatim in the final text — working titles, notes to the author, placeholders for content not yet written. A table of contents contains only items that correspond to actual sections of the finished work.</p>
-<p>A table of contents typically includes page numbers, which an outline does not. The page numbers anchor the abstract hierarchy to physical locations in the document, enabling navigation.</p>
-<p>Most importantly, a table of contents is public — it is part of the finished work, presented to the reader as a guide. A planning outline is private, or at most shared among collaborators. The table of contents must be clear and helpful to someone who has not yet read the work; the planning outline need only be clear to the author.</p>
-<p>Despite these differences, the table of contents is the most direct descendant of the outline tradition. It is the form in which most readers encounter outlining structures — not as plans for writing, but as maps of what has been written.</p>
-</section>
-<section id="the-outline-as-bridge" class="level2" data-number="5.10">
-<h2 data-number="5.10" class="anchored" data-anchor-id="the-outline-as-bridge"><span class="header-section-number">5.10</span> The Outline as Bridge</h2>
-<p>The outline deserves a central place in the study of representation because it is the form that most directly connects structure to expression. It is the intermediate state between the pure hierarchies of analysis (which we explored in Part I) and the linear flow of prose. It is the articulation point where logical structure becomes rhetorical structure — where the question “How is this organized?” turns into the question “How should this be presented?”</p>
-<p>In the chapters that follow, we will examine other representational forms — diagrams that make relationships visible through spatial arrangement, tables that organize data into comparative grids, matrices that allow systematic comparison across multiple dimensions. Each of these forms extends and complements the outline. But the outline remains the fundamental form: the one that most directly expresses the hierarchical structure of thought, and the one that most immediately guides the reader through the architecture of an argument.</p>
-<p>The outline is the skeleton of the text. Like a skeleton, it is not visible in the finished work, but it determines the shape of everything that follows. Understanding the outline — its logic, its history, its strengths, and its limitations — is essential to understanding how structure becomes external form.</p>
-</section>
-<section id="references" class="level2" data-number="5.11">
-<h2 data-number="5.11" class="anchored" data-anchor-id="references"><span class="header-section-number">5.11</span> References</h2>
+<section id="references" class="level2" data-number="5.8">
+<h2 data-number="5.8" class="anchored" data-anchor-id="references"><span class="header-section-number">5.8</span> References</h2>
 <ol class="example" type="1">
 <li><p>Bringhurst, Robert. <em>The Elements of Typographic Style</em>. Version 3.1. Vancouver: Hartley &amp; Marks, 2004.</p></li>
 <li><p>See Chapter 2, “Partonomy and Taxonomy,” in this volume.</p></li>
 <li><p>See Chapter 5, “Diagram and Map,” in this volume.</p></li>
 <li><p>See Chapter 6, “Table and Matrix,” in this volume.</p></li>
-<li><p>See Chapter 7, “Mnemonic Structures,” in this volume.</p></li>
 <li><p>Strunk, William, and E. B. White. <em>The Elements of Style</em>. 4th ed.&nbsp;Boston: Allyn and Bacon, 1999.</p></li>
 <li><p>Tufte, Edward R. <em>Envisioning Information</em>. Cheshire, CT: Graphics Press, 1990.</p></li>
 <li><p>Ware, Colin. <em>Information Visualization: Perception for Design</em>. 3rd ed.&nbsp;Waltham, MA: Morgan Kaufmann, 2012.</p></li>
 </ol>
+<div id="refs" role="list" style="display: none">
+
+</div>
 
 
 </section>
